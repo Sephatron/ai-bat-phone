@@ -4214,6 +4214,12 @@
    "status": "resolved",
    "updated_at": "2026-08-03T23:42:21.370000+00:00"
   },
+  "github:0fj57jwq889s": {
+   "impact": "minor",
+   "last_seen_at": "2026-11-29T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-11-29T03:24:36.830000+00:00"
+  },
   "github:0rn90wk115q9": {
    "impact": "critical",
    "last_seen_at": "2026-11-11T00:00:00+00:00",

@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🟠 GitHub is a bit under the weather",
+  "id": "github:0fj57jwq889s:opened:investigating:minor:2026-11-29T03:24:36.830000+00:00",
+  "impact": "minor",
+  "incident_id": "0fj57jwq889s",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-11-29T03:30:46.181358+00:00",
+  "started_at": "2026-11-29T03:22:08.204000+00:00",
+  "status": "investigating",
+  "title": "Incident with Actions",
+  "transition": "opened",
+  "url": "https://stspg.io/16fzv2z31r0q"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "6 min",
@@ -7756,26 +7776,6 @@
   "status": "resolved",
   "title": "Kimi Code K3 TTFT 响应延迟升高",
   "transition": "resolved",
-  "url": "https://stspg.io/9mm2lj4p12lj"
- },
- {
-  "body": "K3 部分请求的 TTFT 延迟可能升高",
-  "components": [
-   "K3"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.",
-  "id": "moonshot:sdvr0k3d0j2n:opened:investigating:critical:2026-11-04T03:52:42.691000+00:00",
-  "impact": "critical",
-  "incident_id": "sdvr0k3d0j2n",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-04T04:00:19.444305+00:00",
-  "started_at": "2026-11-04T03:52:42.590000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3 TTFT 响应延迟升高",
-  "transition": "opened",
   "url": "https://stspg.io/9mm2lj4p12lj"
  }
 ]
