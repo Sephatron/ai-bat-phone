@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "26 min",
+  "headline": "🟢 GitHub sorted itself out after 26 min",
+  "id": "github:0fj57jwq889s:resolved:resolved:minor:2026-11-29T03:48:17.050000+00:00",
+  "impact": "minor",
+  "incident_id": "0fj57jwq889s",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-11-29T04:00:47.804177+00:00",
+  "started_at": "2026-11-29T03:22:08.204000+00:00",
+  "status": "resolved",
+  "title": "Incident with Actions",
+  "transition": "resolved",
+  "url": "https://stspg.io/16fzv2z31r0q"
+ },
+ {
   "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
   "components": [
    "Actions"
@@ -7759,23 +7779,5 @@
   "title": "Intermittent Sign in issue",
   "transition": "opened",
   "url": "https://status.elevenlabs.io/incidents/01M6JTCM4Z5S4DN3XB35SFZXHJ"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "20h 05m",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M6G9F3VBRSPKTQVYT74MXAJT:resolved:resolved:minor:2026-11-04T04:52:56+00:00",
-  "impact": "minor",
-  "incident_id": "01M6G9F3VBRSPKTQVYT74MXAJT",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-04T05:00:33.048560+00:00",
-  "started_at": "2026-11-03T08:47:29+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6G9F3VBRSPKTQVYT74MXAJT"
  }
 ]

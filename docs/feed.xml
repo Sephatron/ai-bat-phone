@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Sun, 29 Nov 2026 03:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 04:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub sorted itself out after 26 min]]></title>
+<link>https://stspg.io/16fzv2z31r0q</link>
+<guid isPermaLink='false'>github:0fj57jwq889s:resolved:resolved:minor:2026-11-29T03:48:17.050000+00:00</guid>
+<pubDate>Sun, 29 Nov 2026 04:00:47 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: resolved · Affects: Actions · Duration: 26 min · Opened: Sun, 29 Nov 2026 03:22:08 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/16fzv2z31r0q">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
 <link>https://stspg.io/16fzv2z31r0q</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 06:45:55 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>GLM 5.3 has recovered and we are continuing to monitor</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Baseten is sulking, mildly]]></title>
-<link>https://stspg.io/704gwk5n8w86</link>
-<guid isPermaLink='false'>baseten:yg5tzf98mpyf:opened:investigating:minor:2026-11-14T06:22:15.895000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 06:30:56 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>We are seeing elevated errors on GLM 5.3 and DeepSeek V4.1 Flash</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
