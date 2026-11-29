@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI has a limp, not a break",
+  "id": "fireworks:01M8KHXVZDE4N8CK73SRW52G0S:opened:investigating:minor:2026-11-29T11:44:28+00:00",
+  "impact": "minor",
+  "incident_id": "01M8KHXVZDE4N8CK73SRW52G0S",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-11-29T11:45:51.716039+00:00",
+  "started_at": "2026-11-29T11:44:28+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3 US",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M8KHXVZDE4N8CK73SRW52G0S"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Actions"
@@ -7761,23 +7779,5 @@
   "title": "Increased task-related errors for Copilot Mission Control",
   "transition": "opened",
   "url": "https://stspg.io/hj74883wgn0t"
- },
- {
-  "body": "We are currently investigating an issue affecting password-based sign-ins. Other sign-in methods are working as expected.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 ElevenLabs has a limp, not a break",
-  "id": "elevenlabs:01M6JTCM4Z5S4DN3XB35SFZXHJ:opened:investigating:none:2026-11-04T08:21:42+00:00",
-  "impact": "none",
-  "incident_id": "01M6JTCM4Z5S4DN3XB35SFZXHJ",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-04T08:30:20.072422+00:00",
-  "started_at": "2026-11-04T08:21:42+00:00",
-  "status": "investigating",
-  "title": "Intermittent Sign in issue",
-  "transition": "opened",
-  "url": "https://status.elevenlabs.io/incidents/01M6JTCM4Z5S4DN3XB35SFZXHJ"
  }
 ]
