@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/16fzv2z31r0q</link>
+<guid isPermaLink='false'>github:0fj57jwq889s:progress:monitoring:minor:2026-11-29T03:42:13.623000+00:00</guid>
+<pubDate>Sun, 29 Nov 2026 03:45:44 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Sun, 29 Nov 2026 03:22:08 +0000</p><p>The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/16fzv2z31r0q">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub is a bit under the weather]]></title>
 <link>https://stspg.io/16fzv2z31r0q</link>
 <guid isPermaLink='false'>github:0fj57jwq889s:opened:investigating:minor:2026-11-29T03:24:36.830000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 06:30:56 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>We are seeing elevated errors on GLM 5.3 and DeepSeek V4.1 Flash</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
-<link>https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962</link>
-<guid isPermaLink='false'>openai:01M7C40W0N5MZHNW0YM09QV962:resolved:resolved:none:2026-11-14T05:27:53+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 05:31:03 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with ChatGPT billing and Ads billing</strong></p><p>Impact: unclassified · Status: resolved · Duration: 1h 16m · Opened: Sat, 14 Nov 2026 04:11:04 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
