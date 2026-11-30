@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Cursor thinks it's fixed and is watching nervously]]></title>
+<link>https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae</link>
+<guid isPermaLink='false'>cursor:ps_5cb862f6c27e93ae:progress:monitoring:minor:2026-11-30T15:38:24+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 15:45:10 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Origin Webhooks and PR Page Impacted</strong></p><p>Impact: minor · Status: monitoring · Affects: Origin · Opened: Mon, 30 Nov 2026 15:12:35 +0000</p><p>This incident has now been mitigated.</p><p><a href="https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Tools down: Cursor is broken]]></title>
 <link>https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae</link>
 <guid isPermaLink='false'>cursor:ps_5cb862f6c27e93ae:opened:investigating:critical:2026-11-30T15:12:35+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 15:15:55 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 25m · Opened: Sat, 14 Nov 2026 13:37:26 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M7D4DXFWX3K1H75X12AZNT1M">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
-<link>https://status.fireworks.ai/incidents/01M7D4DXFWX3K1H75X12AZNT1M</link>
-<guid isPermaLink='false'>fireworks:01M7D4DXFWX3K1H75X12AZNT1M:opened:investigating:minor:2026-11-14T13:37:26+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 13:45:56 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: investigating · Opened: Sat, 14 Nov 2026 13:37:26 +0000</p><p>We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7D4DXFWX3K1H75X12AZNT1M">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
