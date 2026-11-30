@@ -1067,8 +1067,8 @@
   "baseten:vb8ybbcwdc67": {
    "impact": "minor",
    "last_seen_at": "2026-11-30T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-11-30T01:14:20.417000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-11-30T01:21:14.092000+00:00"
   },
   "baseten:vx531h6pyd67": {
    "impact": "minor",

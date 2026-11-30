@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Baseten sorted itself out after 29 min]]></title>
+<link>https://stspg.io/8kdqb90fyhns</link>
+<guid isPermaLink='false'>baseten:vb8ybbcwdc67:resolved:resolved:minor:2026-11-30T01:21:14.092000+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 01:31:08 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors for models deployed in single US cluster due to provider outage</strong></p><p>Impact: minor · Status: resolved · Affects: Dedicated Inference · Duration: 29 min · Opened: Mon, 30 Nov 2026 00:51:55 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/8kdqb90fyhns">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Baseten has a limp, not a break]]></title>
 <link>https://stspg.io/8kdqb90fyhns</link>
 <guid isPermaLink='false'>baseten:vb8ybbcwdc67:opened:investigating:minor:2026-11-30T01:14:20.417000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 07:00:56 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 36 min · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Baseten has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/704gwk5n8w86</link>
-<guid isPermaLink='false'>baseten:yg5tzf98mpyf:progress:monitoring:minor:2026-11-14T06:45:10.106000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 06:45:55 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>GLM 5.3 has recovered and we are continuing to monitor</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
