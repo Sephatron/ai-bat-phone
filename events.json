@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ:progress:monitoring:major:2026-11-30T21:11:08+00:00",
+  "impact": "major",
+  "incident_id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-11-30T21:15:19.938785+00:00",
+  "started_at": "2026-11-30T20:45:58+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors in ChatGPT",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
+ },
+ {
   "body": "The issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account has been resolved. Our upstream provider deployed a fix. The add-in began disappearing at 3:00am PT / 11:00 UTC on November 19, and this stopped at 11:00pm PT on November 25 / 07:00 UTC on November 26. If Claude is still missing, close all Word, Excel, and PowerPoint windows, reopen the app, and check the ribbon and My Add-ins. If it has not returned, add it again from My Add-ins or the Office Add-ins dialog.",
   "components": [
    "claude.ai"
@@ -7754,29 +7772,5 @@
   "title": "Incident with Actions and Pages",
   "transition": "opened",
   "url": "https://stspg.io/pjgptg3cfc6n"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Git Operations",
-   "API Requests",
-   "Issues",
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "2h 00m",
-  "headline": "🟢 GitHub is fixed. You may resume being productive.",
-  "id": "github:smtdswd1h2w4:resolved:resolved:major:2026-11-04T11:50:06.459000+00:00",
-  "impact": "major",
-  "incident_id": "smtdswd1h2w4",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T12:00:20.697192+00:00",
-  "started_at": "2026-11-04T09:49:55.675000+00:00",
-  "status": "resolved",
-  "title": "Incident with Pull Requests, Git Operations and Issues",
-  "transition": "resolved",
-  "url": "https://stspg.io/18blsgwnbyy6"
  }
 ]
