@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating a service degradation affecting outgoing webhooks and PRs not getting updated following new commits being pushed to remote branches.",
+  "components": [
+   "Origin"
+  ],
+  "duration": "",
+  "headline": "🔴 Tools down: Cursor is broken",
+  "id": "cursor:ps_5cb862f6c27e93ae:opened:investigating:critical:2026-11-30T15:12:35+00:00",
+  "impact": "critical",
+  "incident_id": "ps_5cb862f6c27e93ae",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-11-30T15:15:15.569405+00:00",
+  "started_at": "2026-11-30T15:12:35+00:00",
+  "status": "investigating",
+  "title": "Origin Reads and Writes Impacted",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Dedicated Inference"
@@ -7760,23 +7780,5 @@
   "title": "Intermittent Sign in issue",
   "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M6JTCM4Z5S4DN3XB35SFZXHJ"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [],
-  "duration": "1h 16m",
-  "headline": "🟢 GitHub has stopped wobbling",
-  "id": "github:tc28c0wzrnpz:resolved:resolved:minor:2026-11-04T10:01:44.589000+00:00",
-  "impact": "minor",
-  "incident_id": "tc28c0wzrnpz",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T10:15:23.627401+00:00",
-  "started_at": "2026-11-04T08:45:00.272000+00:00",
-  "status": "resolved",
-  "title": "Increased task-related errors for Copilot Mission Control",
-  "transition": "resolved",
-  "url": "https://stspg.io/hj74883wgn0t"
  }
 ]

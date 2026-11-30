@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: Cursor is broken]]></title>
+<link>https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae</link>
+<guid isPermaLink='false'>cursor:ps_5cb862f6c27e93ae:opened:investigating:critical:2026-11-30T15:12:35+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 15:15:15 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Origin Reads and Writes Impacted</strong></p><p>Impact: critical · Status: investigating · Affects: Origin · Opened: Mon, 30 Nov 2026 15:12:35 +0000</p><p>We are investigating a service degradation affecting outgoing webhooks and PRs not getting updated following new commits being pushed to remote branches.</p><p><a href="https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Baseten sorted itself out after 29 min]]></title>
 <link>https://stspg.io/8kdqb90fyhns</link>
 <guid isPermaLink='false'>baseten:vb8ybbcwdc67:resolved:resolved:minor:2026-11-30T01:21:14.092000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 07:15:56 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Some users unable to sign up with Apple on the Claude iOS app</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Sat, 14 Nov 2026 07:11:36 +0000</p><p>We are investigating an issue with Sign in with Apple on the Claude iOS app, which is mainly affecting new accounts. New users can sign up with Google or email instead. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/4858wf40dx89">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is fine again]]></title>
-<link>https://stspg.io/704gwk5n8w86</link>
-<guid isPermaLink='false'>baseten:yg5tzf98mpyf:resolved:resolved:minor:2026-11-14T06:58:20.617000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 07:00:56 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 36 min · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

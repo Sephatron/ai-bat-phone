@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: Cursor is broken]]></title>
+<link>https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae</link>
+<guid isPermaLink='false'>cursor:ps_5cb862f6c27e93ae:opened:investigating:critical:2026-11-30T15:12:35+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 15:15:15 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Origin Reads and Writes Impacted</strong></p><p>Impact: critical · Status: investigating · Affects: Origin · Opened: Mon, 30 Nov 2026 15:12:35 +0000</p><p>We are investigating a service degradation affecting outgoing webhooks and PRs not getting updated following new commits being pushed to remote branches.</p><p><a href="https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
 <link>https://stspg.io/ffdq2qfv8frk</link>
 <guid isPermaLink='false'>anthropic:3vbyqgnswwxq:progress:monitoring:major:2026-11-27T19:48:22.177000+00:00</guid>
