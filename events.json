@@ -1,5 +1,43 @@
 [
  {
+  "body": "The issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account has been resolved. Our upstream provider deployed a fix. The add-in began disappearing at 3:00am PT / 11:00 UTC on November 19, and this stopped at 11:00pm PT on November 25 / 07:00 UTC on November 26. If Claude is still missing, close all Word, Excel, and PowerPoint windows, reopen the app, and check the ribbon and My Add-ins. If it has not returned, add it again from My Add-ins or the Office Add-ins dialog.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "6d 20h",
+  "headline": "🟢 Claude lives. Pick your tools back up.",
+  "id": "anthropic:3vbyqgnswwxq:resolved:resolved:major:2026-11-30T20:45:25.209000+00:00",
+  "impact": "major",
+  "incident_id": "3vbyqgnswwxq",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-11-30T21:00:13.993670+00:00",
+  "started_at": "2026-11-24T00:10:40.012000+00:00",
+  "status": "resolved",
+  "title": "Claude for Microsoft 365 add-in missing for some users",
+  "transition": "resolved",
+  "url": "https://stspg.io/ffdq2qfv8frk"
+ },
+ {
+  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+  "components": [],
+  "duration": "",
+  "headline": "🔴 OpenAI is out. Go and look at a tree.",
+  "id": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ:opened:investigating:major:2026-11-30T20:47:49+00:00",
+  "impact": "major",
+  "incident_id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-11-30T21:00:13.993670+00:00",
+  "started_at": "2026-11-30T20:45:58+00:00",
+  "status": "investigating",
+  "title": "Elevated errors in ChatGPT",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
+ },
+ {
   "body": "This incident has now been mitigated.",
   "components": [
    "Origin"
@@ -7740,47 +7778,5 @@
   "title": "Incident with Pull Requests, Git Operations and Issues",
   "transition": "resolved",
   "url": "https://stspg.io/18blsgwnbyy6"
- },
- {
-  "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Git Operations",
-   "API Requests",
-   "Issues",
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub has applied a fix and is holding its breath",
-  "id": "github:smtdswd1h2w4:progress:monitoring:major:2026-11-04T11:43:52.052000+00:00",
-  "impact": "major",
-  "incident_id": "smtdswd1h2w4",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T11:45:19.184795+00:00",
-  "started_at": "2026-11-04T09:49:55.675000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Pull Requests, Git Operations and Issues",
-  "transition": "progress",
-  "url": "https://stspg.io/18blsgwnbyy6"
- },
- {
-  "body": "We have not seen any further errors after the fix was applied. Users are now able to sign-in successfully again.",
-  "components": [],
-  "duration": "2h 30m",
-  "headline": "🟢 ElevenLabs has stopped wobbling",
-  "id": "elevenlabs:01M6JTCM4Z5S4DN3XB35SFZXHJ:resolved:resolved:none:2026-11-04T10:52:22+00:00",
-  "impact": "none",
-  "incident_id": "01M6JTCM4Z5S4DN3XB35SFZXHJ",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-04T11:30:20.137392+00:00",
-  "started_at": "2026-11-04T08:21:42+00:00",
-  "status": "resolved",
-  "title": "Intermittent Sign in issue",
-  "transition": "resolved",
-  "url": "https://status.elevenlabs.io/incidents/01M6JTCM4Z5S4DN3XB35SFZXHJ"
  }
 ]
