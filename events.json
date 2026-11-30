@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "51 min",
+  "headline": "🟢 OpenAI is back. Grass sufficiently touched.",
+  "id": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ:resolved:resolved:major:2026-11-30T21:37:34+00:00",
+  "impact": "major",
+  "incident_id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-11-30T21:45:11.333608+00:00",
+  "started_at": "2026-11-30T20:45:58+00:00",
+  "status": "resolved",
+  "title": "Elevated errors in ChatGPT",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
+ },
+ {
   "body": "We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7750,27 +7768,6 @@
   "status": "investigating",
   "title": "Incident with Actions and Pages",
   "transition": "escalated",
-  "url": "https://stspg.io/pjgptg3cfc6n"
- },
- {
-  "body": "We are investigating reports of degraded performance for Actions and Pages",
-  "components": [
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "🟠 GitHub is sulking, mildly",
-  "id": "github:xr3myzj7ms51:opened:investigating:minor:2026-11-04T16:05:31.698000+00:00",
-  "impact": "minor",
-  "incident_id": "xr3myzj7ms51",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T16:11:21.354168+00:00",
-  "started_at": "2026-11-04T16:05:31.572000+00:00",
-  "status": "investigating",
-  "title": "Incident with Actions and Pages",
-  "transition": "opened",
   "url": "https://stspg.io/pjgptg3cfc6n"
  }
 ]
