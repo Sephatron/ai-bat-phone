@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Baseten has a limp, not a break]]></title>
+<link>https://stspg.io/8kdqb90fyhns</link>
+<guid isPermaLink='false'>baseten:vb8ybbcwdc67:opened:investigating:minor:2026-11-30T01:14:20.417000+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 01:16:06 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors for models deployed in single US cluster due to provider outage</strong></p><p>Impact: minor · Status: investigating · Affects: Dedicated Inference · Opened: Mon, 30 Nov 2026 00:51:55 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/8kdqb90fyhns">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI sorted itself out after 13 min]]></title>
 <link>https://status.fireworks.ai/incidents/01M8KHXVZDE4N8CK73SRW52G0S</link>
 <guid isPermaLink='false'>fireworks:01M8KHXVZDE4N8CK73SRW52G0S:resolved:resolved:minor:2026-11-29T11:58:09+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 06:45:55 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>GLM 5.3 has recovered and we are continuing to monitor</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Baseten is sulking, mildly]]></title>
-<link>https://stspg.io/704gwk5n8w86</link>
-<guid isPermaLink='false'>baseten:yg5tzf98mpyf:opened:investigating:minor:2026-11-14T06:22:15.895000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 06:30:56 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Sat, 14 Nov 2026 06:22:15 +0000</p><p>We are seeing elevated errors on GLM 5.3 and DeepSeek V4.1 Flash</p><p><a href="https://stspg.io/704gwk5n8w86">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

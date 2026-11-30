@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "Dedicated Inference"
+  ],
+  "duration": "",
+  "headline": "🟠 Baseten has a limp, not a break",
+  "id": "baseten:vb8ybbcwdc67:opened:investigating:minor:2026-11-30T01:14:20.417000+00:00",
+  "impact": "minor",
+  "incident_id": "vb8ybbcwdc67",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-11-30T01:16:06.048064+00:00",
+  "started_at": "2026-11-30T00:51:55+00:00",
+  "status": "investigating",
+  "title": "Elevated errors for models deployed in single US cluster due to provider outage",
+  "transition": "opened",
+  "url": "https://stspg.io/8kdqb90fyhns"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "13 min",
@@ -7761,23 +7781,5 @@
   "title": "Incident with Pull Requests, Git Operations and Issues",
   "transition": "opened",
   "url": "https://stspg.io/18blsgwnbyy6"
- },
- {
-  "body": "We have identified the cause of the sign-in errors and are working on a fix.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 ElevenLabs knows what it did",
-  "id": "elevenlabs:01M6JTCM4Z5S4DN3XB35SFZXHJ:progress:identified:none:2026-11-04T08:56:30+00:00",
-  "impact": "none",
-  "incident_id": "01M6JTCM4Z5S4DN3XB35SFZXHJ",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-04T09:00:21.031654+00:00",
-  "started_at": "2026-11-04T08:21:42+00:00",
-  "status": "identified",
-  "title": "Intermittent Sign in issue",
-  "transition": "progress",
-  "url": "https://status.elevenlabs.io/incidents/01M6JTCM4Z5S4DN3XB35SFZXHJ"
  }
 ]
