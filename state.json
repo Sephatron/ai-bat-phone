@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-01T11:00:00+00:00",
+ "heartbeat": "2026-12-01T12:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -1435,6 +1435,12 @@
    "last_seen_at": "2026-12-01T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-04-03T10:38:09.589000+00:00"
+  },
+  "cerebras:ylx4fjc1by5d": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-01T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-01T11:49:37.565000+00:00"
   },
   "cerebras:ypchq28yfp9q": {
    "impact": "major",
