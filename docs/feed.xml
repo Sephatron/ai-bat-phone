@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Lovable has identified the problem. Fix pending.]]></title>
+<link>https://status.lovable.dev/incidents/01M8RV0S7V11XADKN4MH0XAY9H</link>
+<guid isPermaLink='false'>lovable:01M8RV0S7V11XADKN4MH0XAY9H:opened:identified:minor:2026-12-01T12:59:33+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:15 +0000</pubDate>
+<category>Lovable</category>
+<description><![CDATA[<p><strong>Users are seeing messages to the Lovable agent fail</strong></p><p>Impact: minor · Status: identified · Opened: Tue, 01 Dec 2026 12:59:33 +0000</p><p>Some users are seeing messages to the Lovable agent fail, and some projects may not load in the editor. We have identified the cause and applied a fix, and we are seeing recovery. We continue to monitor.</p><p><a href="https://status.lovable.dev/incidents/01M8RV0S7V11XADKN4MH0XAY9H">Lovable status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek is fine again]]></title>
 <link>https://status.deepseek.com/incidents/7325565294107</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 16 Nov 2026 15:15:24 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>We are investigating reports of degraded performance affecting claude.ai. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from GitHub]]></title>
-<link>https://stspg.io/ljtn69jlt087</link>
-<guid isPermaLink='false'>github:2zfqmghmg3s3:opened:investigating:minor:2026-11-16T11:59:41.044000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 12:00:25 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Pull Requests</strong></p><p>Impact: minor · Status: investigating · Affects: Pull Requests · Opened: Mon, 16 Nov 2026 11:59:40 +0000</p><p>We are investigating reports of degraded performance for Pull Requests</p><p><a href="https://stspg.io/ljtn69jlt087">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

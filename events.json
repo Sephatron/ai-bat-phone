@@ -1,5 +1,23 @@
 [
  {
+  "body": "Some users are seeing messages to the Lovable agent fail, and some projects may not load in the editor. We have identified the cause and applied a fix, and we are seeing recovery. We continue to monitor.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 Lovable has identified the problem. Fix pending.",
+  "id": "lovable:01M8RV0S7V11XADKN4MH0XAY9H:opened:identified:minor:2026-12-01T12:59:33+00:00",
+  "impact": "minor",
+  "incident_id": "01M8RV0S7V11XADKN4MH0XAY9H",
+  "kind": "incident",
+  "provider_key": "lovable",
+  "provider_name": "Lovable",
+  "published_at": "2026-12-01T13:00:15.169562+00:00",
+  "started_at": "2026-12-01T12:59:33+00:00",
+  "status": "identified",
+  "title": "Users are seeing messages to the Lovable agent fail",
+  "transition": "opened",
+  "url": "https://status.lovable.dev/incidents/01M8RV0S7V11XADKN4MH0XAY9H"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored.",
   "components": [],
   "duration": "",
@@ -7732,24 +7750,6 @@
   "status": "monitoring",
   "title": "Elevated error rates across paid ChatGPT plans",
   "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M6MBCX427A7113A3T4FJ1N6Y"
- },
- {
-  "body": "Some users on paid ChatGPT plans may see errors when sending messages. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI has identified the problem. Fix pending.",
-  "id": "openai:01M6MBCX427A7113A3T4FJ1N6Y:opened:identified:minor:2026-11-04T22:38:12+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MBCX427A7113A3T4FJ1N6Y",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-04T22:45:20.172579+00:00",
-  "started_at": "2026-11-04T22:38:12+00:00",
-  "status": "identified",
-  "title": "Elevated error rates across paid ChatGPT plans",
-  "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6MBCX427A7113A3T4FJ1N6Y"
  }
 ]

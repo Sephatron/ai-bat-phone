@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Lovable has identified the problem. Fix pending.]]></title>
+<link>https://status.lovable.dev/incidents/01M8RV0S7V11XADKN4MH0XAY9H</link>
+<guid isPermaLink='false'>lovable:01M8RV0S7V11XADKN4MH0XAY9H:opened:identified:minor:2026-12-01T12:59:33+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:15 +0000</pubDate>
+<category>Lovable</category>
+<description><![CDATA[<p><strong>Users are seeing messages to the Lovable agent fail</strong></p><p>Impact: minor · Status: identified · Opened: Tue, 01 Dec 2026 12:59:33 +0000</p><p>Some users are seeing messages to the Lovable agent fail, and some projects may not load in the editor. We have identified the cause and applied a fix, and we are seeing recovery. We continue to monitor.</p><p><a href="https://status.lovable.dev/incidents/01M8RV0S7V11XADKN4MH0XAY9H">Lovable status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek is fine again]]></title>
 <link>https://status.deepseek.com/incidents/7325565294107</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 16 Nov 2026 08:15:19 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 16 Nov 2026 07:49:55 +0000</p><p>A fix has been deployed for Claude Sonnet 5.5 and other Claude models and we are monitoring for recovery.</p><p><a href="https://stspg.io/n18qjkd7dt4q">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Claude has gone dark. Nothing you did. Probably.]]></title>
-<link>https://stspg.io/n18qjkd7dt4q</link>
-<guid isPermaLink='false'>anthropic:r1b4f9bbnsx1:opened:investigating:major:2026-11-16T07:49:55.388000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 08:00:20 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 16 Nov 2026 07:49:55 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/n18qjkd7dt4q">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

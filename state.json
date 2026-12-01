@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-01T12:00:00+00:00",
+ "heartbeat": "2026-12-01T13:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -5677,6 +5677,12 @@
    "last_seen_at": "2026-12-01T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-11-26T16:53:29+00:00"
+  },
+  "lovable:01M8RV0S7V11XADKN4MH0XAY9H": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-01T00:00:00+00:00",
+   "status": "identified",
+   "updated_at": "2026-12-01T12:59:33+00:00"
   },
   "moonshot:0lz7sbsxn418": {
    "impact": "critical",
