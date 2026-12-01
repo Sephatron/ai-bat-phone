@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has found the culprit",
+  "id": "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:opened:identified:minor:2026-12-01T14:43:33+00:00",
+  "impact": "minor",
+  "incident_id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T14:45:13.171172+00:00",
+  "started_at": "2026-12-01T14:43:33+00:00",
+  "status": "identified",
+  "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [],
   "duration": "8 min",
@@ -7733,23 +7751,5 @@
   "title": "Elevated error rates across paid ChatGPT plans",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M6MBCX427A7113A3T4FJ1N6Y"
- },
- {
-  "body": "We are seeing impacted performance for Muse Spark Open US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Fireworks AI",
-  "id": "fireworks:01M6MG8Y814H1JZ08FFEGE35D9:opened:investigating:minor:2026-11-05T00:03:25+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MG8Y814H1JZ08FFEGE35D9",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T00:15:20.137217+00:00",
-  "started_at": "2026-11-05T00:03:25+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M6MG8Y814H1JZ08FFEGE35D9"
  }
 ]
