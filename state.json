@@ -4308,7 +4308,7 @@
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
    "status": "resolved",
-   "updated_at": "2026-11-11T20:26:23.926000+00:00"
+   "updated_at": "2026-12-01T19:14:39.371000+00:00"
   },
   "github:1t7x65n7kvt1": {
    "impact": "minor",
@@ -4836,7 +4836,7 @@
    "impact": "critical",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
    "status": "resolved",
-   "updated_at": "2026-11-25T01:15:18.762000+00:00"
+   "updated_at": "2026-12-01T19:05:59.170000+00:00"
   },
   "github:m310qbkfm3ww": {
    "impact": "minor",
@@ -7163,8 +7163,8 @@
   "openai:01M8SCPQM8AA90GBT7FDYV7M0Q": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-01T18:35:47+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-01T19:03:57+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",

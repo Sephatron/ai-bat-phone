@@ -1,5 +1,23 @@
 [
  {
+  "body": "A fix has been deployed and all affected services are operating normally again.",
+  "components": [],
+  "duration": "55 min",
+  "headline": "🟢 OpenAI is fine again",
+  "id": "openai:01M8SCPQM8AA90GBT7FDYV7M0Q:resolved:resolved:minor:2026-12-01T19:03:57+00:00",
+  "impact": "minor",
+  "incident_id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T19:15:11.962863+00:00",
+  "started_at": "2026-12-01T18:08:38+00:00",
+  "status": "resolved",
+  "title": "Degraded performance with Dots and Chat",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [],
   "duration": "1h 05m",
@@ -7720,30 +7738,5 @@
   "title": "ChatGPT Issues",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
- },
- {
-  "body": "We are currently experiencing issues with Composer 2.5 requests",
-  "components": [
-   "Automations",
-   "Bugbot",
-   "Cloud Agents",
-   "CLI",
-   "IDE",
-   "Cursor IDE (iOS)"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is having a wobble",
-  "id": "cursor:ps_78783e1b35b98b43:opened:investigating:minor:2026-11-05T15:06:52+00:00",
-  "impact": "minor",
-  "incident_id": "ps_78783e1b35b98b43",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-05T15:15:50.058695+00:00",
-  "started_at": "2026-11-05T15:06:52+00:00",
-  "status": "investigating",
-  "title": "composer-2.5 degraded",
-  "transition": "opened",
-  "url": "https://status.x.ai/history?incident=automations%2Fps_78783e1b35b98b43"
  }
 ]
