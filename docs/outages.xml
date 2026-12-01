@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 01 Dec 2026 05:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Fireworks AI is sulking, mildly]]></title>
+<link>https://status.fireworks.ai/incidents/01M8R2DACHMSWSW6KZBFS76JA9</link>
+<guid isPermaLink='false'>fireworks:01M8R2DACHMSWSW6KZBFS76JA9:opened:investigating:minor:2026-12-01T05:49:29+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:14 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Kimi K3</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 05:49:29 +0000</p><p>We are seeing impacted performance for Kimi K3. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M8R2DACHMSWSW6KZBFS76JA9">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 OpenAI has a limp, not a break]]></title>
 <link>https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 17:01:04 +0000</pubDate>
 <category>DeepSeek</category>
 <description><![CDATA[<p><strong>DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）</strong></p><p>Impact: minor · Status: investigating · Affects: 对话服务(Chatservice) · Opened: Sat, 14 Nov 2026 16:53:58 +0000</p><p>Status: investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 对话服务(Chatservice)</p><p><a href="https://status.deepseek.com/incidents/7252143961119">DeepSeek status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Moonshot AI (Kimi) is back. Grass sufficiently touched.]]></title>
-<link>https://stspg.io/088mb9dqz4g7</link>
-<guid isPermaLink='false'>moonshot:d0kxxdm3ktq2:resolved:resolved:critical:2026-11-14T15:48:45.960000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 16:00:59 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高</strong></p><p>Impact: critical · Status: resolved · Affects: K2.7 Code Highspeed · Duration: 5 min · Opened: Sat, 14 Nov 2026 15:43:44 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/088mb9dqz4g7">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

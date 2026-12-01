@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is sulking, mildly",
+  "id": "fireworks:01M8R2DACHMSWSW6KZBFS76JA9:opened:investigating:minor:2026-12-01T05:49:29+00:00",
+  "impact": "minor",
+  "incident_id": "01M8R2DACHMSWSW6KZBFS76JA9",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-01T06:00:14.769869+00:00",
+  "started_at": "2026-12-01T05:49:29+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M8R2DACHMSWSW6KZBFS76JA9"
+ },
+ {
   "body": "We’ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we’ve seen no evidence of impact to model requests or ChatGPT usage reporting. We’re continuing to investigate.",
   "components": [],
   "duration": "",
@@ -7742,28 +7760,6 @@
   "status": "resolved",
   "title": "Incident with Actions and Pages",
   "transition": "resolved",
-  "url": "https://stspg.io/pjgptg3cfc6n"
- },
- {
-  "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Webhooks",
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
-  "id": "github:xr3myzj7ms51:progress:monitoring:major:2026-11-04T16:49:27.387000+00:00",
-  "impact": "major",
-  "incident_id": "xr3myzj7ms51",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T17:00:22.708758+00:00",
-  "started_at": "2026-11-04T16:05:31.572000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Actions and Pages",
-  "transition": "progress",
   "url": "https://stspg.io/pjgptg3cfc6n"
  }
 ]
