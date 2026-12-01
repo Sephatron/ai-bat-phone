@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01M8R6XZMS0WWMYHWPFV6GXNG9:opened:investigating:minor:2026-12-01T07:08:30+00:00",
+  "impact": "minor",
+  "incident_id": "01M8R6XZMS0WWMYHWPFV6GXNG9",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-01T07:15:11.261741+00:00",
+  "started_at": "2026-12-01T07:08:30+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3 US",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M8R6XZMS0WWMYHWPFV6GXNG9"
+ },
+ {
   "body": "We’ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We’re continuing to verify usage data for some affected organizations.",
   "components": [],
   "duration": "45 min",
@@ -7733,25 +7751,5 @@
   "title": "Project previews failing to load or loading slowly for some users",
   "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M6M0H10A8JQESE2WM178GTP1"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Actions"
-  ],
-  "duration": "35 min",
-  "headline": "🟢 GitHub is back. Grass sufficiently touched.",
-  "id": "github:h02n9572mx9y:resolved:resolved:major:2026-11-04T18:16:08.388000+00:00",
-  "impact": "major",
-  "incident_id": "h02n9572mx9y",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T18:30:23.993908+00:00",
-  "started_at": "2026-11-04T17:40:33.662000+00:00",
-  "status": "resolved",
-  "title": "Incident with Actions",
-  "transition": "resolved",
-  "url": "https://stspg.io/7pwv28hvkmz8"
  }
 ]
