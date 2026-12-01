@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:progress:monitoring:minor:2026-12-01T15:07:05+00:00",
+  "impact": "minor",
+  "incident_id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T15:15:13.190500+00:00",
+  "started_at": "2026-12-01T14:43:33+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
+ },
+ {
   "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
   "components": [],
   "duration": "",
@@ -7733,23 +7751,5 @@
   "title": "Degraded Performance - Grok Bot",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c0cee9e504398968"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "1h 54m",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M6MBCX427A7113A3T4FJ1N6Y:resolved:resolved:minor:2026-11-05T00:32:37+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MBCX427A7113A3T4FJ1N6Y",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-05T00:45:18.604322+00:00",
-  "started_at": "2026-11-04T22:38:12+00:00",
-  "status": "resolved",
-  "title": "Elevated error rates across paid ChatGPT plans",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M6MBCX427A7113A3T4FJ1N6Y"
  }
 ]

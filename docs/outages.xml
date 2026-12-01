@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
+<link>https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z</link>
+<guid isPermaLink='false'>openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:progress:monitoring:minor:2026-12-01T15:07:05+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 15:15:13 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations and Codex thread creation and resumption</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 01 Dec 2026 14:43:33 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 OpenAI has found the culprit]]></title>
 <link>https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z</link>
 <guid isPermaLink='false'>openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:opened:identified:minor:2026-12-01T14:43:33+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 16 Nov 2026 15:15:24 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>We are investigating reports of degraded performance affecting claude.ai. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from GitHub]]></title>
-<link>https://stspg.io/ljtn69jlt087</link>
-<guid isPermaLink='false'>github:2zfqmghmg3s3:opened:investigating:minor:2026-11-16T11:59:41.044000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 12:00:25 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Pull Requests</strong></p><p>Impact: minor · Status: investigating · Affects: Pull Requests · Opened: Mon, 16 Nov 2026 11:59:40 +0000</p><p>We are investigating reports of degraded performance for Pull Requests</p><p><a href="https://stspg.io/ljtn69jlt087">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
