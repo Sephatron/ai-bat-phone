@@ -1049,13 +1049,5 @@
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions and Pages</strong></p><p>Impact: major · Status: monitoring · Affects: Webhooks, Actions, Pages · Opened: Wed, 04 Nov 2026 16:05:31 +0000</p><p>The degradation has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/pjgptg3cfc6n">GitHub status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🔺 It got worse: GitHub is now a major outage]]></title>
-<link>https://stspg.io/pjgptg3cfc6n</link>
-<guid isPermaLink='false'>github:xr3myzj7ms51:escalated:investigating:major:2026-11-04T16:17:29.703000+00:00</guid>
-<pubDate>Wed, 04 Nov 2026 16:30:35 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions and Pages</strong></p><p>Impact: major · Status: investigating · Affects: Webhooks, Actions, Pages · Opened: Wed, 04 Nov 2026 16:05:31 +0000</p><p>Actions is experiencing degraded availability. We are continuing to investigate.</p><p><a href="https://stspg.io/pjgptg3cfc6n">GitHub status page</a></p>]]></description>
-</item>
 </channel>
 </rss>

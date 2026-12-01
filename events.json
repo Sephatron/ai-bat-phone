@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we’ve seen no evidence of impact to model requests or ChatGPT usage reporting. We’re continuing to investigate.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI has a limp, not a break",
+  "id": "openai:01M8R1HB3Z8JBC95KCZCD4DBJA:opened:investigating:none:2026-12-01T05:41:11+00:00",
+  "impact": "none",
+  "incident_id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T05:45:11.774061+00:00",
+  "started_at": "2026-12-01T05:34:13+00:00",
+  "status": "investigating",
+  "title": "Errors viewing API usage",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "51 min",
@@ -7746,28 +7764,6 @@
   "status": "monitoring",
   "title": "Incident with Actions and Pages",
   "transition": "progress",
-  "url": "https://stspg.io/pjgptg3cfc6n"
- },
- {
-  "body": "Actions is experiencing degraded availability. We are continuing to investigate.",
-  "components": [
-   "Webhooks",
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "🔺 It got worse: GitHub is now a major outage",
-  "id": "github:xr3myzj7ms51:escalated:investigating:major:2026-11-04T16:17:29.703000+00:00",
-  "impact": "major",
-  "incident_id": "xr3myzj7ms51",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T16:30:35.764505+00:00",
-  "started_at": "2026-11-04T16:05:31.572000+00:00",
-  "status": "investigating",
-  "title": "Incident with Actions and Pages",
-  "transition": "escalated",
   "url": "https://stspg.io/pjgptg3cfc6n"
  }
 ]

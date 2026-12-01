@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 OpenAI has a limp, not a break]]></title>
+<link>https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA</link>
+<guid isPermaLink='false'>openai:01M8R1HB3Z8JBC95KCZCD4DBJA:opened:investigating:none:2026-12-01T05:41:11+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 05:45:11 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Errors viewing API usage</strong></p><p>Impact: unclassified · Status: investigating · Opened: Tue, 01 Dec 2026 05:34:13 +0000</p><p>We’ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we’ve seen no evidence of impact to model requests or ChatGPT usage reporting. We’re continuing to investigate.</p><p><a href="https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI is back. Grass sufficiently touched.]]></title>
 <link>https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ</link>
 <guid isPermaLink='false'>openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ:resolved:resolved:major:2026-11-30T21:37:34+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 14 Nov 2026 16:00:59 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高</strong></p><p>Impact: critical · Status: resolved · Affects: K2.7 Code Highspeed · Duration: 5 min · Opened: Sat, 14 Nov 2026 15:43:44 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/088mb9dqz4g7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) has downed tools — and so, probably, have you]]></title>
-<link>https://stspg.io/088mb9dqz4g7</link>
-<guid isPermaLink='false'>moonshot:d0kxxdm3ktq2:opened:investigating:critical:2026-11-14T15:43:44.914000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 15:45:56 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高</strong></p><p>Impact: critical · Status: investigating · Affects: K2.7 Code Highspeed · Opened: Sat, 14 Nov 2026 15:43:44 +0000</p><p>K2.7 Code Highspeed 部分请求的 TTFT 延迟可能升高</p><p><a href="https://stspg.io/088mb9dqz4g7">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
