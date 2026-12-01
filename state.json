@@ -2612,6 +2612,12 @@
    "status": "resolved",
    "updated_at": "2026-11-25T01:10:00+00:00"
   },
+  "deepseek:urn:flashduty:change:7325565294107": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-01T00:00:00+00:00",
+   "status": "identified",
+   "updated_at": "2026-12-01T07:16:07+00:00"
+  },
   "elevenlabs:01KRNEHFTPMY0HWNAYGWZAM5X3": {
    "impact": "major",
    "last_seen_at": "2026-09-04T00:00:00+00:00",
@@ -4241,8 +4247,8 @@
   "fireworks:01M8R6XZMS0WWMYHWPFV6GXNG9": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-01T07:08:30+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-01T07:17:10+00:00"
   },
   "github:0f6hndclsk21": {
    "impact": "minor",
