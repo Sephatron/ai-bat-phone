@@ -1,5 +1,41 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [],
+  "duration": "1h 05m",
+  "headline": "🟢 Lovable is fine again",
+  "id": "lovable:01M8SBRF7F32GH8S9KSK30NT6S:resolved:resolved:none:2026-12-01T18:57:36+00:00",
+  "impact": "none",
+  "incident_id": "01M8SBRF7F32GH8S9KSK30NT6S",
+  "kind": "incident",
+  "provider_key": "lovable",
+  "provider_name": "Lovable",
+  "published_at": "2026-12-01T19:00:15.760194+00:00",
+  "started_at": "2026-12-01T17:52:06+00:00",
+  "status": "resolved",
+  "title": "Issues with domain purchases and DNS management",
+  "transition": "resolved",
+  "url": "https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S"
+ },
+ {
+  "body": "Customers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 GitHub is having a wobble",
+  "id": "github:6j7gctcffjyj:opened:investigating:minor:2026-12-01T18:47:59.249000+00:00",
+  "impact": "minor",
+  "incident_id": "6j7gctcffjyj",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-01T19:00:15.760194+00:00",
+  "started_at": "2026-12-01T18:47:17.994000+00:00",
+  "status": "investigating",
+  "title": "Intermittent Issues with Release Downloads",
+  "transition": "opened",
+  "url": "https://stspg.io/f3bpwqxlk6tb"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7709,45 +7745,5 @@
   "title": "composer-2.5 degraded",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=automations%2Fps_78783e1b35b98b43"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K3"
-  ],
-  "duration": "48 min",
-  "headline": "🟢 Moonshot AI (Kimi) is fixed. You may resume being productive.",
-  "id": "moonshot:n139fwpzcv0p:resolved:resolved:critical:2026-11-05T09:46:42.092000+00:00",
-  "impact": "critical",
-  "incident_id": "n139fwpzcv0p",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-05T10:00:47.766549+00:00",
-  "started_at": "2026-11-05T08:58:41.655000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K3 TTFT 响应延迟升高",
-  "transition": "resolved",
-  "url": "https://stspg.io/1sskhpmg4clj"
- },
- {
-  "body": "K3 部分请求的 TTFT 延迟可能升高",
-  "components": [
-   "K3"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is out. Go and look at a tree.",
-  "id": "moonshot:n139fwpzcv0p:opened:investigating:critical:2026-11-05T08:58:41.880000+00:00",
-  "impact": "critical",
-  "incident_id": "n139fwpzcv0p",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-05T09:15:47.568449+00:00",
-  "started_at": "2026-11-05T08:58:41.655000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3 TTFT 响应延迟升高",
-  "transition": "opened",
-  "url": "https://stspg.io/1sskhpmg4clj"
  }
 ]
