@@ -1,5 +1,23 @@
 [
  {
+  "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored.",
+  "components": [],
+  "duration": "",
+  "headline": "🟢 DeepSeek is fine again",
+  "id": "deepseek:urn:flashduty:change:7325565294107:resolved:resolved:minor:2026-12-01T07:45:13.306625+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7325565294107",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-01T07:45:13.306625+00:00",
+  "started_at": "2026-12-01T07:16:07+00:00",
+  "status": "resolved",
+  "title": "DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）",
+  "transition": "resolved",
+  "url": "https://status.deepseek.com/incidents/7325565294107"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "8 min",
@@ -7733,23 +7751,5 @@
   "title": "Elevated error rates across paid ChatGPT plans",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6MBCX427A7113A3T4FJ1N6Y"
- },
- {
-  "body": "The issue that caused project previews to fail or load slowly for some users has been resolved. Previews are loading normally again. All systems are operating normally.",
-  "components": [],
-  "duration": "1h 34m",
-  "headline": "🟢 Lovable has stopped wobbling",
-  "id": "lovable:01M6M0H10A8JQESE2WM178GTP1:resolved:resolved:minor:2026-11-04T21:03:11+00:00",
-  "impact": "minor",
-  "incident_id": "01M6M0H10A8JQESE2WM178GTP1",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-04T21:15:21.025887+00:00",
-  "started_at": "2026-11-04T19:28:12+00:00",
-  "status": "resolved",
-  "title": "Project previews failing to load or loading slowly for some users",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M6M0H10A8JQESE2WM178GTP1"
  }
 ]

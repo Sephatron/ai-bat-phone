@@ -2615,7 +2615,7 @@
   "deepseek:urn:flashduty:change:7325565294107": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "identified",
+   "status": "resolved",
    "updated_at": "2026-12-01T07:16:07+00:00"
   },
   "elevenlabs:01KRNEHFTPMY0HWNAYGWZAM5X3": {
