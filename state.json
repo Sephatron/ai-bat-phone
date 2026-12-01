@@ -4235,8 +4235,8 @@
   "fireworks:01M8R2DACHMSWSW6KZBFS76JA9": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-01T05:49:29+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-01T06:06:13+00:00"
   },
   "github:0f6hndclsk21": {
    "impact": "minor",
@@ -7109,8 +7109,8 @@
   "openai:01M8R1HB3Z8JBC95KCZCD4DBJA": {
    "impact": "none",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-01T05:41:11+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-01T06:06:19+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",
