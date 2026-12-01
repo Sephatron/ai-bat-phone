@@ -1017,13 +1017,5 @@
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: major · Status: resolved · Affects: Actions · Duration: 35 min · Opened: Wed, 04 Nov 2026 17:40:33 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/7pwv28hvkmz8">GitHub status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/7pwv28hvkmz8</link>
-<guid isPermaLink='false'>github:h02n9572mx9y:progress:monitoring:major:2026-11-04T18:07:51.139000+00:00</guid>
-<pubDate>Wed, 04 Nov 2026 18:15:21 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: major · Status: monitoring · Affects: Actions · Opened: Wed, 04 Nov 2026 17:40:33 +0000</p><p>The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/7pwv28hvkmz8">GitHub status page</a></p>]]></description>
-</item>
 </channel>
 </rss>

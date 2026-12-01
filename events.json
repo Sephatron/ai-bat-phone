@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We’re continuing to verify usage data for some affected organizations.",
+  "components": [],
+  "duration": "45 min",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M8R1HB3Z8JBC95KCZCD4DBJA:resolved:resolved:none:2026-12-01T06:20:11+00:00",
+  "impact": "none",
+  "incident_id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T06:30:11.539278+00:00",
+  "started_at": "2026-12-01T05:34:13+00:00",
+  "status": "resolved",
+  "title": "Errors viewing API usage",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "16 min",
@@ -7734,26 +7752,6 @@
   "status": "resolved",
   "title": "Incident with Actions",
   "transition": "resolved",
-  "url": "https://stspg.io/7pwv28hvkmz8"
- },
- {
-  "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
-  "id": "github:h02n9572mx9y:progress:monitoring:major:2026-11-04T18:07:51.139000+00:00",
-  "impact": "major",
-  "incident_id": "h02n9572mx9y",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-04T18:15:21.699794+00:00",
-  "started_at": "2026-11-04T17:40:33.662000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Actions",
-  "transition": "progress",
   "url": "https://stspg.io/7pwv28hvkmz8"
  }
 ]
