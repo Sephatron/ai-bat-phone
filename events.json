@@ -1,5 +1,23 @@
 [
  {
+  "body": "Buying domains, searching for available domains and making DNS changes for purchased domains are currently failing for some users. Our team is investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Lovable has a limp, not a break",
+  "id": "lovable:01M8SBRF7F32GH8S9KSK30NT6S:opened:investigating:none:2026-12-01T17:52:06+00:00",
+  "impact": "none",
+  "incident_id": "01M8SBRF7F32GH8S9KSK30NT6S",
+  "kind": "incident",
+  "provider_key": "lovable",
+  "provider_name": "Lovable",
+  "published_at": "2026-12-01T18:00:15.293207+00:00",
+  "started_at": "2026-12-01T17:52:06+00:00",
+  "status": "investigating",
+  "title": "Issues with domain purchases and DNS management",
+  "transition": "opened",
+  "url": "https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [],
   "duration": "41 min",
@@ -7731,25 +7749,5 @@
   "title": "Service Degradation for Muse Spark Open US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6MWGS2B9Z97PCKRDM8V0NJ5"
- },
- {
-  "body": "We have identified and resolved the issue.",
-  "components": [
-   "Grok Bot"
-  ],
-  "duration": "1h 14m",
-  "headline": "🟢 Cursor sorted itself out after 1h 14m",
-  "id": "cursor:ps_c0cee9e504398968:resolved:resolved:minor:2026-11-05T01:49:31+00:00",
-  "impact": "minor",
-  "incident_id": "ps_c0cee9e504398968",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-05T02:00:19.692596+00:00",
-  "started_at": "2026-11-05T00:34:40+00:00",
-  "status": "resolved",
-  "title": "Degraded Performance - Grok Bot",
-  "transition": "resolved",
-  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c0cee9e504398968"
  }
 ]

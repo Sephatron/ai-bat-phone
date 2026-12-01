@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 01 Dec 2026 17:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Lovable has a limp, not a break]]></title>
+<link>https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S</link>
+<guid isPermaLink='false'>lovable:01M8SBRF7F32GH8S9KSK30NT6S:opened:investigating:none:2026-12-01T17:52:06+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 18:00:15 +0000</pubDate>
+<category>Lovable</category>
+<description><![CDATA[<p><strong>Issues with domain purchases and DNS management</strong></p><p>Impact: unclassified · Status: investigating · Opened: Tue, 01 Dec 2026 17:52:06 +0000</p><p>Buying domains, searching for available domains and making DNS changes for purchased domains are currently failing for some users. Our team is investigating.</p><p><a href="https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S">Lovable status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 GitHub sorted itself out after 41 min]]></title>
 <link>https://stspg.io/g5s9k33j80fq</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 16 Nov 2026 20:00:23 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Some users unable to sign up with Apple on the Claude iOS app</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 2d 12h · Opened: Sat, 14 Nov 2026 07:11:36 +0000</p><p>The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 16:29 PT on November 13 / 00:29 UTC on November 14 to 10:31 PT / 18:31 UTC on November 16.</p><p><a href="https://stspg.io/4858wf40dx89">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is fine again]]></title>
-<link>https://stspg.io/ljtn69jlt087</link>
-<guid isPermaLink='false'>github:2zfqmghmg3s3:resolved:resolved:minor:2026-11-16T16:26:26.809000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 16:45:20 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Pull Requests</strong></p><p>Impact: minor · Status: resolved · Affects: Pull Requests, Actions · Duration: 4h 26m · Opened: Mon, 16 Nov 2026 11:59:40 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/ljtn69jlt087">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
