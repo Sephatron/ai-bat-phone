@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 01 Dec 2026 16:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 17:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub sorted itself out after 41 min]]></title>
+<link>https://stspg.io/g5s9k33j80fq</link>
+<guid isPermaLink='false'>github:q0dkk20h8d4g:resolved:resolved:minor:2026-12-01T16:59:04.804000+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:14 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Temporary degradation of Copilot Connectors (Preview)</strong></p><p>Impact: minor · Status: resolved · Duration: 41 min · Opened: Tue, 01 Dec 2026 16:18:02 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/g5s9k33j80fq">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 GitHub is having a wobble]]></title>
 <link>https://stspg.io/g5s9k33j80fq</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 08:45:23 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.8 Preview TTFT 响应延迟升高</strong></p><p>Impact: critical · Status: investigating · Affects: K2.8 Preview · Opened: Tue, 17 Nov 2026 08:31:44 +0000</p><p>K2.8 Preview 部分请求的 TTFT 延迟可能升高</p><p><a href="https://stspg.io/qchgk0rqv36q">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Claude has found the culprit]]></title>
-<link>https://stspg.io/01qq3kzyyqzl</link>
-<guid isPermaLink='false'>anthropic:b5cq662qf2wm:progress:identified:major:2026-11-17T02:02:57.707000+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 02:15:19 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: identified · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>Claude Meetings (beta) saw higher than expected demand today, and Claude was unable to join many calls. We have put mitigations in place and are continuing to monitor and improve join reliability. Claude Meetings is now re-enabled for all Enterprise customers, though Claude may take a little longer than usual to join. Adding Claude to new calls and Auto-join remain paused for Team customers. We will share more updates as we expand capacity and begin restoring the feature for Team customers.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

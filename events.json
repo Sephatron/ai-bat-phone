@@ -1,5 +1,23 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [],
+  "duration": "41 min",
+  "headline": "🟢 GitHub sorted itself out after 41 min",
+  "id": "github:q0dkk20h8d4g:resolved:resolved:minor:2026-12-01T16:59:04.804000+00:00",
+  "impact": "minor",
+  "incident_id": "q0dkk20h8d4g",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-01T17:00:14.324622+00:00",
+  "started_at": "2026-12-01T16:18:02.285000+00:00",
+  "status": "resolved",
+  "title": "Temporary degradation of Copilot Connectors (Preview)",
+  "transition": "resolved",
+  "url": "https://stspg.io/g5s9k33j80fq"
+ },
+ {
   "body": "We are investigating reports of impacted performance for some GitHub services.",
   "components": [],
   "duration": "",
@@ -7733,23 +7751,5 @@
   "title": "Degraded Performance - Grok Bot",
   "transition": "resolved",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c0cee9e504398968"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "14 min",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M6MM78SF1PY8AWBV2QAYR02W:resolved:resolved:minor:2026-11-05T01:27:04+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MM78SF1PY8AWBV2QAYR02W",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T01:30:18.854519+00:00",
-  "started_at": "2026-11-05T01:12:24+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6MM78SF1PY8AWBV2QAYR02W"
  }
 ]
