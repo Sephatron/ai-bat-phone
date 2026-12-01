@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M8SCPQM8AA90GBT7FDYV7M0Q:progress:monitoring:minor:2026-12-01T18:22:49+00:00",
+  "impact": "minor",
+  "incident_id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T18:30:15.563298+00:00",
+  "started_at": "2026-12-01T18:08:38+00:00",
+  "status": "monitoring",
+  "title": "Degarded performance with Dots and Chat",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+ },
+ {
   "body": "We’re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We’ll share an update when we know more.",
   "components": [],
   "duration": "",
@@ -7731,23 +7749,5 @@
   "title": "Kimi Code K3 TTFT 响应延迟升高",
   "transition": "opened",
   "url": "https://stspg.io/1sskhpmg4clj"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "9 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 9 min",
-  "id": "fireworks:01M6MWGS2B9Z97PCKRDM8V0NJ5:resolved:resolved:minor:2026-11-05T03:47:06+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MWGS2B9Z97PCKRDM8V0NJ5",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T04:00:20.334565+00:00",
-  "started_at": "2026-11-05T03:37:24+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6MWGS2B9Z97PCKRDM8V0NJ5"
  }
 ]
