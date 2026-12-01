@@ -1,5 +1,43 @@
 [
  {
+  "body": "We are investigating reports of impacted performance for some GitHub services.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 GitHub is having a wobble",
+  "id": "github:q0dkk20h8d4g:opened:investigating:minor:2026-12-01T16:18:02.356000+00:00",
+  "impact": "minor",
+  "incident_id": "q0dkk20h8d4g",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-01T16:30:14.562264+00:00",
+  "started_at": "2026-12-01T16:18:02.285000+00:00",
+  "status": "investigating",
+  "title": "Temporary degradation of Copilot Connectors (Preview)",
+  "transition": "opened",
+  "url": "https://stspg.io/g5s9k33j80fq"
+ },
+ {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Origin"
+  ],
+  "duration": "1d 1h",
+  "headline": "🟢 Cursor has stopped wobbling",
+  "id": "cursor:ps_5cb862f6c27e93ae:resolved:resolved:minor:2026-12-01T16:29:05+00:00",
+  "impact": "minor",
+  "incident_id": "ps_5cb862f6c27e93ae",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-01T16:30:14.562264+00:00",
+  "started_at": "2026-11-30T15:12:35+00:00",
+  "status": "resolved",
+  "title": "Origin Webhooks and PR Page Impacted",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "34 min",
@@ -7713,41 +7751,5 @@
   "title": "Service Degradation for Muse Spark Open US",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M6MM78SF1PY8AWBV2QAYR02W"
- },
- {
-  "body": "We are seeing impacted performance for Muse Spark Open US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is sulking, mildly",
-  "id": "fireworks:01M6MM78SF1PY8AWBV2QAYR02W:opened:investigating:minor:2026-11-05T01:12:24+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MM78SF1PY8AWBV2QAYR02W",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T01:15:19.479316+00:00",
-  "started_at": "2026-11-05T01:12:24+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M6MM78SF1PY8AWBV2QAYR02W"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "45 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M6MG8Y814H1JZ08FFEGE35D9:resolved:resolved:minor:2026-11-05T00:49:09+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MG8Y814H1JZ08FFEGE35D9",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T01:00:19.062788+00:00",
-  "started_at": "2026-11-05T00:03:25+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6MG8Y814H1JZ08FFEGE35D9"
  }
 ]
