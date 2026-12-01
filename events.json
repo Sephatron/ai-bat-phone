@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating increased latency affecting GitHub notifications. We’ll share updates as we learn more.",
+  "components": [],
+  "duration": "",
+  "headline": "🔴 GitHub is on the floor. Kettle on, grass outside.",
+  "id": "github:r2ffm5ty5sfc:opened:investigating:major:2026-12-01T21:30:12.891000+00:00",
+  "impact": "major",
+  "incident_id": "r2ffm5ty5sfc",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-01T21:30:51.017468+00:00",
+  "started_at": "2026-12-01T21:27:08.736000+00:00",
+  "status": "investigating",
+  "title": "Increased latency for GitHub notifications",
+  "transition": "opened",
+  "url": "https://stspg.io/y5qt5d0rtsxh"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [],
   "duration": "1h 40m",
@@ -7713,23 +7731,5 @@
   "title": "Incident with Actions",
   "transition": "opened",
   "url": "https://stspg.io/lv4q3xm9r0rk"
- },
- {
-  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI has identified the problem. Fix pending.",
-  "id": "openai:01M6P50GPP1V98EF8MJ9SH393R:progress:identified:minor:2026-11-05T16:57:41+00:00",
-  "impact": "minor",
-  "incident_id": "01M6P50GPP1V98EF8MJ9SH393R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-05T17:00:49.238657+00:00",
-  "started_at": "2026-11-05T15:25:03+00:00",
-  "status": "identified",
-  "title": "ChatGPT Work and Dots Errors",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
  }
 ]
