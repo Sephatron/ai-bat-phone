@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub has stopped wobbling]]></title>
+<link>https://stspg.io/f3bpwqxlk6tb</link>
+<guid isPermaLink='false'>github:6j7gctcffjyj:resolved:resolved:minor:2026-12-01T20:27:42.724000+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 20:30:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Intermittent Issues with Release Downloads</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 40m · Opened: Tue, 01 Dec 2026 18:47:17 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/f3bpwqxlk6tb">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
 <link>https://stspg.io/f3bpwqxlk6tb</link>
 <guid isPermaLink='false'>github:6j7gctcffjyj:progress:monitoring:minor:2026-12-01T19:38:29.205000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 10:15:25 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K3 TTFT 响应延迟升高</strong></p><p>Impact: critical · Status: resolved · Affects: K3 · Duration: 34 min · Opened: Tue, 17 Nov 2026 09:38:43 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/6r5vjt477n16">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Moonshot AI (Kimi) is upright again. That took 1h 34m.]]></title>
-<link>https://stspg.io/35g3z539m0mv</link>
-<guid isPermaLink='false'>moonshot:3x8v7k30zn64:resolved:resolved:critical:2026-11-17T10:12:43.502000+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 10:15:25 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3 TTFT 响应延迟升高</strong></p><p>Impact: critical · Status: resolved · Affects: K3 · Duration: 1h 34m · Opened: Tue, 17 Nov 2026 08:37:44 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/35g3z539m0mv">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
