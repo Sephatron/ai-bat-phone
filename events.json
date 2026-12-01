@@ -1,5 +1,23 @@
 [
  {
+  "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
+  "id": "github:6j7gctcffjyj:progress:monitoring:minor:2026-12-01T19:38:29.205000+00:00",
+  "impact": "minor",
+  "incident_id": "6j7gctcffjyj",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-01T19:45:47.402575+00:00",
+  "started_at": "2026-12-01T18:47:17.994000+00:00",
+  "status": "monitoring",
+  "title": "Intermittent Issues with Release Downloads",
+  "transition": "progress",
+  "url": "https://stspg.io/f3bpwqxlk6tb"
+ },
+ {
   "body": "A fix has been deployed and all affected services are operating normally again.",
   "components": [],
   "duration": "55 min",
@@ -7720,23 +7738,5 @@
   "title": "composer-2.5 degraded",
   "transition": "resolved",
   "url": "https://status.x.ai/history?incident=automations%2Fps_78783e1b35b98b43"
- },
- {
-  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 OpenAI is having a wobble",
-  "id": "openai:01M6P50GPP1V98EF8MJ9SH393R:opened:investigating:minor:2026-11-05T15:30:00+00:00",
-  "impact": "minor",
-  "incident_id": "01M6P50GPP1V98EF8MJ9SH393R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-05T15:30:49.147341+00:00",
-  "started_at": "2026-11-05T15:25:03+00:00",
-  "status": "investigating",
-  "title": "ChatGPT Issues",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
  }
 ]
