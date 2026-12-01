@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We’ll share an update when we know more.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is having a wobble",
+  "id": "openai:01M8SCPQM8AA90GBT7FDYV7M0Q:opened:investigating:minor:2026-12-01T18:08:38+00:00",
+  "impact": "minor",
+  "incident_id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T18:15:11.639775+00:00",
+  "started_at": "2026-12-01T18:08:38+00:00",
+  "status": "investigating",
+  "title": "Degarded performance with Dots and Chat",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+ },
+ {
   "body": "Buying domains, searching for available domains and making DNS changes for purchased domains are currently failing for some users. Our team is investigating.",
   "components": [],
   "duration": "",
@@ -7730,24 +7748,6 @@
   "status": "resolved",
   "title": "Service Degradation for Muse Spark Open US",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6MWGS2B9Z97PCKRDM8V0NJ5"
- },
- {
-  "body": "We are seeing impacted performance for Muse Spark Open US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is a bit under the weather",
-  "id": "fireworks:01M6MWGS2B9Z97PCKRDM8V0NJ5:opened:investigating:minor:2026-11-05T03:37:24+00:00",
-  "impact": "minor",
-  "incident_id": "01M6MWGS2B9Z97PCKRDM8V0NJ5",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-05T03:45:18.597631+00:00",
-  "started_at": "2026-11-05T03:37:24+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6MWGS2B9Z97PCKRDM8V0NJ5"
  }
 ]

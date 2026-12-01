@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 OpenAI is having a wobble]]></title>
+<link>https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q</link>
+<guid isPermaLink='false'>openai:01M8SCPQM8AA90GBT7FDYV7M0Q:opened:investigating:minor:2026-12-01T18:08:38+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 18:15:11 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Degarded performance with Dots and Chat</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>We’re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Lovable has a limp, not a break]]></title>
 <link>https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S</link>
 <guid isPermaLink='false'>lovable:01M8SBRF7F32GH8S9KSK30NT6S:opened:investigating:none:2026-12-01T17:52:06+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 09:30:24 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.8 Preview TTFT 响应延迟升高</strong></p><p>Impact: critical · Status: resolved · Affects: K2.8 Preview · Duration: 55 min · Opened: Tue, 17 Nov 2026 08:31:44 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/qchgk0rqv36q">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Tools down: Moonshot AI (Kimi) is broken]]></title>
-<link>https://stspg.io/35g3z539m0mv</link>
-<guid isPermaLink='false'>moonshot:3x8v7k30zn64:opened:investigating:critical:2026-11-17T08:37:44.716000+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 08:45:23 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3 TTFT 响应延迟升高</strong></p><p>Impact: critical · Status: investigating · Affects: K3 · Opened: Tue, 17 Nov 2026 08:37:44 +0000</p><p>K3 部分请求的 TTFT 延迟可能升高</p><p><a href="https://stspg.io/35g3z539m0mv">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 OpenAI is having a wobble]]></title>
+<link>https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q</link>
+<guid isPermaLink='false'>openai:01M8SCPQM8AA90GBT7FDYV7M0Q:opened:investigating:minor:2026-12-01T18:08:38+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 18:15:11 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Degarded performance with Dots and Chat</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>We’re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Lovable has a limp, not a break]]></title>
 <link>https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S</link>
 <guid isPermaLink='false'>lovable:01M8SBRF7F32GH8S9KSK30NT6S:opened:investigating:none:2026-12-01T17:52:06+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 02:15:19 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: identified · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>Claude Meetings (beta) saw higher than expected demand today, and Claude was unable to join many calls. We have put mitigations in place and are continuing to monitor and improve join reliability. Claude Meetings is now re-enabled for all Enterprise customers, though Claude may take a little longer than usual to join. Adding Claude to new calls and Auto-join remain paused for Team customers. We will share more updates as we expand capacity and begin restoring the feature for Team customers.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
-<link>https://stspg.io/4858wf40dx89</link>
-<guid isPermaLink='false'>anthropic:ct4c2pwf2xpj:resolved:resolved:major:2026-11-16T19:52:36.619000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 20:00:23 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to sign up with Apple on the Claude iOS app</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 2d 12h · Opened: Sat, 14 Nov 2026 07:11:36 +0000</p><p>The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 16:29 PT on November 13 / 00:29 UTC on November 14 to 10:31 PT / 18:31 UTC on November 16.</p><p><a href="https://stspg.io/4858wf40dx89">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
