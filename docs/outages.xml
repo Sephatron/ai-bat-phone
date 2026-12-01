@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
+<link>https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z</link>
+<guid isPermaLink='false'>openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:resolved:resolved:minor:2026-12-01T15:18:04+00:00</guid>
+<pubDate>Tue, 01 Dec 2026 15:30:15 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations and Codex thread creation and resumption</strong></p><p>Impact: minor · Status: resolved · Duration: 34 min · Opened: Tue, 01 Dec 2026 14:43:33 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z</link>
 <guid isPermaLink='false'>openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:progress:monitoring:minor:2026-12-01T15:07:05+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 16 Nov 2026 15:30:19 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Some users may see errors or delays when the Lovable agent works</strong></p><p>Impact: minor · Status: investigating · Opened: Mon, 16 Nov 2026 15:22:39 +0000</p><p>Some users may see errors or delays when the Lovable agent works on their projects. Our team is working on a fix.</p><p><a href="https://status.lovable.dev/incidents/01M7JF819B7X0Q00TFAK4RJ0YC">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Claude is having a proper one. This is not your code.]]></title>
-<link>https://stspg.io/01qq3kzyyqzl</link>
-<guid isPermaLink='false'>anthropic:b5cq662qf2wm:opened:investigating:major:2026-11-16T15:12:56.270000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 15:15:24 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>We are investigating reports of degraded performance affecting claude.ai. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

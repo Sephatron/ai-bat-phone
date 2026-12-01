@@ -2,22 +2,16 @@
  "heartbeat": "2026-12-01T15:00:00+00:00",
  "providers": {
   "ai21": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-01T15:00:00+00:00",
-   "last_error": "https://status.ai21.com/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "anthropic": {
    "consecutive_failures": 0
   },
   "baseten": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-01T15:00:00+00:00",
-   "last_error": "https://status.baseten.co/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "cerebras": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-01T15:00:00+00:00",
-   "last_error": "https://status.cerebras.ai/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "cohere": {
    "consecutive_failures": 0
@@ -7145,8 +7139,8 @@
   "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-01T15:07:05+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-01T15:18:04+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",

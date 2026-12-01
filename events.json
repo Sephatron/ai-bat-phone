@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "34 min",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:resolved:resolved:minor:2026-12-01T15:18:04+00:00",
+  "impact": "minor",
+  "incident_id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-01T15:30:15.741919+00:00",
+  "started_at": "2026-12-01T14:43:33+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7731,25 +7749,5 @@
   "title": "Service Degradation for Muse Spark Open US",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M6MG8Y814H1JZ08FFEGE35D9"
- },
- {
-  "body": "We are currently investigating errors with Grok Bot.",
-  "components": [
-   "Grok Bot"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is having a wobble",
-  "id": "cursor:ps_c0cee9e504398968:opened:investigating:minor:2026-11-05T00:34:40+00:00",
-  "impact": "minor",
-  "incident_id": "ps_c0cee9e504398968",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-05T00:45:18.604322+00:00",
-  "started_at": "2026-11-05T00:34:40+00:00",
-  "status": "investigating",
-  "title": "Degraded Performance - Grok Bot",
-  "transition": "opened",
-  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c0cee9e504398968"
  }
 ]
