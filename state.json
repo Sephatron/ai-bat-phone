@@ -5681,8 +5681,8 @@
   "lovable:01M8RV0S7V11XADKN4MH0XAY9H": {
    "impact": "minor",
    "last_seen_at": "2026-12-01T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-01T12:59:33+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-01T13:07:45+00:00"
   },
   "moonshot:0lz7sbsxn418": {
    "impact": "critical",
