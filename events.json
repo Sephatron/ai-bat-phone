@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Resolved] This issue has been resolved. Production deployments and publishing are operating normally. Impacted: Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "🟢 Replit is fine again",
+  "id": "replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:resolved:resolved:minor:2026-12-02T08:45:45.258580+00:00",
+  "impact": "minor",
+  "incident_id": "b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T08:45:45.258580+00:00",
+  "started_at": "2026-12-02T08:42:50+00:00",
+  "status": "resolved",
+  "title": "New deployments and publishing are currently failing",
+  "transition": "resolved",
+  "url": "https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Model APIs"
@@ -7692,23 +7710,5 @@
   "title": "Computer use in Grok Bot fails for users in a few regions.",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_183910c201a91593"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "13h 06m",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M6P50GPP1V98EF8MJ9SH393R:resolved:resolved:minor:2026-11-06T04:31:37+00:00",
-  "impact": "minor",
-  "incident_id": "01M6P50GPP1V98EF8MJ9SH393R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-06T04:45:47.803756+00:00",
-  "started_at": "2026-11-05T15:25:03+00:00",
-  "status": "resolved",
-  "title": "ChatGPT Work and Dots Errors",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
  }
 ]

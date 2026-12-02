@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Replit is fine again]]></title>
+<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
+<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:resolved:resolved:minor:2026-12-02T08:45:45.258580+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 08:45:45 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 08:42:50 +0000</p><p>[Resolved] This issue has been resolved. Production deployments and publishing are operating normally. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Baseten sorted itself out after 40 min]]></title>
 <link>https://stspg.io/2dm6wbgp3ypc</link>
 <guid isPermaLink='false'>baseten:rc0h5qj7lqnl:resolved:resolved:minor:2026-12-02T07:43:38.693000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 12:45:12 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: resolved · Duration: 19 min · Opened: Wed, 18 Nov 2026 12:11:27 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 OpenAI knows what it did]]></title>
-<link>https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X</link>
-<guid isPermaLink='false'>openai:01M7Q99XRGP8T4DWJN8DSZXA1X:opened:identified:minor:2026-11-18T12:15:02+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 12:15:12 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated conversation errors for Free and Go users</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 12:15:02 +0000</p><p>We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
