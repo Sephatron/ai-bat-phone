@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:progress:monitoring:critical:2026-12-02T19:12:37.707000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 19:15:46 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: critical · Status: monitoring · Affects: Webhooks, Issues, Pull Requests, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔺 GitHub went from annoying to actual]]></title>
 <link>https://stspg.io/1vhl5mtky7g3</link>
 <guid isPermaLink='false'>github:121bhnw0ptrb:escalated:investigating:critical:2026-12-02T16:55:35.507000+00:00</guid>
