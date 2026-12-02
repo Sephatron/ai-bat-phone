@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 GitHub: Incident with Webhooks and Actions]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:progress:investigating:critical:2026-12-02T19:25:31.597000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 19:30:44 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: critical · Status: investigating · Affects: Webhooks, Issues, Pull Requests, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>Most affected services have recovered, including GitHub Actions, webhooks, code scanning, Issues, Projects, pull requests and dashboards. Notifications are still impacted and we are actively working on recovery. Some workflow-triggering events, including push and pull request events, were not processed during the incident and cannot be replayed automatically. Customers may need to repeat the triggering action by pushing a new commit, updating the pull request, or manually re-running the workflow where applicable. We will provide another update within 30 minutes.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
 <link>https://stspg.io/1vhl5mtky7g3</link>
 <guid isPermaLink='false'>github:121bhnw0ptrb:progress:monitoring:critical:2026-12-02T19:12:37.707000+00:00</guid>

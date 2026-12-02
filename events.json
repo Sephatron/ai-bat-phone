@@ -1,5 +1,28 @@
 [
  {
+  "body": "Most affected services have recovered, including GitHub Actions, webhooks, code scanning, Issues, Projects, pull requests and dashboards. Notifications are still impacted and we are actively working on recovery. Some workflow-triggering events, including push and pull request events, were not processed during the incident and cannot be replayed automatically. Customers may need to repeat the triggering action by pushing a new commit, updating the pull request, or manually re-running the workflow where applicable. We will provide another update within 30 minutes.",
+  "components": [
+   "Webhooks",
+   "Issues",
+   "Pull Requests",
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🔴 GitHub: Incident with Webhooks and Actions",
+  "id": "github:121bhnw0ptrb:progress:investigating:critical:2026-12-02T19:25:31.597000+00:00",
+  "impact": "critical",
+  "incident_id": "121bhnw0ptrb",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T19:30:44.931411+00:00",
+  "started_at": "2026-12-02T16:26:01.671000+00:00",
+  "status": "investigating",
+  "title": "Incident with Webhooks and Actions",
+  "transition": "progress",
+  "url": "https://stspg.io/1vhl5mtky7g3"
+ },
+ {
   "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
   "components": [
    "Webhooks",
@@ -7701,23 +7724,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6SPSBQB0S13V2GX5V4QBY8E"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "10 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 10 min",
-  "id": "fireworks:01M6SNH2QWCGH6ADM1CNTHPBQ9:resolved:resolved:minor:2026-11-07T00:21:28+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SNH2QWCGH6ADM1CNTHPBQ9",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T00:30:50.025032+00:00",
-  "started_at": "2026-11-07T00:11:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6SNH2QWCGH6ADM1CNTHPBQ9"
  }
 ]
