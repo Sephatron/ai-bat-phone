@@ -4296,7 +4296,7 @@
    "impact": "critical",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
    "status": "investigating",
-   "updated_at": "2026-12-02T17:42:06.636000+00:00"
+   "updated_at": "2026-12-02T18:13:04.276000+00:00"
   },
   "github:13b6lyl8d7bz": {
    "impact": "minor",
@@ -7643,8 +7643,8 @@
   "replit:53ef17c8-9888-439b-9dcb-43296c5eed83": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-02T17:59:42+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-02T18:10:46+00:00"
   },
   "replit:5626bfd9-c190-4d58-83c6-f5f6aa2a36db": {
    "impact": "minor",
