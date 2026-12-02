@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are investigating delays in notification delivery. Some notifications, including email, web and mobile notifications, may arrive more than an hour late. We are working to process the backlog and will provide another update within 30 minutes.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 GitHub is having a wobble",
+  "id": "github:fz3np48rbd0h:opened:investigating:minor:2026-12-02T22:25:05.174000+00:00",
+  "impact": "minor",
+  "incident_id": "fz3np48rbd0h",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T22:30:43.551903+00:00",
+  "started_at": "2026-12-02T22:24:24.867000+00:00",
+  "status": "investigating",
+  "title": "Disruption with some GitHub services",
+  "transition": "opened",
+  "url": "https://stspg.io/y9p49lzj0f3f"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Webhooks",
@@ -7711,23 +7729,5 @@
   "title": "Degraded Lovable Cloud project creation",
   "transition": "resolved",
   "url": "https://status.lovable.dev/incidents/01M6SNXJCK95HGXBSNKM8ZQSX4"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
-  "id": "openai:01M6S2FV5TZWQ753NHRB7BF5K7:progress:monitoring:none:2026-11-07T01:29:31+00:00",
-  "impact": "none",
-  "incident_id": "01M6S2FV5TZWQ753NHRB7BF5K7",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-07T01:30:48.392485+00:00",
-  "started_at": "2026-11-06T18:38:43+00:00",
-  "status": "monitoring",
-  "title": "Elevated error rates with some U.S. business Mastercards",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M6S2FV5TZWQ753NHRB7BF5K7"
  }
 ]
