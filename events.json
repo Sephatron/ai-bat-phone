@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again.",
+  "components": [],
+  "duration": "1h 15m",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M8T24AK7PJH9Z9TBXH58SY6X:resolved:resolved:minor:2026-12-02T01:38:43+00:00",
+  "impact": "minor",
+  "incident_id": "01M8T24AK7PJH9Z9TBXH58SY6X",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-02T01:45:44.285609+00:00",
+  "started_at": "2026-12-02T00:23:04+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X"
+ },
+ {
   "body": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
   "components": [],
   "duration": "",
@@ -7707,25 +7725,5 @@
   "title": "Build delays and degraded Vercel Dashboard performance",
   "transition": "opened",
   "url": "https://stspg.io/y6fmg7s9m5t2"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Actions"
-  ],
-  "duration": "52 min",
-  "headline": "🟢 GitHub has stopped wobbling",
-  "id": "github:t89g2q1800fr:resolved:resolved:minor:2026-11-05T17:42:35.455000+00:00",
-  "impact": "minor",
-  "incident_id": "t89g2q1800fr",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-05T17:45:48.531086+00:00",
-  "started_at": "2026-11-05T16:50:11.078000+00:00",
-  "status": "resolved",
-  "title": "Incident with Actions",
-  "transition": "resolved",
-  "url": "https://stspg.io/lv4q3xm9r0rk"
  }
 ]
