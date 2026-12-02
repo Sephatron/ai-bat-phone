@@ -1,5 +1,26 @@
 [
  {
+  "body": "The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.",
+  "components": [
+   "claude.ai",
+   "Claude Console (platform.claude.com)"
+  ],
+  "duration": "1h 13m",
+  "headline": "🟢 Claude sorted itself out after 1h 13m",
+  "id": "anthropic:fm226sc92blq:resolved:resolved:minor:2026-12-02T05:10:19.330000+00:00",
+  "impact": "minor",
+  "incident_id": "fm226sc92blq",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-02T05:15:49.958158+00:00",
+  "started_at": "2026-12-02T03:56:57.037000+00:00",
+  "status": "resolved",
+  "title": "Delays in the arrival of purchased Claude credits",
+  "transition": "resolved",
+  "url": "https://stspg.io/k6j638b4nthq"
+ },
+ {
   "body": "[Identified] We have identified the root cause and are pushing a fix. Impacted: Replit Agent",
   "components": [],
   "duration": "",
@@ -7701,26 +7722,5 @@
   "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
   "transition": "opened",
   "url": "https://stspg.io/zfd8m82n5j8g"
- },
- {
-  "body": "This incident has been resolved. The build backlog has been cleared.",
-  "components": [
-   "Dashboard",
-   "Builds"
-  ],
-  "duration": "25 min",
-  "headline": "🟢 Vercel is fine again",
-  "id": "vercel:w661l7k3kf4p:resolved:resolved:minor:2026-11-05T18:50:23.139000+00:00",
-  "impact": "minor",
-  "incident_id": "w661l7k3kf4p",
-  "kind": "incident",
-  "provider_key": "vercel",
-  "provider_name": "Vercel",
-  "published_at": "2026-11-05T19:00:52.177305+00:00",
-  "started_at": "2026-11-05T18:25:10.513000+00:00",
-  "status": "resolved",
-  "title": "Build delays and degraded Vercel Dashboard performance",
-  "transition": "resolved",
-  "url": "https://stspg.io/y6fmg7s9m5t2"
  }
 ]

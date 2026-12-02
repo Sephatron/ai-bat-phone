@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Claude sorted itself out after 1h 13m]]></title>
+<link>https://stspg.io/k6j638b4nthq</link>
+<guid isPermaLink='false'>anthropic:fm226sc92blq:resolved:resolved:minor:2026-12-02T05:10:19.330000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 05:15:49 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Delays in the arrival of purchased Claude credits</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai, Claude Console (platform.claude.com) · Duration: 1h 13m · Opened: Wed, 02 Dec 2026 03:56:57 +0000</p><p>The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.</p><p><a href="https://stspg.io/k6j638b4nthq">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 Replit has found the culprit]]></title>
 <link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
 <guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:opened:identified:minor:2026-12-02T04:30:44.630176+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 22:45:15 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Apple auth issues</strong></p><p>Impact: minor · Status: resolved · Duration: 4h 14m · Opened: Tue, 17 Nov 2026 18:16:51 +0000</p><p>The issue with Apple auth should now be resolved. We will continue to monitor the situation. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude is fixed. You may resume being productive.]]></title>
-<link>https://stspg.io/3tl6h35nnzwm</link>
-<guid isPermaLink='false'>anthropic:1lglzf469c0z:resolved:resolved:major:2026-11-17T21:51:09.296000+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 22:00:15 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to sign in with Apple on claude.ai and the Claude iOS app</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 2h 55m · Opened: Tue, 17 Nov 2026 18:55:53 +0000</p><p>The issue affecting Sign in with Apple on claude.ai and the Claude iOS app has been resolved. Impact occurred from 08:40 PT / 16:40 UTC to 12:20 PT / 20:20 UTC.</p><p><a href="https://stspg.io/3tl6h35nnzwm">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
