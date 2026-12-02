@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Replit has found the culprit]]></title>
+<link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
+<guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:opened:identified:minor:2026-12-02T04:30:44.630176+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 04:30:44 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 04:19:48 +0000</p><p>[Identified] We have identified the root cause and are pushing a fix. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Claude]]></title>
 <link>https://stspg.io/k6j638b4nthq</link>
 <guid isPermaLink='false'>anthropic:fm226sc92blq:opened:investigating:minor:2026-12-02T03:56:57.187000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 22:00:15 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Some users unable to sign in with Apple on claude.ai and the Claude iOS app</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 2h 55m · Opened: Tue, 17 Nov 2026 18:55:53 +0000</p><p>The issue affecting Sign in with Apple on claude.ai and the Claude iOS app has been resolved. Impact occurred from 08:40 PT / 16:40 UTC to 12:20 PT / 20:20 UTC.</p><p><a href="https://stspg.io/3tl6h35nnzwm">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔁 Put the tools back down: Lovable has relapsed]]></title>
-<link>https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX</link>
-<guid isPermaLink='false'>lovable:01M7NBKPZFNF56NDM7CD94G7TX:reopened:identified:minor:2026-11-17T21:23:50+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 21:30:13 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Apple auth issues</strong></p><p>Impact: minor · Status: identified · Opened: Tue, 17 Nov 2026 18:16:51 +0000</p><p>Some users may still have trouble signing in with Apple, on Lovable and in apps built with Lovable. We are working on resolving the issue. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
