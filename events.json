@@ -1,5 +1,26 @@
 [
  {
+  "body": "We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.",
+  "components": [
+   "claude.ai",
+   "Claude Console (platform.claude.com)"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Claude",
+  "id": "anthropic:fm226sc92blq:opened:investigating:minor:2026-12-02T03:56:57.187000+00:00",
+  "impact": "minor",
+  "incident_id": "fm226sc92blq",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-02T04:00:45.720962+00:00",
+  "started_at": "2026-12-02T03:56:57.037000+00:00",
+  "status": "investigating",
+  "title": "Degraded performance on claude.ai and platform.claude.com",
+  "transition": "opened",
+  "url": "https://stspg.io/k6j638b4nthq"
+ },
+ {
   "body": "All affected services are operating normally again.",
   "components": [],
   "duration": "1h 15m",
@@ -7703,27 +7724,6 @@
   "status": "monitoring",
   "title": "Build delays and degraded Vercel Dashboard performance",
   "transition": "progress",
-  "url": "https://stspg.io/y6fmg7s9m5t2"
- },
- {
-  "body": "We've identified an issue where some customers may experience delayed builds, slow page loads, and failed actions in the Vercel Dashboard. We are investigating the cause. We will provide additional updates as they become available.",
-  "components": [
-   "Dashboard",
-   "Builds"
-  ],
-  "duration": "",
-  "headline": "🟠 Vercel is sulking, mildly",
-  "id": "vercel:w661l7k3kf4p:opened:investigating:minor:2026-11-05T18:25:10.766000+00:00",
-  "impact": "minor",
-  "incident_id": "w661l7k3kf4p",
-  "kind": "incident",
-  "provider_key": "vercel",
-  "provider_name": "Vercel",
-  "published_at": "2026-11-05T18:30:48.797362+00:00",
-  "started_at": "2026-11-05T18:25:10.513000+00:00",
-  "status": "investigating",
-  "title": "Build delays and degraded Vercel Dashboard performance",
-  "transition": "opened",
   "url": "https://stspg.io/y6fmg7s9m5t2"
  }
 ]

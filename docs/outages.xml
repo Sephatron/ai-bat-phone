@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 03:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Minor grumbles from Claude]]></title>
+<link>https://stspg.io/k6j638b4nthq</link>
+<guid isPermaLink='false'>anthropic:fm226sc92blq:opened:investigating:minor:2026-12-02T03:56:57.187000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 04:00:45 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Degraded performance on claude.ai and platform.claude.com</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai, Claude Console (platform.claude.com) · Opened: Wed, 02 Dec 2026 03:56:57 +0000</p><p>We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/k6j638b4nthq">Claude status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
 <link>https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 21:30:13 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Apple auth issues</strong></p><p>Impact: minor · Status: identified · Opened: Tue, 17 Nov 2026 18:16:51 +0000</p><p>Some users may still have trouble signing in with Apple, on Lovable and in apps built with Lovable. We are working on resolving the issue. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable is fine again]]></title>
-<link>https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX</link>
-<guid isPermaLink='false'>lovable:01M7NBKPZFNF56NDM7CD94G7TX:resolved:resolved:minor:2026-11-17T20:55:39+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 21:00:16 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Apple auth issues</strong></p><p>Impact: minor · Status: resolved · Duration: 2h 38m · Opened: Tue, 17 Nov 2026 18:16:51 +0000</p><p>Signing it with Apple should now be back to normal service. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
