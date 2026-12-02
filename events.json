@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Resolved] We have resolved the issue. Impacted: Replit Agent",
+  "components": [],
+  "duration": "",
+  "headline": "🟢 Replit is fine again",
+  "id": "replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:resolved:resolved:minor:2026-12-02T05:45:51.040588+00:00",
+  "impact": "minor",
+  "incident_id": "68337a67-e009-44ba-9dd0-757ae88b5ad9",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T05:45:51.040588+00:00",
+  "started_at": "2026-12-02T05:33:13+00:00",
+  "status": "resolved",
+  "title": "Resolved: Anthropic Models Facing Issues",
+  "transition": "resolved",
+  "url": "https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9"
+ },
+ {
   "body": "The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.",
   "components": [
    "claude.ai",
@@ -7702,25 +7720,5 @@
   "title": "Degraded performance for multiple GitHub services",
   "transition": "opened",
   "url": "https://stspg.io/s5bs6jn41fwh"
- },
- {
-  "body": "We are currently investigating this issue.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "🟠 Baseten is sulking, mildly",
-  "id": "baseten:syzkjznl2fxj:opened:investigating:minor:2026-11-05T21:35:45.934000+00:00",
-  "impact": "minor",
-  "incident_id": "syzkjznl2fxj",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-05T21:45:48.417625+00:00",
-  "started_at": "2026-11-05T21:35:45.818000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
-  "transition": "opened",
-  "url": "https://stspg.io/zfd8m82n5j8g"
  }
 ]

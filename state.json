@@ -7667,8 +7667,8 @@
   "replit:68337a67-e009-44ba-9dd0-757ae88b5ad9": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-02T04:19:48+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-02T05:33:13+00:00"
   },
   "replit:685b60a3-261c-4b29-9e9f-c24b2759aaba": {
    "impact": "minor",

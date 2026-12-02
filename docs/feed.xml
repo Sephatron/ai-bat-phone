@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Replit is fine again]]></title>
+<link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
+<guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:resolved:resolved:minor:2026-12-02T05:45:51.040588+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 05:45:51 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Resolved: Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 05:33:13 +0000</p><p>[Resolved] We have resolved the issue. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude sorted itself out after 1h 13m]]></title>
 <link>https://stspg.io/k6j638b4nthq</link>
 <guid isPermaLink='false'>anthropic:fm226sc92blq:resolved:resolved:minor:2026-12-02T05:10:19.330000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 02:30:19 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Baseten has a limp, not a break]]></title>
-<link>https://stspg.io/jxl9hg90yg08</link>
-<guid isPermaLink='false'>baseten:g2fm66c8w70d:opened:investigating:minor:2026-11-18T01:54:10.814000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 02:00:21 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Replit is fine again]]></title>
+<link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
+<guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:resolved:resolved:minor:2026-12-02T05:45:51.040588+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 05:45:51 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Resolved: Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 05:33:13 +0000</p><p>[Resolved] We have resolved the issue. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude sorted itself out after 1h 13m]]></title>
 <link>https://stspg.io/k6j638b4nthq</link>
 <guid isPermaLink='false'>anthropic:fm226sc92blq:resolved:resolved:minor:2026-12-02T05:10:19.330000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 01:15:15 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors affecting the Google Docs connector</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai · Opened: Wed, 18 Nov 2026 01:13:15 +0000</p><p>We are investigating elevated errors when editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork. Reading documents is not affected. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/qz7tfhb7sl68">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable is fine again]]></title>
-<link>https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX</link>
-<guid isPermaLink='false'>lovable:01M7NBKPZFNF56NDM7CD94G7TX:resolved:resolved:minor:2026-11-17T22:31:03+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 22:45:15 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Apple auth issues</strong></p><p>Impact: minor · Status: resolved · Duration: 4h 14m · Opened: Tue, 17 Nov 2026 18:16:51 +0000</p><p>The issue with Apple auth should now be resolved. We will continue to monitor the situation. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
