@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Replit thinks it's fixed and is watching nervously]]></title>
+<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
+<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:progress:monitoring:minor:2026-12-02T07:15:43.873447+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:15:43 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 07:15:41 +0000</p><p>[Monitoring] We have applied a mitigation for the issue causing production deployments to fail. Deployments are now completing normally, and we are continuing to monitor recovery. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Minor grumbles from Baseten]]></title>
+<link>https://stspg.io/2dm6wbgp3ypc</link>
+<guid isPermaLink='false'>baseten:rc0h5qj7lqnl:opened:investigating:minor:2026-12-02T07:03:21.243000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:15:43 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors for Kimi-K3 in US</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 02 Dec 2026 07:03:21 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/2dm6wbgp3ypc">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 Replit has identified the problem. Fix pending.]]></title>
 <link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
 <guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:opened:identified:minor:2026-12-02T07:00:45.485590+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 09:45:16 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Degraded Availability for MAI Code 2 Flash in Copilot</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 34 min · Opened: Wed, 18 Nov 2026 09:00:12 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/3sbmvyy2ctyx">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/3sbmvyy2ctyx</link>
-<guid isPermaLink='false'>github:891rm8181xdf:opened:monitoring:minor:2026-11-18T09:13:22.435000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 09:15:15 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Degraded Availability for MAI Code 2 Flash in Copilot</strong></p><p>Impact: minor · Status: monitoring · Affects: Copilot AI Model Providers · Opened: Wed, 18 Nov 2026 09:00:12 +0000</p><p>The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/3sbmvyy2ctyx">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is fine again]]></title>
-<link>https://stspg.io/jxl9hg90yg08</link>
-<guid isPermaLink='false'>baseten:g2fm66c8w70d:resolved:resolved:minor:2026-11-18T02:32:34.048000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 02:45:18 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 38 min · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

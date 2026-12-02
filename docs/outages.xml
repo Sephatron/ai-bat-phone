@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Replit thinks it's fixed and is watching nervously]]></title>
+<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
+<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:progress:monitoring:minor:2026-12-02T07:15:43.873447+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:15:43 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 07:15:41 +0000</p><p>[Monitoring] We have applied a mitigation for the issue causing production deployments to fail. Deployments are now completing normally, and we are continuing to monitor recovery. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Minor grumbles from Baseten]]></title>
+<link>https://stspg.io/2dm6wbgp3ypc</link>
+<guid isPermaLink='false'>baseten:rc0h5qj7lqnl:opened:investigating:minor:2026-12-02T07:03:21.243000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:15:43 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors for Kimi-K3 in US</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 02 Dec 2026 07:03:21 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/2dm6wbgp3ypc">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 Replit has identified the problem. Fix pending.]]></title>
 <link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
 <guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:opened:identified:minor:2026-12-02T07:00:45.485590+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 02:30:19 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Baseten has a limp, not a break]]></title>
-<link>https://stspg.io/jxl9hg90yg08</link>
-<guid isPermaLink='false'>baseten:g2fm66c8w70d:opened:investigating:minor:2026-11-18T01:54:10.814000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 02:00:21 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude has stopped wobbling]]></title>
-<link>https://stspg.io/qz7tfhb7sl68</link>
-<guid isPermaLink='false'>anthropic:6prv10gjdpz1:resolved:resolved:minor:2026-11-18T01:44:40.807000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 01:45:11 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors affecting the Google Docs connector</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 31 min · Opened: Wed, 18 Nov 2026 01:13:15 +0000</p><p>The issue affecting editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:19 PT on November 17 / 00:19 UTC on November 18 to 17:33 PT on November 17 / 01:33 UTC on November 18.</p><p><a href="https://stspg.io/qz7tfhb7sl68">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

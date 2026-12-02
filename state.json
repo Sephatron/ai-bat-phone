@@ -1040,6 +1040,12 @@
    "status": "resolved",
    "updated_at": "2026-08-17T17:41:45.824000+00:00"
   },
+  "baseten:rc0h5qj7lqnl": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-02T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-02T07:03:21.243000+00:00"
+  },
   "baseten:rj514rfwk1y4": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
@@ -7793,8 +7799,8 @@
   "replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-02T06:48:32+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-02T07:15:41+00:00"
   },
   "replit:c3a6faca-3476-4565-8d92-fed4d3fc4ae1": {
    "impact": "minor",

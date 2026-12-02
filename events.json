@@ -1,5 +1,43 @@
 [
  {
+  "body": "[Monitoring] We have applied a mitigation for the issue causing production deployments to fail. Deployments are now completing normally, and we are continuing to monitor recovery. Impacted: Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "👀 Replit thinks it's fixed and is watching nervously",
+  "id": "replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:progress:monitoring:minor:2026-12-02T07:15:43.873447+00:00",
+  "impact": "minor",
+  "incident_id": "b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T07:15:43.873447+00:00",
+  "started_at": "2026-12-02T07:15:41+00:00",
+  "status": "monitoring",
+  "title": "New deployments and publishing are currently failing",
+  "transition": "progress",
+  "url": "https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc"
+ },
+ {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Baseten",
+  "id": "baseten:rc0h5qj7lqnl:opened:investigating:minor:2026-12-02T07:03:21.243000+00:00",
+  "impact": "minor",
+  "incident_id": "rc0h5qj7lqnl",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-02T07:15:43.873447+00:00",
+  "started_at": "2026-12-02T07:03:21.124000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors for Kimi-K3 in US",
+  "transition": "opened",
+  "url": "https://stspg.io/2dm6wbgp3ypc"
+ },
+ {
   "body": "[Identified] We are currently experiencing an issue causing new deployments and updates to published apps to fail. We have identified the root cause and are actively working on a fix. We will share another update as soon as deployments begin recovering. Impacted: Publishing",
   "components": [],
   "duration": "",
@@ -7672,50 +7710,5 @@
   "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
   "transition": "progress",
   "url": "https://stspg.io/zfd8m82n5j8g"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Git Operations",
-   "Issues",
-   "Actions",
-   "Pages"
-  ],
-  "duration": "44 min",
-  "headline": "🟢 GitHub has stopped wobbling",
-  "id": "github:pfbmpxxfq1cy:resolved:resolved:minor:2026-11-06T00:20:49.369000+00:00",
-  "impact": "minor",
-  "incident_id": "pfbmpxxfq1cy",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-06T00:30:52.046676+00:00",
-  "started_at": "2026-11-05T23:36:06.109000+00:00",
-  "status": "resolved",
-  "title": "Degraded performance for multiple GitHub services",
-  "transition": "resolved",
-  "url": "https://stspg.io/s5bs6jn41fwh"
- },
- {
-  "body": "We've applied a mitigation and are seeing recovery across affected services, including Git operations, Issues, Actions, and API access. We're monitoring to confirm stability and will post another update by 00:35 UTC.",
-  "components": [
-   "Issues",
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub has applied a fix and is holding its breath",
-  "id": "github:pfbmpxxfq1cy:progress:monitoring:minor:2026-11-06T00:06:28.068000+00:00",
-  "impact": "minor",
-  "incident_id": "pfbmpxxfq1cy",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-06T00:06:42.123224+00:00",
-  "started_at": "2026-11-05T23:36:06.109000+00:00",
-  "status": "monitoring",
-  "title": "Degraded performance for multiple GitHub services",
-  "transition": "progress",
-  "url": "https://stspg.io/s5bs6jn41fwh"
  }
 ]
