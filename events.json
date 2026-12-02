@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Monitoring] We have rolled out a fix. Publishing should not be recovering. Impacted: Publishing, Published Apps",
+  "components": [],
+  "duration": "",
+  "headline": "👀 Replit has applied a fix and is holding its breath",
+  "id": "replit:53ef17c8-9888-439b-9dcb-43296c5eed83:progress:monitoring:minor:2026-12-02T18:00:46.735747+00:00",
+  "impact": "minor",
+  "incident_id": "53ef17c8-9888-439b-9dcb-43296c5eed83",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T18:00:46.735747+00:00",
+  "started_at": "2026-12-02T17:59:42+00:00",
+  "status": "monitoring",
+  "title": "Replit Agent is having errors with publishing",
+  "transition": "progress",
+  "url": "https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83"
+ },
+ {
   "body": "[Investigating] We are seeing elevated errors on view publishing logs and publishing pane. Agent may also be unable to check your published app's logs. We are working on a fix. Impacted: Publishing, Published Apps",
   "components": [],
   "duration": "",
@@ -7696,23 +7714,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6SNH2QWCGH6ADM1CNTHPBQ9"
- },
- {
-  "body": "**Investigating** — We’re seeing payment declines on some U.S. business Mastercards, including some Brex cards. For API customers, this can prevent automatic recharges and one-time credit purchases. If your prepaid balance runs out, your API requests may fail. If you use one of these cards, we recommend adding a card from a different issuer before your next payment, even if you haven’t seen a decline. If an API credit purchase has already failed, use the new card to retry the purchase. We’re working with our payment partners and will share updates here.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI has found the culprit",
-  "id": "openai:01M6S2FV5TZWQ753NHRB7BF5K7:opened:identified:none:2026-11-06T18:38:43+00:00",
-  "impact": "none",
-  "incident_id": "01M6S2FV5TZWQ753NHRB7BF5K7",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-06T18:45:50.786082+00:00",
-  "started_at": "2026-11-06T18:38:43+00:00",
-  "status": "identified",
-  "title": "Elevated error rates with Brex Cards",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M6S2FV5TZWQ753NHRB7BF5K7"
  }
 ]

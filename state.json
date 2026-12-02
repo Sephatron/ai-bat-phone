@@ -1,10 +1,8 @@
 {
- "heartbeat": "2026-12-02T17:00:00+00:00",
+ "heartbeat": "2026-12-02T18:00:00+00:00",
  "providers": {
   "ai21": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-02T17:00:00+00:00",
-   "last_error": "https://status.ai21.com/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "anthropic": {
    "consecutive_failures": 0
@@ -43,9 +41,7 @@
    "consecutive_failures": 0
   },
   "moonshot": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-02T17:00:00+00:00",
-   "last_error": "https://status.moonshot.cn/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "openai": {
    "consecutive_failures": 0
@@ -7647,8 +7643,8 @@
   "replit:53ef17c8-9888-439b-9dcb-43296c5eed83": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-02T17:39:46+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-02T17:59:42+00:00"
   },
   "replit:5626bfd9-c190-4d58-83c6-f5f6aa2a36db": {
    "impact": "minor",
