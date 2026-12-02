@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability. Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
+  "id": "github:4vb3myg6142y:opened:monitoring:minor:2026-12-02T12:40:36.943000+00:00",
+  "impact": "minor",
+  "incident_id": "4vb3myg6142y",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T12:45:43.358454+00:00",
+  "started_at": "2026-12-02T12:37:44.458000+00:00",
+  "status": "monitoring",
+  "title": "Disruption with some GitHub services",
+  "transition": "opened",
+  "url": "https://stspg.io/pf9wn8kj0jh1"
+ },
+ {
   "body": "[Resolved] This issue has been resolved. Production deployments and publishing are operating normally. Impacted: Publishing",
   "components": [],
   "duration": "",
@@ -7689,26 +7707,6 @@
   "status": "resolved",
   "title": "Computer use in Grok Bot fails for users in a few regions.",
   "transition": "resolved",
-  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_183910c201a91593"
- },
- {
-  "body": "We've identified an issue where computer use in Grok Bot is failing for users in some regions. Other Grok Bot features are working normally. Our team is working on a fix, and we'll share an update as soon as we have more information.",
-  "components": [
-   "Grok Bot"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is sulking, mildly",
-  "id": "cursor:ps_183910c201a91593:opened:investigating:minor:2026-11-06T11:49:46+00:00",
-  "impact": "minor",
-  "incident_id": "ps_183910c201a91593",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-06T12:00:49.492999+00:00",
-  "started_at": "2026-11-06T11:49:46+00:00",
-  "status": "investigating",
-  "title": "Computer use in Grok Bot fails for users in a few regions.",
-  "transition": "opened",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_183910c201a91593"
  }
 ]

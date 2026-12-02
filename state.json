@@ -4394,6 +4394,12 @@
    "status": "resolved",
    "updated_at": "2026-10-06T22:48:02.341000+00:00"
   },
+  "github:4vb3myg6142y": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-02T00:00:00+00:00",
+   "status": "monitoring",
+   "updated_at": "2026-12-02T12:40:36.943000+00:00"
+  },
   "github:51drrqvsv66g": {
    "impact": "minor",
    "last_seen_at": "2026-12-02T00:00:00+00:00",
