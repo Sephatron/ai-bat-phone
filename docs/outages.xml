@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub sorted itself out after 15 min]]></title>
+<link>https://stspg.io/pf9wn8kj0jh1</link>
+<guid isPermaLink='false'>github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 15 min · Opened: Wed, 02 Dec 2026 12:37:44 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/pf9wn8kj0jh1">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
 <link>https://stspg.io/pf9wn8kj0jh1</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 12:15:12 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated conversation errors for Free and Go users</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 12:15:02 +0000</p><p>We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
-<link>https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053</link>
-<guid isPermaLink='false'>fireworks:01M7Q93C61EAHQE5WSZAP1N053:opened:investigating:minor:2026-11-18T12:11:27+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 12:15:12 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 18 Nov 2026 12:11:27 +0000</p><p>We are seeing impacted performance for GLM 5.3. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

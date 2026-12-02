@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub sorted itself out after 15 min]]></title>
+<link>https://stspg.io/pf9wn8kj0jh1</link>
+<guid isPermaLink='false'>github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 15 min · Opened: Wed, 02 Dec 2026 12:37:44 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/pf9wn8kj0jh1">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
 <link>https://stspg.io/pf9wn8kj0jh1</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 15:45:19 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’re now seeing that some agent conversations are impacted by this issue. We’re still investigating this and will continue to post updates as they become available.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
-<link>https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X</link>
-<guid isPermaLink='false'>openai:01M7Q99XRGP8T4DWJN8DSZXA1X:resolved:resolved:minor:2026-11-18T14:13:46+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 14:15:12 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated conversation errors for Free and Go users</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 58m · Opened: Wed, 18 Nov 2026 12:15:02 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

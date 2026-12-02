@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Copilot AI Model Providers"
+  ],
+  "duration": "15 min",
+  "headline": "🟢 GitHub sorted itself out after 15 min",
+  "id": "github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00",
+  "impact": "minor",
+  "incident_id": "4vb3myg6142y",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T13:00:43.634875+00:00",
+  "started_at": "2026-12-02T12:37:44.458000+00:00",
+  "status": "resolved",
+  "title": "Disruption with some GitHub services",
+  "transition": "resolved",
+  "url": "https://stspg.io/pf9wn8kj0jh1"
+ },
+ {
   "body": "We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability. Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available.",
   "components": [],
   "duration": "",
@@ -7688,25 +7708,5 @@
   "title": "Grok Bot is currently degraded",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_9a160a3b12ec99d1"
- },
- {
-  "body": "The issue is resolved and computer use in Grok Bot is working normally again for all users.",
-  "components": [
-   "Grok Bot"
-  ],
-  "duration": "13 min",
-  "headline": "🟢 Cursor has stopped wobbling",
-  "id": "cursor:ps_183910c201a91593:resolved:resolved:minor:2026-11-06T12:03:16+00:00",
-  "impact": "minor",
-  "incident_id": "ps_183910c201a91593",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-06T12:15:49.395064+00:00",
-  "started_at": "2026-11-06T11:49:46+00:00",
-  "status": "resolved",
-  "title": "Computer use in Grok Bot fails for users in a few regions.",
-  "transition": "resolved",
-  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_183910c201a91593"
  }
 ]
