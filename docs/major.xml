@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub is upright again. That took 4h 25m.]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:resolved:resolved:critical:2026-12-02T20:51:24.555000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 21:00:45 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: critical · Status: resolved · Affects: Webhooks, Issues, Pull Requests, Actions · Duration: 4h 25m · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔴 GitHub: Incident with Webhooks and Actions]]></title>
 <link>https://stspg.io/1vhl5mtky7g3</link>

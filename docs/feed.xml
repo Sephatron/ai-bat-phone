@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub is upright again. That took 4h 25m.]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:resolved:resolved:critical:2026-12-02T20:51:24.555000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 21:00:45 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: critical · Status: resolved · Affects: Webhooks, Issues, Pull Requests, Actions · Duration: 4h 25m · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔴 GitHub: Incident with Webhooks and Actions]]></title>
 <link>https://stspg.io/1vhl5mtky7g3</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 18:30:44 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Issues with image and video generation</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 18 Nov 2026 17:59:17 +0000</p><p>The issue that affected image and video generation as well as documents and files should now be resolved. We’ll continue to monitor the situation. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is upright again. That took 10 min.]]></title>
-<link>https://stspg.io/fk7rmpffjd1z</link>
-<guid isPermaLink='false'>baseten:l383p20q1zhp:resolved:resolved:major:2026-11-18T18:19:30.167000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:30:44 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Outage on app.baseten.co. Inference is not affected</strong></p><p>Impact: major · Status: resolved · Affects: Model Management API, Web Application · Duration: 10 min · Opened: Wed, 18 Nov 2026 18:08:36 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/fk7rmpffjd1z">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
