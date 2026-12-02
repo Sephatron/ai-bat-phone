@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Investigating] We are seeing elevated errors on view publishing logs and publishing pane. Agent may also be unable to check your published app's logs. We are working on a fix. Impacted: Publishing, Published Apps",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Replit is sulking, mildly",
+  "id": "replit:53ef17c8-9888-439b-9dcb-43296c5eed83:opened:investigating:minor:2026-12-02T17:45:45.413783+00:00",
+  "impact": "minor",
+  "incident_id": "53ef17c8-9888-439b-9dcb-43296c5eed83",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T17:45:45.413783+00:00",
+  "started_at": "2026-12-02T17:39:46+00:00",
+  "status": "investigating",
+  "title": "Replit Agent is having errors with publishing",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83"
+ },
+ {
   "body": "Issues is experiencing degraded performance. We are continuing to investigate.",
   "components": [
    "Webhooks",
@@ -7696,23 +7714,5 @@
   "title": "Elevated error rates with Brex Cards",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6S2FV5TZWQ753NHRB7BF5K7"
- },
- {
-  "body": "Dedicated deployments, training, and batch inference services are restored. For questions or any issues, please contact your account team or support@fireworks.ai.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 Fireworks AI thinks it's fixed and is watching nervously",
-  "id": "fireworks:01M679955DA5K8S2HMEXDPCBR3:progress:monitoring:none:2026-11-06T18:28:30+00:00",
-  "impact": "none",
-  "incident_id": "01M679955DA5K8S2HMEXDPCBR3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-06T18:30:48.267718+00:00",
-  "started_at": "2026-10-30T20:51:04+00:00",
-  "status": "monitoring",
-  "title": "Service degradation",
-  "transition": "progress",
-  "url": "https://status.fireworks.ai/incidents/01M679955DA5K8S2HMEXDPCBR3"
  }
 ]
