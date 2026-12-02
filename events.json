@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "40 min",
+  "headline": "🟢 Baseten sorted itself out after 40 min",
+  "id": "baseten:rc0h5qj7lqnl:resolved:resolved:minor:2026-12-02T07:43:38.693000+00:00",
+  "impact": "minor",
+  "incident_id": "rc0h5qj7lqnl",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-02T07:45:44.047356+00:00",
+  "started_at": "2026-12-02T07:03:21.124000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors for Kimi-K3 in US",
+  "transition": "resolved",
+  "url": "https://stspg.io/2dm6wbgp3ypc"
+ },
+ {
   "body": "A fix affecting video inputs has been implemented and is being rolling out",
   "components": [
    "Model APIs"
@@ -7690,25 +7710,5 @@
   "title": "ChatGPT Work and Dots Errors",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "5h 09m",
-  "headline": "🟢 Baseten sorted itself out after 5h 09m",
-  "id": "baseten:syzkjznl2fxj:resolved:resolved:minor:2026-11-06T02:44:49.449000+00:00",
-  "impact": "minor",
-  "incident_id": "syzkjznl2fxj",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-06T02:45:47.403359+00:00",
-  "started_at": "2026-11-05T21:35:45.818000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
-  "transition": "resolved",
-  "url": "https://stspg.io/zfd8m82n5j8g"
  }
 ]
