@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Minor grumbles from GitHub]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:opened:investigating:minor:2026-12-02T16:29:48.813000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 16:30:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Webhooks, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>We are investigating delays with Webhooks and Actions workflows.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 GitHub sorted itself out after 15 min]]></title>
 <link>https://stspg.io/pf9wn8kj0jh1</link>
 <guid isPermaLink='false'>github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 15:45:19 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors on GLM-5.3-Flash on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 18 Nov 2026 15:38:17 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/1schy3g4w0wf">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 ElevenLabs is a bit under the weather]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:opened:investigating:minor:2026-11-18T15:41:47+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 15:45:19 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’re now seeing that some agent conversations are impacted by this issue. We’re still investigating this and will continue to post updates as they become available.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Minor grumbles from GitHub]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:opened:investigating:minor:2026-12-02T16:29:48.813000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 16:30:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Webhooks, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>We are investigating delays with Webhooks and Actions workflows.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 GitHub sorted itself out after 15 min]]></title>
 <link>https://stspg.io/pf9wn8kj0jh1</link>
 <guid isPermaLink='false'>github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 12:45:12 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: resolved · Duration: 19 min · Opened: Wed, 18 Nov 2026 12:11:27 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 OpenAI knows what it did]]></title>
-<link>https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X</link>
-<guid isPermaLink='false'>openai:01M7Q99XRGP8T4DWJN8DSZXA1X:opened:identified:minor:2026-11-18T12:15:02+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 12:15:12 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated conversation errors for Free and Go users</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 12:15:02 +0000</p><p>We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

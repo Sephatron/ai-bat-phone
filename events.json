@@ -1,5 +1,26 @@
 [
  {
+  "body": "We are investigating delays with Webhooks and Actions workflows.",
+  "components": [
+   "Webhooks",
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from GitHub",
+  "id": "github:121bhnw0ptrb:opened:investigating:minor:2026-12-02T16:29:48.813000+00:00",
+  "impact": "minor",
+  "incident_id": "121bhnw0ptrb",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T16:30:43.734858+00:00",
+  "started_at": "2026-12-02T16:26:01.671000+00:00",
+  "status": "investigating",
+  "title": "Incident with Webhooks and Actions",
+  "transition": "opened",
+  "url": "https://stspg.io/1vhl5mtky7g3"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Copilot AI Model Providers"
@@ -7688,25 +7709,5 @@
   "title": "Still watching 21 provider status pages",
   "transition": "alive",
   "url": "https://sephatron.github.io/ai-bat-phone"
- },
- {
-  "body": "Grok Bot is currently degraded, and our team is investigating.",
-  "components": [
-   "Grok Bot"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is having a wobble",
-  "id": "cursor:ps_9a160a3b12ec99d1:opened:investigating:minor:2026-11-06T13:57:57+00:00",
-  "impact": "minor",
-  "incident_id": "ps_9a160a3b12ec99d1",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-06T14:00:49.595290+00:00",
-  "started_at": "2026-11-06T13:57:57+00:00",
-  "status": "investigating",
-  "title": "Grok Bot is currently degraded",
-  "transition": "opened",
-  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_9a160a3b12ec99d1"
  }
 ]
