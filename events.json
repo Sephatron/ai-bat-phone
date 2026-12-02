@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Identified] We are currently experiencing an issue causing new deployments and updates to published apps to fail. We have identified the root cause and are actively working on a fix. We will share another update as soon as deployments begin recovering. Impacted: Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 Replit has identified the problem. Fix pending.",
+  "id": "replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:opened:identified:minor:2026-12-02T07:00:45.485590+00:00",
+  "impact": "minor",
+  "incident_id": "b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-02T07:00:45.485590+00:00",
+  "started_at": "2026-12-02T06:48:32+00:00",
+  "status": "identified",
+  "title": "New deployments and publishing are currently failing",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc"
+ },
+ {
   "body": "[Resolved] We have resolved the issue. Impacted: Replit Agent",
   "components": [],
   "duration": "",
@@ -7698,27 +7716,6 @@
   "status": "monitoring",
   "title": "Degraded performance for multiple GitHub services",
   "transition": "progress",
-  "url": "https://stspg.io/s5bs6jn41fwh"
- },
- {
-  "body": "We are investigating reports of degraded performance for Actions and Pages",
-  "components": [
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "🟠 GitHub is sulking, mildly",
-  "id": "github:pfbmpxxfq1cy:opened:investigating:minor:2026-11-05T23:36:06.335000+00:00",
-  "impact": "minor",
-  "incident_id": "pfbmpxxfq1cy",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-05T23:45:47.303920+00:00",
-  "started_at": "2026-11-05T23:36:06.109000+00:00",
-  "status": "investigating",
-  "title": "Degraded performance for multiple GitHub services",
-  "transition": "opened",
   "url": "https://stspg.io/s5bs6jn41fwh"
  }
 ]

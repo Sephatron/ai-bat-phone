@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Replit has identified the problem. Fix pending.]]></title>
+<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
+<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:opened:identified:minor:2026-12-02T07:00:45.485590+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:00:45 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 06:48:32 +0000</p><p>[Identified] We are currently experiencing an issue causing new deployments and updates to published apps to fail. We have identified the root cause and are actively working on a fix. We will share another update as soon as deployments begin recovering. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Replit is fine again]]></title>
 <link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 02:45:18 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 38 min · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Baseten is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/jxl9hg90yg08</link>
-<guid isPermaLink='false'>baseten:g2fm66c8w70d:progress:monitoring:minor:2026-11-18T02:19:16.224000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 02:30:19 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

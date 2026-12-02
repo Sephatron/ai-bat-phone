@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Replit has identified the problem. Fix pending.]]></title>
+<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
+<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:opened:identified:minor:2026-12-02T07:00:45.485590+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:00:45 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 06:48:32 +0000</p><p>[Identified] We are currently experiencing an issue causing new deployments and updates to published apps to fail. We have identified the root cause and are actively working on a fix. We will share another update as soon as deployments begin recovering. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Replit is fine again]]></title>
 <link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 01:45:11 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors affecting the Google Docs connector</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 31 min · Opened: Wed, 18 Nov 2026 01:13:15 +0000</p><p>The issue affecting editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:19 PT on November 17 / 00:19 UTC on November 18 to 17:33 PT on November 17 / 01:33 UTC on November 18.</p><p><a href="https://stspg.io/qz7tfhb7sl68">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from Claude]]></title>
-<link>https://stspg.io/qz7tfhb7sl68</link>
-<guid isPermaLink='false'>anthropic:6prv10gjdpz1:opened:investigating:minor:2026-11-18T01:13:15.238000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 01:15:15 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors affecting the Google Docs connector</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai · Opened: Wed, 18 Nov 2026 01:13:15 +0000</p><p>We are investigating elevated errors when editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork. Reading documents is not affected. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/qz7tfhb7sl68">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
