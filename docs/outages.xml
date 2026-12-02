@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Baseten has applied a fix and is holding its breath]]></title>
+<link>https://stspg.io/2dm6wbgp3ypc</link>
+<guid isPermaLink='false'>baseten:rc0h5qj7lqnl:progress:monitoring:minor:2026-12-02T07:23:47.895000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 07:30:45 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors for Kimi-K3 in US</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 02 Dec 2026 07:03:21 +0000</p><p>A fix affecting video inputs has been implemented and is being rolling out</p><p><a href="https://stspg.io/2dm6wbgp3ypc">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Replit thinks it's fixed and is watching nervously]]></title>
 <link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
 <guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:progress:monitoring:minor:2026-12-02T07:15:43.873447+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 02:45:18 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 38 min · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Baseten is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/jxl9hg90yg08</link>
-<guid isPermaLink='false'>baseten:g2fm66c8w70d:progress:monitoring:minor:2026-11-18T02:19:16.224000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 02:30:19 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated TTFT on Kimi K3 on MAPIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 18 Nov 2026 01:54:10 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/jxl9hg90yg08">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
