@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔺 GitHub went from annoying to actual]]></title>
+<link>https://stspg.io/1vhl5mtky7g3</link>
+<guid isPermaLink='false'>github:121bhnw0ptrb:escalated:investigating:major:2026-12-02T16:34:26.750000+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 16:45:43 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: investigating · Affects: Webhooks, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>Actions is experiencing degraded availability. We are continuing to investigate.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 GitHub is upright again. That took 1h 45m.]]></title>
 <link>https://stspg.io/y5qt5d0rtsxh</link>
 <guid isPermaLink='false'>github:r2ffm5ty5sfc:resolved:resolved:major:2026-12-01T23:12:41.194000+00:00</guid>
@@ -1000,14 +1008,6 @@
 <pubDate>Mon, 09 Nov 2026 11:30:49 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: investigating · Affects: Webhooks, Actions · Opened: Mon, 09 Nov 2026 10:00:35 +0000</p><p>Webhooks is experiencing degraded availability. We are continuing to investigate.</p><p><a href="https://stspg.io/4vdghm7tycm4">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[📡 Still watching. Nothing to report.]]></title>
-<link>https://sephatron.github.io/ai-bat-phone</link>
-<guid isPermaLink='false'>meta:all:alive:2026-11-06</guid>
-<pubDate>Fri, 06 Nov 2026 14:45:46 +0000</pubDate>
-<category>AI Bat Phone</category>
-<description><![CDATA[<p><strong>Still watching 21 provider status pages</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.</p><p><a href="https://sephatron.github.io/ai-bat-phone">AI Bat Phone status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

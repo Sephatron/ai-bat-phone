@@ -1,5 +1,26 @@
 [
  {
+  "body": "Actions is experiencing degraded availability. We are continuing to investigate.",
+  "components": [
+   "Webhooks",
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🔺 GitHub went from annoying to actual",
+  "id": "github:121bhnw0ptrb:escalated:investigating:major:2026-12-02T16:34:26.750000+00:00",
+  "impact": "major",
+  "incident_id": "121bhnw0ptrb",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T16:45:43.685648+00:00",
+  "started_at": "2026-12-02T16:26:01.671000+00:00",
+  "status": "investigating",
+  "title": "Incident with Webhooks and Actions",
+  "transition": "escalated",
+  "url": "https://stspg.io/1vhl5mtky7g3"
+ },
+ {
   "body": "We are investigating delays with Webhooks and Actions workflows.",
   "components": [
    "Webhooks",
@@ -7691,23 +7712,5 @@
   "title": "Grok Bot is currently degraded",
   "transition": "resolved",
   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_9a160a3b12ec99d1"
- },
- {
-  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
-  "components": [],
-  "duration": "",
-  "headline": "📡 Still watching. Nothing to report.",
-  "id": "meta:all:alive:2026-11-06",
-  "impact": "none",
-  "incident_id": "monitor",
-  "kind": "meta",
-  "provider_key": "batphone",
-  "provider_name": "AI Bat Phone",
-  "published_at": "2026-11-06T14:45:46.915556+00:00",
-  "started_at": "2026-11-06T14:45:46.915556+00:00",
-  "status": "alive",
-  "title": "Still watching 21 provider status pages",
-  "transition": "alive",
-  "url": "https://sephatron.github.io/ai-bat-phone"
  }
 ]
