@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
+  "id": "openai:01M8T24AK7PJH9Z9TBXH58SY6X:progress:monitoring:minor:2026-12-02T00:43:42+00:00",
+  "impact": "minor",
+  "incident_id": "01M8T24AK7PJH9Z9TBXH58SY6X",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-02T00:45:52.672245+00:00",
+  "started_at": "2026-12-02T00:23:04+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X"
+ },
+ {
   "body": "We are investigating errors affecting ChatGPT users on paid plans when starting conversations.",
   "components": [],
   "duration": "",
@@ -7709,23 +7727,5 @@
   "title": "Incident with Actions",
   "transition": "resolved",
   "url": "https://stspg.io/lv4q3xm9r0rk"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI has applied a fix and is holding its breath",
-  "id": "openai:01M6P50GPP1V98EF8MJ9SH393R:progress:monitoring:minor:2026-11-05T17:05:56+00:00",
-  "impact": "minor",
-  "incident_id": "01M6P50GPP1V98EF8MJ9SH393R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-05T17:15:47.733560+00:00",
-  "started_at": "2026-11-05T15:25:03+00:00",
-  "status": "monitoring",
-  "title": "ChatGPT Work and Dots Errors",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M6P50GPP1V98EF8MJ9SH393R"
  }
 ]

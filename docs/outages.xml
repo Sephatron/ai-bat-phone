@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X</link>
+<guid isPermaLink='false'>openai:01M8T24AK7PJH9Z9TBXH58SY6X:progress:monitoring:minor:2026-12-02T00:43:42+00:00</guid>
+<pubDate>Wed, 02 Dec 2026 00:45:52 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 00:23:04 +0000</p><p>We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.</p><p><a href="https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from OpenAI]]></title>
 <link>https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X</link>
 <guid isPermaLink='false'>openai:01M8T24AK7PJH9Z9TBXH58SY6X:opened:investigating:minor:2026-12-02T00:23:04+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 17 Nov 2026 20:00:14 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Costs API data is delayed</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 17 Nov 2026 17:46:15 +0000</p><p>We've pushed a fix and are monitoring the recovery.</p><p><a href="https://status.openai.com/incidents/01M7N9VNR6X5SEC90M1YCDB36D">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Claude has identified the problem. Fix pending.]]></title>
-<link>https://stspg.io/3tl6h35nnzwm</link>
-<guid isPermaLink='false'>anthropic:1lglzf469c0z:opened:identified:major:2026-11-17T18:56:06.196000+00:00</guid>
-<pubDate>Tue, 17 Nov 2026 19:00:15 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to sign in with Apple on claude.ai and the Claude iOS app</strong></p><p>Impact: major · Status: identified · Affects: claude.ai · Opened: Tue, 17 Nov 2026 18:55:53 +0000</p><p>We have identified the cause of the issue affecting claude.ai and are working on a fix. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/3tl6h35nnzwm">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
