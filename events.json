@@ -1,5 +1,23 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [],
+  "duration": "42 min",
+  "headline": "🟢 GitHub sorted itself out after 42 min",
+  "id": "github:fz3np48rbd0h:resolved:resolved:minor:2026-12-02T23:06:36.535000+00:00",
+  "impact": "minor",
+  "incident_id": "fz3np48rbd0h",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-02T23:15:43.331596+00:00",
+  "started_at": "2026-12-02T22:24:24.867000+00:00",
+  "status": "resolved",
+  "title": "Disruption with some GitHub services",
+  "transition": "resolved",
+  "url": "https://stspg.io/y9p49lzj0f3f"
+ },
+ {
   "body": "We are investigating delays in notification delivery. Some notifications, including email, web and mobile notifications, may arrive more than an hour late. We are working to process the backlog and will provide another update within 30 minutes.",
   "components": [],
   "duration": "",
@@ -7711,23 +7729,5 @@
   "title": "Service Degradation for GLM 5.3 Flash US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6SVDXC2R7FKGW03V1JA7DCE"
- },
- {
-  "body": "Our vendor reports that its upstream provider has implemented changes and project creation in US-West-2 is recovering.",
-  "components": [],
-  "duration": "1h 21m",
-  "headline": "🟢 Lovable is fine again",
-  "id": "lovable:01M6SNXJCK95HGXBSNKM8ZQSX4:resolved:resolved:minor:2026-11-07T01:39:17+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SNXJCK95HGXBSNKM8ZQSX4",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-07T01:45:48.184105+00:00",
-  "started_at": "2026-11-07T00:18:16+00:00",
-  "status": "resolved",
-  "title": "Degraded Lovable Cloud project creation",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M6SNXJCK95HGXBSNKM8ZQSX4"
  }
 ]
