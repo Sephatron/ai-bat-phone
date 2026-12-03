@@ -1,5 +1,25 @@
 [
  {
+  "body": "Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 对话服务(Chatservice)",
+  "components": [
+   "对话服务(Chatservice)"
+  ],
+  "duration": "",
+  "headline": "🟠 DeepSeek is a bit under the weather",
+  "id": "deepseek:urn:flashduty:change:7337214859312:opened:investigating:minor:2026-12-03T22:30:28.447949+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7337214859312",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-03T22:30:28.447949+00:00",
+  "started_at": "2026-12-03T22:28:17+00:00",
+  "status": "investigating",
+  "title": "DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7337214859312"
+ },
+ {
   "body": "Between 1:30PM UTC and 4:30PM UTC, we observed intermittently elevated tail latencies for TTS requests. Brief bursts of timeouts also occurred between 4:13PM UTC and 4:27PM UTC, affecting less than 1% of requests. We have applied mitigations and performance has stabilized, with no widespread active impact at this time. Our engineering team is rolling out additional stability improvements and actively monitoring to ensure full resolution.",
   "components": [],
   "duration": "",
@@ -7705,23 +7725,5 @@
   "title": "Degraded performance for Claude Fable 5.1",
   "transition": "opened",
   "url": "https://stspg.io/3m3q1nwb142k"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "14 min",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M6THM4N52KH9BG50H1ESKAXR:resolved:resolved:minor:2026-11-07T08:36:30+00:00",
-  "impact": "minor",
-  "incident_id": "01M6THM4N52KH9BG50H1ESKAXR",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T08:45:47.826597+00:00",
-  "started_at": "2026-11-07T08:22:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6THM4N52KH9BG50H1ESKAXR"
  }
 ]

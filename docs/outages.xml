@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 DeepSeek is a bit under the weather]]></title>
+<link>https://status.deepseek.com/incidents/7337214859312</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7337214859312:opened:investigating:minor:2026-12-03T22:30:28.447949+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 22:30:28 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）</strong></p><p>Impact: minor · Status: investigating · Affects: 对话服务(Chatservice) · Opened: Thu, 03 Dec 2026 22:28:17 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 对话服务(Chatservice)</p><p><a href="https://status.deepseek.com/incidents/7337214859312">DeepSeek status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
 <link>https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB</link>
 <guid isPermaLink='false'>elevenlabs:01M8YR9NN4TCBXYHJYGQG35BKB:opened:monitoring:minor:2026-12-03T20:07:25+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 21:45:44 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: monitoring · Affects: AI Gateway, Observability, Queues, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>A fix has been implemented, and recovery is in process. We are monitoring the results and will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 ElevenLabs has stopped wobbling]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:minor:2026-11-18T21:02:57+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 21:15:39 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: resolved · Duration: 5h 28m · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>Systems are now operational across all products. We will post a root cause analysis after an extensive review.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

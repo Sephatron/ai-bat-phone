@@ -2638,6 +2638,12 @@
    "status": "resolved",
    "updated_at": "2026-12-01T07:16:07+00:00"
   },
+  "deepseek:urn:flashduty:change:7337214859312": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-03T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-03T22:28:17+00:00"
+  },
   "elevenlabs:01KRQVQPKYHJ3QZ1ZXY581ZZ1Q": {
    "impact": "major",
    "last_seen_at": "2026-09-06T00:00:00+00:00",
