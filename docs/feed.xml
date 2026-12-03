@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
+<link>https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB</link>
+<guid isPermaLink='false'>elevenlabs:01M8YR9NN4TCBXYHJYGQG35BKB:opened:monitoring:minor:2026-12-03T20:07:25+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 20:15:24 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Intermittent Elevated Tail Latency and Connection Timeouts</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 03 Dec 2026 20:07:25 +0000</p><p>Between 1:30PM UTC and 4:30PM UTC, we observed intermittently elevated tail latencies for TTS requests. Brief bursts of timeouts also occurred between 4:13PM UTC and 4:27PM UTC, affecting less than 1% of requests. We have applied mitigations and performance has stabilized, with no widespread active impact at this time. Our engineering team is rolling out additional stability improvements and actively monitoring to ensure full resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Lovable is fine again]]></title>
 <link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
 <guid isPermaLink='false'>lovable:01M8Y4Y8SV25WVQWK5CE8H5FH6:resolved:resolved:minor:2026-12-03T14:45:54+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 01:15:39 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: investigating · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>We are actively investigating an outage for Kimi K3.1 Pro</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Vercel lives. Pick your tools back up.]]></title>
-<link>https://stspg.io/mskmcg5p67tp</link>
-<guid isPermaLink='false'>vercel:c83fx5n8008f:resolved:resolved:major:2026-11-18T23:53:54.366000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 00:00:39 +0000</pubDate>
-<category>Vercel</category>
-<description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: resolved · Affects: AI Gateway, Observability, Queues, Workflow · Duration: 3h 09m · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

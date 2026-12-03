@@ -1,5 +1,23 @@
 [
  {
+  "body": "Between 1:30PM UTC and 4:30PM UTC, we observed intermittently elevated tail latencies for TTS requests. Brief bursts of timeouts also occurred between 4:13PM UTC and 4:27PM UTC, affecting less than 1% of requests. We have applied mitigations and performance has stabilized, with no widespread active impact at this time. Our engineering team is rolling out additional stability improvements and actively monitoring to ensure full resolution.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 ElevenLabs has applied a fix and is holding its breath",
+  "id": "elevenlabs:01M8YR9NN4TCBXYHJYGQG35BKB:opened:monitoring:minor:2026-12-03T20:07:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M8YR9NN4TCBXYHJYGQG35BKB",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-03T20:15:24.121353+00:00",
+  "started_at": "2026-12-03T20:07:25+00:00",
+  "status": "monitoring",
+  "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
+  "transition": "opened",
+  "url": "https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB"
+ },
+ {
   "body": "This incident has been resolved. Access to Lovable, login, and published apps are working normally again. All systems are operating normally.",
   "components": [],
   "duration": "16 min",
@@ -7704,24 +7722,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6THM4N52KH9BG50H1ESKAXR"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is having a wobble",
-  "id": "fireworks:01M6THM4N52KH9BG50H1ESKAXR:opened:investigating:minor:2026-11-07T08:22:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M6THM4N52KH9BG50H1ESKAXR",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T08:30:48.175382+00:00",
-  "started_at": "2026-11-07T08:22:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6THM4N52KH9BG50H1ESKAXR"
  }
 ]
