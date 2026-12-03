@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating reports of degraded availability for Copilot AI Model Providers",
+  "components": [
+   "Copilot AI Model Providers"
+  ],
+  "duration": "",
+  "headline": "🔴 Tools down: GitHub is broken",
+  "id": "github:1hp0szvgfvx1:opened:investigating:critical:2026-12-03T11:29:40.767000+00:00",
+  "impact": "critical",
+  "incident_id": "1hp0szvgfvx1",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-03T11:30:22.815864+00:00",
+  "started_at": "2026-12-03T11:29:40.624000+00:00",
+  "status": "investigating",
+  "title": "Disruption with some GitHub services",
+  "transition": "opened",
+  "url": "https://stspg.io/44r0zc0cdyxh"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "28 min",
@@ -7711,23 +7731,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M6SPSBQB0S13V2GX5V4QBY8E"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "10 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 10 min",
-  "id": "fireworks:01M6SW94PVHCMN7DSFN4FW6NH3:resolved:resolved:minor:2026-11-07T02:19:40+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SW94PVHCMN7DSFN4FW6NH3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T02:30:50.426586+00:00",
-  "started_at": "2026-11-07T02:09:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6SW94PVHCMN7DSFN4FW6NH3"
  }
 ]

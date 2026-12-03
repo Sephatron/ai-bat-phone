@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: GitHub is broken]]></title>
+<link>https://stspg.io/44r0zc0cdyxh</link>
+<guid isPermaLink='false'>github:1hp0szvgfvx1:opened:investigating:critical:2026-12-03T11:29:40.767000+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 11:30:22 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Affects: Copilot AI Model Providers · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>We are investigating reports of degraded availability for Copilot AI Model Providers</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X</link>
 <guid isPermaLink='false'>fireworks:01M8WQZPNW9RJYVJTAZKPX498X:resolved:resolved:minor:2026-12-03T01:51:58+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 21:00:49 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: identified · Affects: AI Gateway, Observability, Queues, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>The issue has been identified and a fix is being implemented.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Vercel is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/mskmcg5p67tp</link>
-<guid isPermaLink='false'>vercel:c83fx5n8008f:opened:investigating:major:2026-11-18T20:44:33.727000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 20:45:40 +0000</pubDate>
-<category>Vercel</category>
-<description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: investigating · Affects: AI Gateway, Observability, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>We are investigating an issue where observability and billing data is delayed. Run status on the Workflows dashboard on Vercel may be reported as “pending” even though the run may have already started or finished. Observability data on the AI Gateway dashboard is delayed and users may see low traffic. We will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -4330,6 +4330,12 @@
    "status": "resolved",
    "updated_at": "2026-12-01T19:14:39.371000+00:00"
   },
+  "github:1hp0szvgfvx1": {
+   "impact": "critical",
+   "last_seen_at": "2026-12-03T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-03T11:29:40.767000+00:00"
+  },
   "github:1t7x65n7kvt1": {
    "impact": "minor",
    "last_seen_at": "2026-10-23T00:00:00+00:00",

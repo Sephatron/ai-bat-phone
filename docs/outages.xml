@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: GitHub is broken]]></title>
+<link>https://stspg.io/44r0zc0cdyxh</link>
+<guid isPermaLink='false'>github:1hp0szvgfvx1:opened:investigating:critical:2026-12-03T11:29:40.767000+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 11:30:22 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Affects: Copilot AI Model Providers · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>We are investigating reports of degraded availability for Copilot AI Model Providers</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X</link>
 <guid isPermaLink='false'>fireworks:01M8WQZPNW9RJYVJTAZKPX498X:resolved:resolved:minor:2026-12-03T01:51:58+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 18:45:40 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’ve identified the cause of the ongoing US residency degradation and have begun stabilizing the underlying systems. Median response times have partially recovered, and some users may still experience intermittent errors and elevated latency across the following products: - TTS, STT &amp; Music — partial elevated latency and some failing requests - Voices &amp; API — elevated latency and intermittent errors when fetching or loading voices - Dubbing — elevated failure rate and delays (showing early signs of improvement) - Creative &amp; Dashboard UI — slowness and issues loading pages - ElevenAgents — ou…</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable has stopped wobbling]]></title>
-<link>https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J</link>
-<guid isPermaLink='false'>lovable:01M7QX08RHE6NTPPEPPAHA714J:resolved:resolved:minor:2026-11-18T18:37:11+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:45:40 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Issues with image and video generation</strong></p><p>Impact: minor · Status: resolved · Duration: 37 min · Opened: Wed, 18 Nov 2026 17:59:17 +0000</p><p>This should now be resolved. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
