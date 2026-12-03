@@ -1,5 +1,25 @@
 [
  {
+  "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice)",
+  "components": [
+   "对话服务(Chatservice)"
+  ],
+  "duration": "",
+  "headline": "🟢 DeepSeek is fine again",
+  "id": "deepseek:urn:flashduty:change:7337214859312:resolved:resolved:minor:2026-12-03T22:45:22.910341+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7337214859312",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-03T22:45:22.910341+00:00",
+  "started_at": "2026-12-03T22:28:17+00:00",
+  "status": "resolved",
+  "title": "DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）",
+  "transition": "resolved",
+  "url": "https://status.deepseek.com/incidents/7337214859312"
+ },
+ {
   "body": "Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 对话服务(Chatservice)",
   "components": [
    "对话服务(Chatservice)"
@@ -7701,29 +7721,6 @@
   "status": "monitoring",
   "title": "Degraded performance for Claude Fable 5.1",
   "transition": "progress",
-  "url": "https://stspg.io/3m3q1nwb142k"
- },
- {
-  "body": "We are investigating elevated errors on requests to Claude Fable 5.1. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "🟠 Claude is a bit under the weather",
-  "id": "anthropic:kw2lxj1th04c:opened:investigating:minor:2026-11-08T08:28:33.134000+00:00",
-  "impact": "minor",
-  "incident_id": "kw2lxj1th04c",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-08T08:30:48.630585+00:00",
-  "started_at": "2026-11-08T08:28:32.806000+00:00",
-  "status": "investigating",
-  "title": "Degraded performance for Claude Fable 5.1",
-  "transition": "opened",
   "url": "https://stspg.io/3m3q1nwb142k"
  }
 ]
