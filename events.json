@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "28 min",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01M8WQZPNW9RJYVJTAZKPX498X:resolved:resolved:minor:2026-12-03T01:51:58+00:00",
+  "impact": "minor",
+  "incident_id": "01M8WQZPNW9RJYVJTAZKPX498X",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-03T02:00:44.201707+00:00",
+  "started_at": "2026-12-03T01:23:30+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM 5.3 Flash",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X"
+ },
+ {
   "body": "We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7711,23 +7729,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M6SW94PVHCMN7DSFN4FW6NH3"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "24 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M6SVDXC2R7FKGW03V1JA7DCE:resolved:resolved:minor:2026-11-07T02:18:40+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SVDXC2R7FKGW03V1JA7DCE",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T02:30:50.426586+00:00",
-  "started_at": "2026-11-07T01:54:34+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6SVDXC2R7FKGW03V1JA7DCE"
  }
 ]

@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 01:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 02:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X</link>
+<guid isPermaLink='false'>fireworks:01M8WQZPNW9RJYVJTAZKPX498X:resolved:resolved:minor:2026-12-03T01:51:58+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 02:00:44 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 28 min · Opened: Thu, 03 Dec 2026 01:23:30 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Fireworks AI has a limp, not a break]]></title>
 <link>https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 20:45:40 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: investigating · Affects: AI Gateway, Observability, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>We are investigating an issue where observability and billing data is delayed. Run status on the Workflows dashboard on Vercel may be reported as “pending” even though the run may have already started or finished. Observability data on the AI Gateway dashboard is delayed and users may see low traffic. We will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:monitoring:minor:2026-11-18T20:32:07+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 20:45:40 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>After further observation, latency is back to normal levels and we’re seeing a reduction in error rates across all products. We’re currently still monitoring to confirm resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
