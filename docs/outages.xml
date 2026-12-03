@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[📵 Perplexity is unreadable — silence here means unknown, not fine]]></title>
+<link>https://status.perplexity.com</link>
+<guid isPermaLink='false'>meta:perplexity:unreachable:2026-12-03T00:00:00+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 01:00:48 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>AI Bat Phone cannot read Perplexity's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 GitHub sorted itself out after 42 min]]></title>
 <link>https://stspg.io/y9p49lzj0f3f</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 18:30:44 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Issues with image and video generation</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 18 Nov 2026 17:59:17 +0000</p><p>The issue that affected image and video generation as well as documents and files should now be resolved. We’ll continue to monitor the situation. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is upright again. That took 10 min.]]></title>
-<link>https://stspg.io/fk7rmpffjd1z</link>
-<guid isPermaLink='false'>baseten:l383p20q1zhp:resolved:resolved:major:2026-11-18T18:19:30.167000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:30:44 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Outage on app.baseten.co. Inference is not affected</strong></p><p>Impact: major · Status: resolved · Affects: Model Management API, Web Application · Duration: 10 min · Opened: Wed, 18 Nov 2026 18:08:36 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/fk7rmpffjd1z">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

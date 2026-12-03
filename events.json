@@ -1,5 +1,23 @@
 [
  {
+  "body": "https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format",
+  "components": [],
+  "duration": "",
+  "headline": "📵 Perplexity is unreadable — silence here means unknown, not fine",
+  "id": "meta:perplexity:unreachable:2026-12-03T00:00:00+00:00",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "perplexity",
+  "provider_name": "Perplexity",
+  "published_at": "2026-12-03T01:00:48.495440+00:00",
+  "started_at": "2026-12-03T00:00:00+00:00",
+  "status": "unreachable",
+  "title": "AI Bat Phone cannot read Perplexity's status page",
+  "transition": "unreachable",
+  "url": "https://status.perplexity.com"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [],
   "duration": "42 min",
@@ -7711,23 +7729,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M6SW94PVHCMN7DSFN4FW6NH3"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Flash US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is a bit under the weather",
-  "id": "fireworks:01M6SVDXC2R7FKGW03V1JA7DCE:opened:investigating:minor:2026-11-07T01:54:34+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SVDXC2R7FKGW03V1JA7DCE",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T02:00:48.084190+00:00",
-  "started_at": "2026-11-07T01:54:34+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Flash US",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M6SVDXC2R7FKGW03V1JA7DCE"
  }
 ]

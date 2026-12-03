@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[📵 Perplexity is unreadable — silence here means unknown, not fine]]></title>
+<link>https://status.perplexity.com</link>
+<guid isPermaLink='false'>meta:perplexity:unreachable:2026-12-03T00:00:00+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 01:00:48 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>AI Bat Phone cannot read Perplexity's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 GitHub sorted itself out after 42 min]]></title>
 <link>https://stspg.io/y9p49lzj0f3f</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 18:45:40 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’ve identified the cause of the ongoing US residency degradation and have begun stabilizing the underlying systems. Median response times have partially recovered, and some users may still experience intermittent errors and elevated latency across the following products: - TTS, STT &amp; Music — partial elevated latency and some failing requests - Voices &amp; API — elevated latency and intermittent errors when fetching or loading voices - Dubbing — elevated failure rate and delays (showing early signs of improvement) - Creative &amp; Dashboard UI — slowness and issues loading pages - ElevenAgents — ou…</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable has stopped wobbling]]></title>
-<link>https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J</link>
-<guid isPermaLink='false'>lovable:01M7QX08RHE6NTPPEPPAHA714J:resolved:resolved:minor:2026-11-18T18:37:11+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:45:40 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Issues with image and video generation</strong></p><p>Impact: minor · Status: resolved · Duration: 37 min · Opened: Wed, 18 Nov 2026 17:59:17 +0000</p><p>This should now be resolved. Thank you for your patience.</p><p><a href="https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

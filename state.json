@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-03T00:00:00+00:00",
+ "heartbeat": "2026-12-03T01:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -52,7 +52,7 @@
    "last_error": "https://status.openrouter.ai/incidents.rss returned HTTP 403"
   },
   "perplexity": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "failing_since": "2026-12-03T00:00:00+00:00",
    "last_error": "https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format"
   },
