@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 14:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 15:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Lovable is fine again]]></title>
+<link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
+<guid isPermaLink='false'>lovable:01M8Y4Y8SV25WVQWK5CE8H5FH6:resolved:resolved:minor:2026-12-03T14:45:54+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 15:00:28 +0000</pubDate>
+<category>Lovable</category>
+<description><![CDATA[<p><strong>Lovable and published apps unavailable for many users</strong></p><p>Impact: minor · Status: resolved · Duration: 16 min · Opened: Thu, 03 Dec 2026 14:29:09 +0000</p><p>This incident has been resolved. Access to Lovable, login, and published apps are working normally again. All systems are operating normally.</p><p><a href="https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6">Lovable status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Lovable is a bit under the weather]]></title>
 <link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 00:00:39 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: resolved · Affects: AI Gateway, Observability, Queues, Workflow · Duration: 3h 09m · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Vercel has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/mskmcg5p67tp</link>
-<guid isPermaLink='false'>vercel:c83fx5n8008f:progress:monitoring:major:2026-11-18T21:30:30.308000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 21:45:44 +0000</pubDate>
-<category>Vercel</category>
-<description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: monitoring · Affects: AI Gateway, Observability, Queues, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>A fix has been implemented, and recovery is in process. We are monitoring the results and will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
