@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub is upright again. That took 28 min.]]></title>
+<link>https://stspg.io/44r0zc0cdyxh</link>
+<guid isPermaLink='false'>github:1hp0szvgfvx1:resolved:resolved:critical:2026-12-03T11:57:59.011000+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:28 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: resolved · Affects: Copilot AI Model Providers · Duration: 28 min · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔴 Tools down: GitHub is broken]]></title>
 <link>https://stspg.io/44r0zc0cdyxh</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 20:45:40 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>After further observation, latency is back to normal levels and we’re seeing a reduction in error rates across all products. We’re currently still monitoring to confirm resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 ElevenLabs knows what it did]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:identified:minor:2026-11-18T18:36:00+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:45:40 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’ve identified the cause of the ongoing US residency degradation and have begun stabilizing the underlying systems. Median response times have partially recovered, and some users may still experience intermittent errors and elevated latency across the following products: - TTS, STT &amp; Music — partial elevated latency and some failing requests - Voices &amp; API — elevated latency and intermittent errors when fetching or loading voices - Dubbing — elevated failure rate and delays (showing early signs of improvement) - Creative &amp; Dashboard UI — slowness and issues loading pages - ElevenAgents — ou…</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

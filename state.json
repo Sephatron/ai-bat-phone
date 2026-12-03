@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-03T11:00:00+00:00",
+ "heartbeat": "2026-12-03T12:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -4333,8 +4333,8 @@
   "github:1hp0szvgfvx1": {
    "impact": "critical",
    "last_seen_at": "2026-12-03T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-03T11:43:11.179000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-03T11:57:59.011000+00:00"
   },
   "github:1t7x65n7kvt1": {
    "impact": "minor",

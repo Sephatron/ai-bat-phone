@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Copilot AI Model Providers"
+  ],
+  "duration": "28 min",
+  "headline": "🟢 GitHub is upright again. That took 28 min.",
+  "id": "github:1hp0szvgfvx1:resolved:resolved:critical:2026-12-03T11:57:59.011000+00:00",
+  "impact": "critical",
+  "incident_id": "1hp0szvgfvx1",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-03T12:00:28.761679+00:00",
+  "started_at": "2026-12-03T11:29:40.624000+00:00",
+  "status": "resolved",
+  "title": "Disruption with some GitHub services",
+  "transition": "resolved",
+  "url": "https://stspg.io/44r0zc0cdyxh"
+ },
+ {
   "body": "We are investigating reports of degraded availability for Copilot AI Model Providers",
   "components": [
    "Copilot AI Model Providers"
@@ -7713,23 +7733,5 @@
   "title": "DeepSeek 网页/API 部分中断（DeepSeek Web/API Partially Unavailable）",
   "transition": "opened",
   "url": "https://status.deepseek.com/incidents/7219383236287"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "2h 07m",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M6SPSBQB0S13V2GX5V4QBY8E:resolved:resolved:minor:2026-11-07T02:40:31+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SPSBQB0S13V2GX5V4QBY8E",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T02:45:46.976657+00:00",
-  "started_at": "2026-11-07T00:33:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M6SPSBQB0S13V2GX5V4QBY8E"
  }
 ]
