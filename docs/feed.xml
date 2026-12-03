@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Lovable is a bit under the weather]]></title>
+<link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
+<guid isPermaLink='false'>lovable:01M8Y4Y8SV25WVQWK5CE8H5FH6:opened:investigating:minor:2026-12-03T14:29:09+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 14:30:25 +0000</pubDate>
+<category>Lovable</category>
+<description><![CDATA[<p><strong>Lovable and published apps unavailable for many users</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 03 Dec 2026 14:29:09 +0000</p><p>Many requests to Lovable are failing. You may not be able to sign in, open your projects, or use connectors, and published apps may not load. Retrying sometimes works. We’re investigating the cause of this issue.</p><p><a href="https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6">Lovable status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 GitHub is upright again. That took 28 min.]]></title>
 <link>https://stspg.io/44r0zc0cdyxh</link>
 <guid isPermaLink='false'>github:1hp0szvgfvx1:resolved:resolved:critical:2026-12-03T11:57:59.011000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 18 Nov 2026 21:45:44 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: monitoring · Affects: AI Gateway, Observability, Queues, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>A fix has been implemented, and recovery is in process. We are monitoring the results and will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 ElevenLabs has stopped wobbling]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:minor:2026-11-18T21:02:57+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 21:15:39 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: minor · Status: resolved · Duration: 5h 28m · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>Systems are now operational across all products. We will post a root cause analysis after an extensive review.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
