@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI has a limp, not a break",
+  "id": "fireworks:01M8WQZPNW9RJYVJTAZKPX498X:opened:investigating:minor:2026-12-03T01:23:30+00:00",
+  "impact": "minor",
+  "incident_id": "01M8WQZPNW9RJYVJTAZKPX498X",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-03T01:30:42.994871+00:00",
+  "started_at": "2026-12-03T01:23:30+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM 5.3 Flash",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X"
+ },
+ {
   "body": "https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format",
   "components": [],
   "duration": "",
@@ -7711,23 +7729,5 @@
   "title": "Service Degradation for GLM 5.3 Flash US",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M6SVDXC2R7FKGW03V1JA7DCE"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is sulking, mildly",
-  "id": "fireworks:01M6SW94PVHCMN7DSFN4FW6NH3:opened:investigating:minor:2026-11-07T02:09:26+00:00",
-  "impact": "minor",
-  "incident_id": "01M6SW94PVHCMN7DSFN4FW6NH3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-07T02:15:47.179274+00:00",
-  "started_at": "2026-11-07T02:09:26+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M6SW94PVHCMN7DSFN4FW6NH3"
  }
 ]
