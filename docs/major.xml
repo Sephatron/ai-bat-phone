@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:progress:monitoring:major:2026-12-04T15:39:26+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 15:45:21 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: monitoring · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We’ve taken mitigation steps, traced Video Export error rates as they have returned to baseline, and are continuing to monitor to ensure full resolution. Currently, Video Exports should be working as expected.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Tools down: ElevenLabs is broken]]></title>
 <link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
 <guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:opened:investigating:major:2026-12-04T15:21:57+00:00</guid>

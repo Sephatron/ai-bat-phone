@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:progress:monitoring:major:2026-12-04T15:39:26+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 15:45:21 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: monitoring · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We’ve taken mitigation steps, traced Video Export error rates as they have returned to baseline, and are continuing to monitor to ensure full resolution. Currently, Video Exports should be working as expected.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Tools down: ElevenLabs is broken]]></title>
 <link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
 <guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:opened:investigating:major:2026-12-04T15:21:57+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 10:45:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: resolved · Affects: Sign In / Sign Up · Duration: 12 min · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/4zt7grpf4jc7</link>
-<guid isPermaLink='false'>moonshot:t46qb2qdk941:opened:investigating:critical:2026-11-19T10:28:17.079000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: investigating · Affects: Sign In / Sign Up · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>google登录活跃度异常</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
