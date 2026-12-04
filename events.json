@@ -1,5 +1,23 @@
 [
  {
+  "body": "https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON",
+  "components": [],
+  "duration": "",
+  "headline": "📵 Cursor is unreadable — silence here means unknown, not fine",
+  "id": "meta:cursor:unreachable:2026-12-04T19:00:00+00:00",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-04T19:30:22.904845+00:00",
+  "started_at": "2026-12-04T19:00:00+00:00",
+  "status": "unreachable",
+  "title": "AI Bat Phone cannot read Cursor's status page",
+  "transition": "unreachable",
+  "url": "https://status.cursor.com"
+ },
+ {
   "body": "We’re investigating intermittent errors when starting or resuming Codex Cloud tasks.",
   "components": [],
   "duration": "",
@@ -7690,27 +7708,6 @@
   "status": "resolved",
   "title": "Incident with Webhooks and Actions",
   "transition": "resolved",
-  "url": "https://stspg.io/4vdghm7tycm4"
- },
- {
-  "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Webhooks",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
-  "id": "github:xxb3l2bm76dr:progress:monitoring:major:2026-11-09T11:45:07.509000+00:00",
-  "impact": "major",
-  "incident_id": "xxb3l2bm76dr",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T11:45:49.953446+00:00",
-  "started_at": "2026-11-09T10:00:35.209000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Webhooks and Actions",
-  "transition": "progress",
   "url": "https://stspg.io/4vdghm7tycm4"
  }
 ]

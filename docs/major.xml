@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[📵 Cursor is unreadable — silence here means unknown, not fine]]></title>
+<link>https://status.cursor.com</link>
+<guid isPermaLink='false'>meta:cursor:unreachable:2026-12-04T19:00:00+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 19:30:22 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>AI Bat Phone cannot read Cursor's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📶 Perplexity is readable again, so silence here means quiet once more]]></title>
 <link>https://status.perplexity.com</link>
 <guid isPermaLink='false'>meta:perplexity:recovered:2026-12-03T00:00:00+00:00</guid>
@@ -1088,14 +1096,6 @@
 <pubDate>Mon, 09 Nov 2026 12:00:48 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: resolved · Affects: Webhooks, Actions · Duration: 1h 50m · Opened: Mon, 09 Nov 2026 10:00:35 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/4vdghm7tycm4">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
-<link>https://stspg.io/4vdghm7tycm4</link>
-<guid isPermaLink='false'>github:xxb3l2bm76dr:progress:monitoring:major:2026-11-09T11:45:07.509000+00:00</guid>
-<pubDate>Mon, 09 Nov 2026 11:45:49 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: monitoring · Affects: Webhooks, Actions · Opened: Mon, 09 Nov 2026 10:00:35 +0000</p><p>The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/4vdghm7tycm4">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

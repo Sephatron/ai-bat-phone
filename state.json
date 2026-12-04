@@ -17,7 +17,7 @@
    "consecutive_failures": 0
   },
   "cursor": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "failing_since": "2026-12-04T19:00:00+00:00",
    "last_error": "https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON"
   },
@@ -7358,7 +7358,7 @@
    "impact": "minor",
    "last_seen_at": "2026-12-04T00:00:00+00:00",
    "status": "investigating",
-   "updated_at": "2026-12-04T18:12:28+00:00"
+   "updated_at": "2026-12-04T19:24:59+00:00"
   },
   "perplexity:01M915PACNW98P5015NZ4NTQHE": {
    "impact": "minor",
