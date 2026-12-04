@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: ElevenLabs is broken]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:opened:investigating:major:2026-12-04T15:21:57+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 15:30:21 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: investigating · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We are experiencing a partial outage of the Video Export feature in Studio. Other products and other features within Studio and the ElevenLabs creative platform are working as normal. This issue’s impact is isolated to our Global region, rather than EU, IN, and SG residency regions. We will share more updates as our investigation progresses.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📡 Still watching. Nothing to report.]]></title>
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <guid isPermaLink='false'>meta:all:alive:2026-12-04</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 09:30:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: investigating · Affects: API Service · Opened: Thu, 19 Nov 2026 09:25:13 +0000</p><p>API 服务可用性低，可能会影响您的使用体验</p><p><a href="https://stspg.io/cc5vt1mcx7cz">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Claude is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/nlb5fptv28h5</link>
-<guid isPermaLink='false'>anthropic:c1kmrkmv5f3d:progress:monitoring:major:2026-11-19T09:22:50.040000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 09:26:00 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Thu, 19 Nov 2026 09:10:24 +0000</p><p>A fix has been deployed for other Claude models and we are monitoring for recovery.</p><p><a href="https://stspg.io/nlb5fptv28h5">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

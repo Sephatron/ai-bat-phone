@@ -3112,6 +3112,12 @@
    "status": "monitoring",
    "updated_at": "2026-12-03T22:57:09+00:00"
   },
+  "elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ": {
+   "impact": "major",
+   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-04T15:21:57+00:00"
+  },
   "fireworks:01M0W1NQY4ANAW72KT6Z63XXCN": {
    "impact": "minor",
    "last_seen_at": "2026-09-07T00:00:00+00:00",

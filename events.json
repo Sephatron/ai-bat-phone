@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are experiencing a partial outage of the Video Export feature in Studio. Other products and other features within Studio and the ElevenLabs creative platform are working as normal. This issue’s impact is isolated to our Global region, rather than EU, IN, and SG residency regions. We will share more updates as our investigation progresses.",
+  "components": [],
+  "duration": "",
+  "headline": "🔴 Tools down: ElevenLabs is broken",
+  "id": "elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:opened:investigating:major:2026-12-04T15:21:57+00:00",
+  "impact": "major",
+  "incident_id": "01M90TBP0JKBYMTQASNSJP3ABJ",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-04T15:30:21.143953+00:00",
+  "started_at": "2026-12-04T15:21:57+00:00",
+  "status": "investigating",
+  "title": "Studio Video Export Failures",
+  "transition": "opened",
+  "url": "https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ"
+ },
+ {
   "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
   "components": [],
   "duration": "",
@@ -7699,24 +7717,6 @@
   "status": "resolved",
   "title": "Elevated errors with image generation",
   "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M6XVDCKRT3PSB0YP8J30GTD5"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
-  "id": "openai:01M6XVDCKRT3PSB0YP8J30GTD5:progress:monitoring:minor:2026-11-08T15:43:50+00:00",
-  "impact": "minor",
-  "incident_id": "01M6XVDCKRT3PSB0YP8J30GTD5",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-08T15:45:48.339446+00:00",
-  "started_at": "2026-11-08T15:11:15+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors with image generation",
-  "transition": "progress",
   "url": "https://status.openai.com/incidents/01M6XVDCKRT3PSB0YP8J30GTD5"
  }
 ]

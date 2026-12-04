@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Tools down: ElevenLabs is broken]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:opened:investigating:major:2026-12-04T15:21:57+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 15:30:21 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: investigating · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We are experiencing a partial outage of the Video Export feature in Studio. Other products and other features within Studio and the ElevenLabs creative platform are working as normal. This issue’s impact is isolated to our Global region, rather than EU, IN, and SG residency regions. We will share more updates as our investigation progresses.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📡 Still watching. Nothing to report.]]></title>
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <guid isPermaLink='false'>meta:all:alive:2026-12-04</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: investigating · Affects: Sign In / Sign Up · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>google登录活跃度异常</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/x57vm1tz1q8k</link>
-<guid isPermaLink='false'>moonshot:73z033sjrlnd:opened:investigating:critical:2026-11-19T10:25:14.528000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: investigating · Affects: API Service · Opened: Thu, 19 Nov 2026 10:25:14 +0000</p><p>API 服务可用性低，可能会影响您的使用体验</p><p><a href="https://stspg.io/x57vm1tz1q8k">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
