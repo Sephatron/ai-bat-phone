@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/ty2lj8g7ps5q</link>
+<guid isPermaLink='false'>github:v78mpshn6902:progress:monitoring:minor:2026-12-04T01:37:57.068000+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 01:45:21 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
 <link>https://stspg.io/ty2lj8g7ps5q</link>
 <guid isPermaLink='false'>github:v78mpshn6902:opened:investigating:minor:2026-12-04T01:00:28.180000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 02:15:39 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude Meetings auto-join limited on the Team plan</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 2d 11h · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>Claude Meetings (beta) is joining calls normally. Enterprise and Team customers can add Claude to calls. Auto-join is available for all Enterprise customers and some Team customers. We'll continue rolling out auto-join to additional Team customers in the coming days.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Fireworks AI is having a proper one. This is not your code.]]></title>
-<link>https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX</link>
-<guid isPermaLink='false'>fireworks:01M7RNRPWNZXWMBQBNRS4WXHTX:opened:investigating:critical:2026-11-19T01:12:04+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 01:15:39 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: investigating · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>We are actively investigating an outage for Kimi K3.1 Pro</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

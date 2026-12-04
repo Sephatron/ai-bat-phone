@@ -1,5 +1,25 @@
 [
  {
+  "body": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
+  "id": "github:v78mpshn6902:progress:monitoring:minor:2026-12-04T01:37:57.068000+00:00",
+  "impact": "minor",
+  "incident_id": "v78mpshn6902",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-04T01:45:21.144579+00:00",
+  "started_at": "2026-12-04T01:00:28.078000+00:00",
+  "status": "monitoring",
+  "title": "Incident with Actions",
+  "transition": "progress",
+  "url": "https://stspg.io/ty2lj8g7ps5q"
+ },
+ {
   "body": "We are investigating reports of degraded performance for Actions",
   "components": [
    "Actions"
@@ -7696,28 +7716,5 @@
   "title": "Increase in timeouts for some unauthenticated users",
   "transition": "opened",
   "url": "https://stspg.io/5yt31mfmyc6p"
- },
- {
-  "body": "The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 00:18 PT / 08:18 UTC on Nov 8 to 00:32 PT / 08:32 UTC on Nov 8.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "26 min",
-  "headline": "🟢 Claude sorted itself out after 26 min",
-  "id": "anthropic:kw2lxj1th04c:resolved:resolved:minor:2026-11-08T08:54:43.776000+00:00",
-  "impact": "minor",
-  "incident_id": "kw2lxj1th04c",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-08T09:00:47.277574+00:00",
-  "started_at": "2026-11-08T08:28:32.806000+00:00",
-  "status": "resolved",
-  "title": "Degraded performance for Claude Fable 5.1",
-  "transition": "resolved",
-  "url": "https://stspg.io/3m3q1nwb142k"
  }
 ]
