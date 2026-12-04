@@ -1,5 +1,23 @@
 [
  {
+  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
+  "components": [],
+  "duration": "",
+  "headline": "📡 Still watching. Nothing to report.",
+  "id": "meta:all:alive:2026-12-04",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "batphone",
+  "provider_name": "AI Bat Phone",
+  "published_at": "2026-12-04T15:15:22.488427+00:00",
+  "started_at": "2026-12-04T15:15:22.488427+00:00",
+  "status": "alive",
+  "title": "Still watching 21 provider status pages",
+  "transition": "alive",
+  "url": "https://sephatron.github.io/ai-bat-phone"
+ },
+ {
   "body": "This issue has been resolved. Google connectors in Grok Bot are working normally again. If you still see connector errors, please reconnect your Google connector. Thank you for your patience.",
   "components": [
    "Grok Bot"
@@ -7699,24 +7717,6 @@
   "status": "monitoring",
   "title": "Elevated errors with image generation",
   "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M6XVDCKRT3PSB0YP8J30GTD5"
- },
- {
-  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI knows what it did",
-  "id": "openai:01M6XVDCKRT3PSB0YP8J30GTD5:opened:identified:minor:2026-11-08T15:11:15+00:00",
-  "impact": "minor",
-  "incident_id": "01M6XVDCKRT3PSB0YP8J30GTD5",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-08T15:15:48.529710+00:00",
-  "started_at": "2026-11-08T15:11:15+00:00",
-  "status": "identified",
-  "title": "Image generation experiencing elevated error rates",
-  "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6XVDCKRT3PSB0YP8J30GTD5"
  }
 ]
