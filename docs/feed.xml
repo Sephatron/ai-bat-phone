@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub is fine again]]></title>
+<link>https://stspg.io/ty2lj8g7ps5q</link>
+<guid isPermaLink='false'>github:v78mpshn6902:resolved:resolved:minor:2026-12-04T02:30:11.534000+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 02:45:20 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: resolved · Affects: Actions · Duration: 1h 29m · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
 <link>https://stspg.io/ty2lj8g7ps5q</link>
 <guid isPermaLink='false'>github:v78mpshn6902:progress:monitoring:minor:2026-12-04T01:37:57.068000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 09:26:00 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Thu, 19 Nov 2026 09:10:24 +0000</p><p>A fix has been deployed for other Claude models and we are monitoring for recovery.</p><p><a href="https://stspg.io/nlb5fptv28h5">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Claude has downed tools — and so, probably, have you]]></title>
-<link>https://stspg.io/nlb5fptv28h5</link>
-<guid isPermaLink='false'>anthropic:c1kmrkmv5f3d:opened:investigating:major:2026-11-19T09:10:25.015000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 09:15:48 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Thu, 19 Nov 2026 09:10:24 +0000</p><p>We are investigating elevated errors on requests to Claude Mythos 5.2 and Claude Fable 5.2. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/nlb5fptv28h5">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

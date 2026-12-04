@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "1h 29m",
+  "headline": "🟢 GitHub is fine again",
+  "id": "github:v78mpshn6902:resolved:resolved:minor:2026-12-04T02:30:11.534000+00:00",
+  "impact": "minor",
+  "incident_id": "v78mpshn6902",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-04T02:45:20.683734+00:00",
+  "started_at": "2026-12-04T01:00:28.078000+00:00",
+  "status": "resolved",
+  "title": "Incident with Actions",
+  "transition": "resolved",
+  "url": "https://stspg.io/ty2lj8g7ps5q"
+ },
+ {
   "body": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
   "components": [
    "Actions"
@@ -7697,24 +7717,6 @@
   "status": "monitoring",
   "title": "Increase in timeouts for some unauthenticated users",
   "transition": "progress",
-  "url": "https://stspg.io/5yt31mfmyc6p"
- },
- {
-  "body": "We are investigating reports of impacted performance for some GitHub services.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from GitHub",
-  "id": "github:pyynvrm1vskw:opened:investigating:minor:2026-11-08T10:36:05.528000+00:00",
-  "impact": "minor",
-  "incident_id": "pyynvrm1vskw",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-08T10:45:48.058600+00:00",
-  "started_at": "2026-11-08T10:36:05.474000+00:00",
-  "status": "investigating",
-  "title": "Increase in timeouts for some unauthenticated users",
-  "transition": "opened",
   "url": "https://stspg.io/5yt31mfmyc6p"
  }
 ]
