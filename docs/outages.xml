@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 21:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 22:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔴 Cursor is on the floor. Kettle on, grass outside.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:opened:investigating:critical:2026-12-04T21:59:09+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 22:00:24 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: investigating · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>Errors with Grok models</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[📶 Cursor is readable again, so silence here means quiet once more]]></title>
 <link>https://status.cursor.com</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 16:30:42 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 52 min · Opened: Thu, 19 Nov 2026 15:38:27 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:monitoring:major:2026-11-19T16:12:42+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased Latency and Errors</strong></p><p>Impact: major · Status: monitoring · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’ve applied a fix for the agent conversation initiation failures and we’re currently monitoring to confirm full resolution. These initiation errors stopped at 15:20 UTC. These failures had no impact on other products.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
