@@ -1,5 +1,23 @@
 [
  {
+  "body": "Status: Investigating Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service. User data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available. Last night we detected malicious activity from static API keys stored on Pipedream’s platform and promptly notified Pipedream.…",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Perplexity is a bit under the weather",
+  "id": "perplexity:01M915PACNW98P5015NZ4NTQHE:opened:investigating:minor:2026-12-04T18:45:21.625631+00:00",
+  "impact": "minor",
+  "incident_id": "01M915PACNW98P5015NZ4NTQHE",
+  "kind": "incident",
+  "provider_key": "perplexity",
+  "provider_name": "Perplexity",
+  "published_at": "2026-12-04T18:45:21.625631+00:00",
+  "started_at": "2026-12-04T18:40:00+00:00",
+  "status": "investigating",
+  "title": "Third-party Computer connectors unavailable",
+  "transition": "opened",
+  "url": "https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE"
+ },
+ {
   "body": "",
   "components": [],
   "duration": "",
@@ -7696,27 +7714,6 @@
   "status": "investigating",
   "title": "Incident with Webhooks and Actions",
   "transition": "escalated",
-  "url": "https://stspg.io/4vdghm7tycm4"
- },
- {
-  "body": "We are investigating reports of degraded performance for Actions and Webhooks",
-  "components": [
-   "Webhooks",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "🟠 GitHub is sulking, mildly",
-  "id": "github:xxb3l2bm76dr:opened:investigating:minor:2026-11-09T10:00:35.653000+00:00",
-  "impact": "minor",
-  "incident_id": "xxb3l2bm76dr",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T10:15:50.072620+00:00",
-  "started_at": "2026-11-09T10:00:35.209000+00:00",
-  "status": "investigating",
-  "title": "Incident with Webhooks and Actions",
-  "transition": "opened",
   "url": "https://stspg.io/4vdghm7tycm4"
  }
 ]

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Perplexity is a bit under the weather]]></title>
+<link>https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE</link>
+<guid isPermaLink='false'>perplexity:01M915PACNW98P5015NZ4NTQHE:opened:investigating:minor:2026-12-04T18:45:21.625631+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 18:45:21 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Third-party Computer connectors unavailable</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 18:40:00 +0000</p><p>Status: Investigating Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service. User data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available. Last night we detected malicious activity from static API keys stored on Pipedream’s platform and promptly notified Pipedream.…</p><p><a href="https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE">Perplexity status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📶 Perplexity is readable again, so silence here means quiet once more]]></title>
 <link>https://status.perplexity.com</link>
 <guid isPermaLink='false'>meta:perplexity:recovered:2026-12-03T00:00:00+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 15:45:41 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 19 Nov 2026 15:38:27 +0000</p><p>We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔁 Put the tools back down: ElevenLabs has relapsed]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:reopened:investigating:major:2026-11-19T15:11:36+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 15:15:41 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: major · Status: investigating · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We have seen an increase in call failures due to a reoccurrence of this issue. We are investigating and will post further updates as they become available.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
