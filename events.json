@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating reports of degraded performance for Actions",
+  "components": [
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🟠 GitHub is sulking, mildly",
+  "id": "github:v78mpshn6902:opened:investigating:minor:2026-12-04T01:00:28.180000+00:00",
+  "impact": "minor",
+  "incident_id": "v78mpshn6902",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-04T01:00:47.035823+00:00",
+  "started_at": "2026-12-04T01:00:28.078000+00:00",
+  "status": "investigating",
+  "title": "Incident with Actions",
+  "transition": "opened",
+  "url": "https://stspg.io/ty2lj8g7ps5q"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice)",
   "components": [
    "对话服务(Chatservice)"
@@ -7698,29 +7718,6 @@
   "status": "resolved",
   "title": "Degraded performance for Claude Fable 5.1",
   "transition": "resolved",
-  "url": "https://stspg.io/3m3q1nwb142k"
- },
- {
-  "body": "A fix has been deployed for Claude Fable 5.1 and we are monitoring for recovery.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "👀 Claude has applied a fix and is holding its breath",
-  "id": "anthropic:kw2lxj1th04c:progress:monitoring:minor:2026-11-08T08:39:01.291000+00:00",
-  "impact": "minor",
-  "incident_id": "kw2lxj1th04c",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-08T08:45:47.716797+00:00",
-  "started_at": "2026-11-08T08:28:32.806000+00:00",
-  "status": "monitoring",
-  "title": "Degraded performance for Claude Fable 5.1",
-  "transition": "progress",
   "url": "https://stspg.io/3m3q1nwb142k"
  }
 ]

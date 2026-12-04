@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
+<link>https://stspg.io/ty2lj8g7ps5q</link>
+<guid isPermaLink='false'>github:v78mpshn6902:opened:investigating:minor:2026-12-04T01:00:28.180000+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 01:00:47 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>We are investigating reports of degraded performance for Actions</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek is fine again]]></title>
 <link>https://status.deepseek.com/incidents/7337214859312</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 01:15:39 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: investigating · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>We are actively investigating an outage for Kimi K3.1 Pro</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Vercel lives. Pick your tools back up.]]></title>
-<link>https://stspg.io/mskmcg5p67tp</link>
-<guid isPermaLink='false'>vercel:c83fx5n8008f:resolved:resolved:major:2026-11-18T23:53:54.366000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 00:00:39 +0000</pubDate>
-<category>Vercel</category>
-<description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: resolved · Affects: AI Gateway, Observability, Queues, Workflow · Duration: 3h 09m · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

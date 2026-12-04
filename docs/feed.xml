@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
+<link>https://stspg.io/ty2lj8g7ps5q</link>
+<guid isPermaLink='false'>github:v78mpshn6902:opened:investigating:minor:2026-12-04T01:00:28.180000+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 01:00:47 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>We are investigating reports of degraded performance for Actions</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek is fine again]]></title>
 <link>https://status.deepseek.com/incidents/7337214859312</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 04:30:41 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: resolved · Duration: 3h 04m · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>Service is restored</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Fireworks AI thinks it's fixed and is watching nervously]]></title>
-<link>https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX</link>
-<guid isPermaLink='false'>fireworks:01M7RNRPWNZXWMBQBNRS4WXHTX:progress:monitoring:critical:2026-11-19T02:58:45+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 03:00:39 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: monitoring · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>Kimi K3.1 Pro services are restored and we are monitoring</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
