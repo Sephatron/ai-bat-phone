@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 19:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 20:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[📶 Cursor is readable again, so silence here means quiet once more]]></title>
+<link>https://status.cursor.com</link>
+<guid isPermaLink='false'>meta:cursor:recovered:2026-12-04T19:00:00+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 20:00:22 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>AI Bat Phone can read Cursor's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased Latency and Errors</strong></p><p>Impact: major · Status: monitoring · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We’ve applied a fix for the agent conversation initiation failures and we’re currently monitoring to confirm full resolution. These initiation errors stopped at 15:20 UTC. These failures had no impact on other products.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Cursor is a bit under the weather]]></title>
-<link>https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b</link>
-<guid isPermaLink='false'>cursor:ps_c953d2fd3da8691b:opened:investigating:none:2026-11-19T16:01:13+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Degraded Gemini 4 Carbon</strong></p><p>Impact: unclassified · Status: investigating · Affects: Third-party models · Opened: Thu, 19 Nov 2026 16:01:13 +0000</p><p>We are investigating a service degradation affecting the Gemini 4 Carbon model.</p><p><a href="https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,23 @@
 [
  {
+  "body": "",
+  "components": [],
+  "duration": "",
+  "headline": "📶 Cursor is readable again, so silence here means quiet once more",
+  "id": "meta:cursor:recovered:2026-12-04T19:00:00+00:00",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-04T20:00:22.627683+00:00",
+  "started_at": "2026-12-04T19:00:00+00:00",
+  "status": "recovered",
+  "title": "AI Bat Phone can read Cursor's status page again",
+  "transition": "recovered",
+  "url": "https://status.cursor.com"
+ },
+ {
   "body": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
   "components": [],
   "duration": "",
@@ -7685,26 +7703,6 @@
   "status": "resolved",
   "title": "搜索请求出现大量报错",
   "transition": "resolved",
-  "url": "https://stspg.io/k78kbpqrzkqh"
- },
- {
-  "body": "搜索请求报错率超过20%，持续超过1分钟",
-  "components": [
-   "Search"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is having a proper one. This is not your code.",
-  "id": "moonshot:qr8tbjbdz48y:opened:investigating:critical:2026-11-09T12:29:13.637000+00:00",
-  "impact": "critical",
-  "incident_id": "qr8tbjbdz48y",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-09T12:30:48.246457+00:00",
-  "started_at": "2026-11-09T12:29:13.276000+00:00",
-  "status": "investigating",
-  "title": "搜索请求出现大量报错",
-  "transition": "opened",
   "url": "https://stspg.io/k78kbpqrzkqh"
  }
 ]
