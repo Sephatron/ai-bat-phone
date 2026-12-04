@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
+<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:progress:monitoring:none:2026-12-04T19:40:22+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 19:45:23 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📵 Cursor is unreadable — silence here means unknown, not fine]]></title>
 <link>https://status.cursor.com</link>
 <guid isPermaLink='false'>meta:cursor:unreachable:2026-12-04T19:00:00+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Degraded Gemini 4 Carbon</strong></p><p>Impact: unclassified · Status: investigating · Affects: Third-party models · Opened: Thu, 19 Nov 2026 16:01:13 +0000</p><p>We are investigating a service degradation affecting the Gemini 4 Carbon model.</p><p><a href="https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 OpenAI has downed tools — and so, probably, have you]]></title>
-<link>https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ</link>
-<guid isPermaLink='false'>openai:01M7T8MRF9SDBDNQ62Z6V156ZZ:opened:investigating:major:2026-11-19T16:01:12+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated error rates for gpt-6 Luna API requests</strong></p><p>Impact: major · Status: investigating · Opened: Thu, 19 Nov 2026 16:01:12 +0000</p><p>We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

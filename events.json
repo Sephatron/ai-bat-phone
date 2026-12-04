@@ -1,5 +1,23 @@
 [
  {
+  "body": "Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
+  "id": "openai:01M917EE0Y1DMFPWYC5PNV4KP1:progress:monitoring:none:2026-12-04T19:40:22+00:00",
+  "impact": "none",
+  "incident_id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-04T19:45:23.087511+00:00",
+  "started_at": "2026-12-04T19:10:39+00:00",
+  "status": "monitoring",
+  "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+ },
+ {
   "body": "https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON",
   "components": [],
   "duration": "",
@@ -7688,26 +7706,5 @@
   "title": "搜索请求出现大量报错",
   "transition": "opened",
   "url": "https://stspg.io/k78kbpqrzkqh"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Webhooks",
-   "Actions"
-  ],
-  "duration": "1h 50m",
-  "headline": "🟢 GitHub is back. Grass sufficiently touched.",
-  "id": "github:xxb3l2bm76dr:resolved:resolved:major:2026-11-09T11:50:35.805000+00:00",
-  "impact": "major",
-  "incident_id": "xxb3l2bm76dr",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T12:00:48.994294+00:00",
-  "started_at": "2026-11-09T10:00:35.209000+00:00",
-  "status": "resolved",
-  "title": "Incident with Webhooks and Actions",
-  "transition": "resolved",
-  "url": "https://stspg.io/4vdghm7tycm4"
  }
 ]

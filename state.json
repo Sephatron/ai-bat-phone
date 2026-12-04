@@ -7243,8 +7243,8 @@
   "openai:01M917EE0Y1DMFPWYC5PNV4KP1": {
    "impact": "none",
    "last_seen_at": "2026-12-04T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-04T19:10:39+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-04T19:40:22+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",

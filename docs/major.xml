@@ -1089,13 +1089,5 @@
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>搜索请求出现大量报错</strong></p><p>Impact: critical · Status: investigating · Affects: Search · Opened: Mon, 09 Nov 2026 12:29:13 +0000</p><p>搜索请求报错率超过20%，持续超过1分钟</p><p><a href="https://stspg.io/k78kbpqrzkqh">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🟢 GitHub is back. Grass sufficiently touched.]]></title>
-<link>https://stspg.io/4vdghm7tycm4</link>
-<guid isPermaLink='false'>github:xxb3l2bm76dr:resolved:resolved:major:2026-11-09T11:50:35.805000+00:00</guid>
-<pubDate>Mon, 09 Nov 2026 12:00:48 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: resolved · Affects: Webhooks, Actions · Duration: 1h 50m · Opened: Mon, 09 Nov 2026 10:00:35 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/4vdghm7tycm4">GitHub status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
