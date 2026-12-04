@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01M90WV94T0DT7K9MZ65KNPDGG:opened:investigating:minor:2026-12-04T16:05:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M90WV94T0DT7K9MZ65KNPDGG",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-04T16:15:24.255532+00:00",
+  "started_at": "2026-12-04T16:05:25+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG"
+ },
+ {
   "body": "We’ve taken mitigation steps, traced Video Export error rates as they have returned to baseline, and are continuing to monitor to ensure full resolution. Currently, Video Exports should be working as expected.",
   "components": [],
   "duration": "",
@@ -7699,24 +7717,6 @@
   "status": "monitoring",
   "title": "Chat is failing on mobile",
   "transition": "progress",
-  "url": "https://status.replit.com/incidents/64959389-1dac-491f-843e-5c1c2e17c6a4"
- },
- {
-  "body": "[Investigating] We are currently investigating this issue Impacted: Mobile App",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Replit is a bit under the weather",
-  "id": "replit:64959389-1dac-491f-843e-5c1c2e17c6a4:opened:investigating:minor:2026-11-09T01:15:48.009207+00:00",
-  "impact": "minor",
-  "incident_id": "64959389-1dac-491f-843e-5c1c2e17c6a4",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-09T01:15:48.009207+00:00",
-  "started_at": "2026-11-09T01:03:29+00:00",
-  "status": "investigating",
-  "title": "Chat is failing on mobile",
-  "transition": "opened",
   "url": "https://status.replit.com/incidents/64959389-1dac-491f-843e-5c1c2e17c6a4"
  }
 ]

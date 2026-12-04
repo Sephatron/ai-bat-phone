@@ -8,9 +8,7 @@
    "consecutive_failures": 0
   },
   "baseten": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-04T16:00:00+00:00",
-   "last_error": "https://status.baseten.co/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "cerebras": {
    "consecutive_failures": 0
@@ -68,9 +66,7 @@
    "consecutive_failures": 0
   },
   "windsurf": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-04T16:00:00+00:00",
-   "last_error": "https://status.windsurf.com/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   }
  },
  "seen": {
@@ -4297,6 +4293,12 @@
    "last_seen_at": "2026-12-04T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-03T20:20:53+00:00"
+  },
+  "fireworks:01M90WV94T0DT7K9MZ65KNPDGG": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-04T16:05:25+00:00"
   },
   "github:0f6hndclsk21": {
    "impact": "minor",
