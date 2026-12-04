@@ -10,6 +10,30 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[📶 Perplexity is readable again, so silence here means quiet once more]]></title>
+<link>https://status.perplexity.com</link>
+<guid isPermaLink='false'>meta:perplexity:recovered:2026-12-03T00:00:00+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>AI Bat Phone can read Perplexity's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Perplexity has a limp, not a break]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:opened:investigating:minor:2026-12-04T17:30:22.011688+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 17:10:25 +0000</p><p>Status: Investigating We’re investigating an issue affecting our Slack integrations. The Slack connector and Computer in Slack are currently unavailable. Computer on the web and in the Perplexity apps is not affected.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 ElevenLabs is fixed. You may resume being productive.]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:resolved:resolved:major:2026-12-04T17:21:36+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: resolved · Duration: 1h 59m · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We have deployed a fix to address the root cause of the Studio Video Export failure, and confirm full resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI sorted itself out after 15 min]]></title>
 <link>https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG</link>
 <guid isPermaLink='false'>fireworks:01M90WV94T0DT7K9MZ65KNPDGG:resolved:resolved:minor:2026-12-04T16:21:06+00:00</guid>
@@ -1584,30 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 16:15:40 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated error rates for gpt-6 Luna API requests</strong></p><p>Impact: major · Status: investigating · Opened: Thu, 19 Nov 2026 16:01:12 +0000</p><p>We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub has a limp, not a break]]></title>
-<link>https://stspg.io/vv0kzmyd9wqs</link>
-<guid isPermaLink='false'>github:gp7nhc88bwv9:opened:investigating:minor:2026-11-19T15:57:24.237000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:00:40 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Degraded availability for GPT-6 Luna in Copilot</strong></p><p>Impact: minor · Status: investigating · Affects: Copilot AI Model Providers · Opened: Thu, 19 Nov 2026 15:56:02 +0000</p><p>We are experiencing degraded availability for the GPT-6 Luna model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting 'Fusion' to continue using Copilot.</p><p><a href="https://stspg.io/vv0kzmyd9wqs">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
-<link>https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5</link>
-<guid isPermaLink='false'>fireworks:01M7T7B3V8KQVZ9H423SCAWEH5:opened:investigating:minor:2026-11-19T15:38:27+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 15:45:41 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 19 Nov 2026 15:38:27 +0000</p><p>We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔁 Put the tools back down: ElevenLabs has relapsed]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:reopened:investigating:major:2026-11-19T15:11:36+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 15:15:41 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased latency and API errors</strong></p><p>Impact: major · Status: investigating · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>We have seen an increase in call failures due to a reoccurrence of this issue. We are investigating and will post further updates as they become available.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

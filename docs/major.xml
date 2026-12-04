@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[📶 Perplexity is readable again, so silence here means quiet once more]]></title>
+<link>https://status.perplexity.com</link>
+<guid isPermaLink='false'>meta:perplexity:recovered:2026-12-03T00:00:00+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>AI Bat Phone can read Perplexity's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 ElevenLabs is fixed. You may resume being productive.]]></title>
+<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
+<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:resolved:resolved:major:2026-12-04T17:21:36+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: resolved · Duration: 1h 59m · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We have deployed a fix to address the root cause of the Studio Video Export failure, and confirm full resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
 <link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
 <guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:progress:monitoring:major:2026-12-04T15:39:26+00:00</guid>
