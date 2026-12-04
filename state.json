@@ -2056,6 +2056,12 @@
    "status": "resolved",
    "updated_at": "2026-10-24T00:04:21+00:00"
   },
+  "cursor:ps_2e4f00f2688d228a": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-04T07:15:33+00:00"
+  },
   "cursor:ps_35b661ea1cde5cbc": {
    "impact": "minor",
    "last_seen_at": "2026-12-04T00:00:00+00:00",
