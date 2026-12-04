@@ -6,9 +6,25 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 23:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:00:23 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: monitoring · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 OpenAI is having a wobble]]></title>
+<link>https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC</link>
+<guid isPermaLink='false'>openai:01M91KSA0G2CSC3N9HSRBXSWJC:opened:investigating:minor:2026-12-04T22:46:18+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:00:23 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>We’re investigating elevated error rates affecting requests to the Agents API.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔴 Cursor is on the floor. Kettle on, grass outside.]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
@@ -1592,22 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 16:30:42 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Degraded availability for GPT-6 Luna in Copilot</strong></p><p>Impact: minor · Status: monitoring · Affects: Copilot AI Model Providers · Opened: Thu, 19 Nov 2026 15:56:02 +0000</p><p>The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/vv0kzmyd9wqs">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
-<link>https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ</link>
-<guid isPermaLink='false'>openai:01M7T8MRF9SDBDNQ62Z6V156ZZ:progress:monitoring:major:2026-11-19T16:21:41+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:30:42 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated error rates for gpt-6 Luna API requests</strong></p><p>Impact: major · Status: monitoring · Opened: Thu, 19 Nov 2026 16:01:12 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
-<link>https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5</link>
-<guid isPermaLink='false'>fireworks:01M7T7B3V8KQVZ9H423SCAWEH5:resolved:resolved:minor:2026-11-19T16:30:35+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:30:42 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 52 min · Opened: Thu, 19 Nov 2026 15:38:27 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

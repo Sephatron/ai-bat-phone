@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-04T22:00:00+00:00",
+ "heartbeat": "2026-12-04T23:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -2057,8 +2057,8 @@
   "cursor:ps_28040341f6ffcd7c": {
    "impact": "critical",
    "last_seen_at": "2026-12-04T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-04T22:45:07+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-04T22:57:58+00:00"
   },
   "cursor:ps_2e4f00f2688d228a": {
    "impact": "minor",
@@ -7249,6 +7249,12 @@
    "last_seen_at": "2026-12-04T00:00:00+00:00",
    "status": "monitoring",
    "updated_at": "2026-12-04T19:40:22+00:00"
+  },
+  "openai:01M91KSA0G2CSC3N9HSRBXSWJC": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-04T22:46:18+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",

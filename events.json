@@ -1,5 +1,43 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring for service restoration.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00",
+  "impact": "critical",
+  "incident_id": "ps_28040341f6ffcd7c",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-04T23:00:23.308138+00:00",
+  "started_at": "2026-12-04T21:52:22+00:00",
+  "status": "monitoring",
+  "title": "API model outage",
+  "transition": "progress",
+  "url": "https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c"
+ },
+ {
+  "body": "We’re investigating elevated error rates affecting requests to the Agents API.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is having a wobble",
+  "id": "openai:01M91KSA0G2CSC3N9HSRBXSWJC:opened:investigating:minor:2026-12-04T22:46:18+00:00",
+  "impact": "minor",
+  "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-04T23:00:23.308138+00:00",
+  "started_at": "2026-12-04T22:46:18+00:00",
+  "status": "investigating",
+  "title": "Elevated error rates in the Agents API",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
+ },
+ {
   "body": "Errors with Grok models",
   "components": [
    "Grok Bot"
@@ -7665,44 +7703,5 @@
   "title": "Elevated ChatGPT Conversation Errors",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M70RDA2GWD2WXE58ANY0WV5R"
- },
- {
-  "body": "We're investigating elevated errors affecting GitHub Actions and the Checks API. We'll share another update as we learn more.",
-  "components": [
-   "Webhooks",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "🔴 GitHub is out. Go and look at a tree.",
-  "id": "github:tp8cghg7tlc4:opened:investigating:critical:2026-11-09T18:24:51.610000+00:00",
-  "impact": "critical",
-  "incident_id": "tp8cghg7tlc4",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T18:30:19.773835+00:00",
-  "started_at": "2026-11-09T18:12:37.232000+00:00",
-  "status": "investigating",
-  "title": "Incident with Actions and Checks API",
-  "transition": "opened",
-  "url": "https://stspg.io/7yw63xl9ztrv"
- },
- {
-  "body": "[Resolved] Chat is working on mobile now. Impacted: Mobile App",
-  "components": [],
-  "duration": "",
-  "headline": "🟢 Replit sorted itself out after a while",
-  "id": "replit:64959389-1dac-491f-843e-5c1c2e17c6a4:resolved:resolved:minor:2026-11-09T18:00:22.534339+00:00",
-  "impact": "minor",
-  "incident_id": "64959389-1dac-491f-843e-5c1c2e17c6a4",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-09T18:00:22.534339+00:00",
-  "started_at": "2026-11-09T17:57:47+00:00",
-  "status": "resolved",
-  "title": "Chat is failing on mobile",
-  "transition": "resolved",
-  "url": "https://status.replit.com/incidents/64959389-1dac-491f-843e-5c1c2e17c6a4"
  }
 ]
