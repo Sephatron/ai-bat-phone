@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI sorted itself out after 15 min]]></title>
+<link>https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG</link>
+<guid isPermaLink='false'>fireworks:01M90WV94T0DT7K9MZ65KNPDGG:resolved:resolved:minor:2026-12-04T16:21:06+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 16:30:25 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: resolved · Duration: 15 min · Opened: Fri, 04 Dec 2026 16:05:25 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 ElevenLabs sorted itself out after 20h 19m]]></title>
+<link>https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB</link>
+<guid isPermaLink='false'>elevenlabs:01M8YR9NN4TCBXYHJYGQG35BKB:resolved:resolved:minor:2026-12-04T16:27:05+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 16:30:25 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Intermittent Elevated Tail Latency and Connection Timeouts</strong></p><p>Impact: minor · Status: resolved · Duration: 20h 19m · Opened: Thu, 03 Dec 2026 20:07:25 +0000</p><p>After deployment of stability improvements and careful monitoring of our TTS platform, we have confirmed full resolution of the intermittent TTS tail latency spikes.</p><p><a href="https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
 <link>https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG</link>
 <guid isPermaLink='false'>fireworks:01M90WV94T0DT7K9MZ65KNPDGG:opened:investigating:minor:2026-12-04T16:05:25+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 10:45:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: resolved · Affects: Sign In / Sign Up · Duration: 12 min · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/4zt7grpf4jc7</link>
-<guid isPermaLink='false'>moonshot:t46qb2qdk941:opened:investigating:critical:2026-11-19T10:28:17.079000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: investigating · Affects: Sign In / Sign Up · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>google登录活跃度异常</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/x57vm1tz1q8k</link>
-<guid isPermaLink='false'>moonshot:73z033sjrlnd:opened:investigating:critical:2026-11-19T10:25:14.528000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: investigating · Affects: API Service · Opened: Thu, 19 Nov 2026 10:25:14 +0000</p><p>API 服务可用性低，可能会影响您的使用体验</p><p><a href="https://stspg.io/x57vm1tz1q8k">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
