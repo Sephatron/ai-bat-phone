@@ -2057,8 +2057,8 @@
   "cursor:ps_28040341f6ffcd7c": {
    "impact": "critical",
    "last_seen_at": "2026-12-04T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-04T22:57:58+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-04T23:13:48+00:00"
   },
   "cursor:ps_2e4f00f2688d228a": {
    "impact": "minor",
@@ -2653,6 +2653,12 @@
    "last_seen_at": "2026-12-04T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-03T22:28:17+00:00"
+  },
+  "deepseek:urn:flashduty:change:7341763777072": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-04T23:09:03+00:00"
   },
   "elevenlabs:01KRQVQPKYHJ3QZ1ZXY581ZZ1Q": {
    "impact": "major",

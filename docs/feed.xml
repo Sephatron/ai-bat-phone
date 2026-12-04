@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:resolved:resolved:critical:2026-12-04T23:13:48+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: resolved · Affects: Grok Bot · Duration: 1h 21m · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Minor grumbles from DeepSeek]]></title>
+<link>https://status.deepseek.com/incidents/7341763777072</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7341763777072:opened:investigating:minor:2026-12-04T23:15:26.123162+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>搜索服务异常（Search Service Error）</strong></p><p>Impact: minor · Status: investigating · Affects: 搜索API服务(Search API Service) · Opened: Fri, 04 Dec 2026 23:09:03 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 搜索API服务(Search API Service)</p><p><a href="https://status.deepseek.com/incidents/7341763777072">DeepSeek status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
 <guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 17:45:42 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 19 Nov 2026 17:06:26 +0000</p><p>Starting around 18:02 UTC on November 5, GitHub web sessions stopped being renewed based on recent activity, so users were signed out when their sessions expired due to inactivity. These sign-outs were caused by a bug in session renewal, not due to a security incident. We believe we fixed the bug at 05:23 UTC on November 19, and sessions created since then should renew as usual. We’re continuing to monitor the situation. If you had an inactive session from that period, you may still find that you’re signed out when you return to GitHub. If that happens, all you need to do is sign back in.</p><p><a href="https://stspg.io/pvjz2g01trc7">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 All clear from ElevenLabs after 1d 1h]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:major:2026-11-19T17:02:01+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 17:15:40 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased Latency and Errors</strong></p><p>Impact: major · Status: resolved · Duration: 1d 1h · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>After further monitoring, we can confirm that the root cause of the conversation initiation failures has been resolved. We will post a root cause analysis for the incident after further review.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is having a wobble]]></title>
-<link>https://stspg.io/pvjz2g01trc7</link>
-<guid isPermaLink='false'>github:m310qbkfm3ww:opened:investigating:minor:2026-11-19T17:06:27.042000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 17:15:40 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 19 Nov 2026 17:06:26 +0000</p><p>We are investigating reports of impacted performance for some GitHub services.</p><p><a href="https://stspg.io/pvjz2g01trc7">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

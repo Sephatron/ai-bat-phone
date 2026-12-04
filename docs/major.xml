@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:resolved:resolved:critical:2026-12-04T23:13:48+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: resolved · Affects: Grok Bot · Duration: 1h 21m · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
 <guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00</guid>
@@ -1080,14 +1088,6 @@
 <pubDate>Mon, 09 Nov 2026 19:00:18 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions and Checks API</strong></p><p>Impact: critical · Status: resolved · Affects: Webhooks, Actions, Pages · Duration: 46 min · Opened: Mon, 09 Nov 2026 18:12:37 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/7yw63xl9ztrv">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/7yw63xl9ztrv</link>
-<guid isPermaLink='false'>github:tp8cghg7tlc4:progress:monitoring:critical:2026-11-09T18:43:24.587000+00:00</guid>
-<pubDate>Mon, 09 Nov 2026 18:45:18 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions and Checks API</strong></p><p>Impact: critical · Status: monitoring · Affects: Webhooks, Actions, Pages · Opened: Mon, 09 Nov 2026 18:12:37 +0000</p><p>The degradation affecting Actions, Pages and Webhooks has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/7yw63xl9ztrv">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

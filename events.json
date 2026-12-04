@@ -1,5 +1,45 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "1h 21m",
+  "headline": "🟢 Cursor is fixed. You may resume being productive.",
+  "id": "cursor:ps_28040341f6ffcd7c:resolved:resolved:critical:2026-12-04T23:13:48+00:00",
+  "impact": "critical",
+  "incident_id": "ps_28040341f6ffcd7c",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-04T23:15:26.123162+00:00",
+  "started_at": "2026-12-04T21:52:22+00:00",
+  "status": "resolved",
+  "title": "API model outage",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c"
+ },
+ {
+  "body": "Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 搜索API服务(Search API Service)",
+  "components": [
+   "搜索API服务(Search API Service)"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from DeepSeek",
+  "id": "deepseek:urn:flashduty:change:7341763777072:opened:investigating:minor:2026-12-04T23:15:26.123162+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7341763777072",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-04T23:15:26.123162+00:00",
+  "started_at": "2026-12-04T23:09:03+00:00",
+  "status": "investigating",
+  "title": "搜索服务异常（Search Service Error）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7341763777072"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring for service restoration.",
   "components": [
    "Grok Bot"
@@ -7663,45 +7703,5 @@
   "title": "Incident with Actions and Checks API",
   "transition": "resolved",
   "url": "https://stspg.io/7yw63xl9ztrv"
- },
- {
-  "body": "The degradation affecting Actions, Pages and Webhooks has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Webhooks",
-   "Actions",
-   "Pages"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub has applied a fix and is holding its breath",
-  "id": "github:tp8cghg7tlc4:progress:monitoring:critical:2026-11-09T18:43:24.587000+00:00",
-  "impact": "critical",
-  "incident_id": "tp8cghg7tlc4",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T18:45:18.043494+00:00",
-  "started_at": "2026-11-09T18:12:37.232000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Actions and Checks API",
-  "transition": "progress",
-  "url": "https://stspg.io/7yw63xl9ztrv"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
-  "id": "openai:01M70RDA2GWD2WXE58ANY0WV5R:opened:monitoring:minor:2026-11-09T18:16:30+00:00",
-  "impact": "minor",
-  "incident_id": "01M70RDA2GWD2WXE58ANY0WV5R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-09T18:30:19.773835+00:00",
-  "started_at": "2026-11-09T18:16:30+00:00",
-  "status": "monitoring",
-  "title": "Elevated ChatGPT Conversation Errors",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M70RDA2GWD2WXE58ANY0WV5R"
  }
 ]

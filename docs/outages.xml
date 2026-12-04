@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
+<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:resolved:resolved:critical:2026-12-04T23:13:48+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: resolved · Affects: Grok Bot · Duration: 1h 21m · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Minor grumbles from DeepSeek]]></title>
+<link>https://status.deepseek.com/incidents/7341763777072</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7341763777072:opened:investigating:minor:2026-12-04T23:15:26.123162+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>搜索服务异常（Search Service Error）</strong></p><p>Impact: minor · Status: investigating · Affects: 搜索API服务(Search API Service) · Opened: Fri, 04 Dec 2026 23:09:03 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 搜索API服务(Search API Service)</p><p><a href="https://status.deepseek.com/incidents/7341763777072">DeepSeek status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
 <guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 17:00:41 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated error rates for gpt-6 Luna API requests</strong></p><p>Impact: major · Status: resolved · Duration: 56 min · Opened: Thu, 19 Nov 2026 16:01:12 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is fine again]]></title>
-<link>https://stspg.io/vv0kzmyd9wqs</link>
-<guid isPermaLink='false'>github:gp7nhc88bwv9:resolved:resolved:minor:2026-11-19T16:37:00.895000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:45:40 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Degraded availability for GPT-6 Luna in Copilot</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 40 min · Opened: Thu, 19 Nov 2026 15:56:02 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/vv0kzmyd9wqs">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/vv0kzmyd9wqs</link>
-<guid isPermaLink='false'>github:gp7nhc88bwv9:progress:monitoring:minor:2026-11-19T16:28:40.592000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 16:30:42 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Degraded availability for GPT-6 Luna in Copilot</strong></p><p>Impact: minor · Status: monitoring · Affects: Copilot AI Model Providers · Opened: Thu, 19 Nov 2026 15:56:02 +0000</p><p>The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/vv0kzmyd9wqs">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
