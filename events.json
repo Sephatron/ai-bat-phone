@@ -1,5 +1,25 @@
 [
  {
+  "body": "This issue has been resolved. Google connectors in Grok Bot are working normally again. If you still see connector errors, please reconnect your Google connector. Thank you for your patience.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "1h 17m",
+  "headline": "🟢 Cursor is fine again",
+  "id": "cursor:ps_2e4f00f2688d228a:resolved:resolved:minor:2026-12-04T08:33:20+00:00",
+  "impact": "minor",
+  "incident_id": "ps_2e4f00f2688d228a",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-04T08:45:22.240628+00:00",
+  "started_at": "2026-12-04T07:15:33+00:00",
+  "status": "resolved",
+  "title": "Google connectors failing in Grok Bot",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a"
+ },
+ {
   "body": "We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.",
   "components": [
    "Grok Bot"
@@ -7698,25 +7718,5 @@
   "title": "Image generation experiencing elevated error rates",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M6XVDCKRT3PSB0YP8J30GTD5"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "API Requests"
-  ],
-  "duration": "1h 56m",
-  "headline": "🟢 GitHub sorted itself out after 1h 56m",
-  "id": "github:pyynvrm1vskw:resolved:resolved:minor:2026-11-08T12:32:35.646000+00:00",
-  "impact": "minor",
-  "incident_id": "pyynvrm1vskw",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-08T12:45:48.736993+00:00",
-  "started_at": "2026-11-08T10:36:05.474000+00:00",
-  "status": "resolved",
-  "title": "Increase in timeouts for some unauthenticated users",
-  "transition": "resolved",
-  "url": "https://stspg.io/5yt31mfmyc6p"
  }
 ]
