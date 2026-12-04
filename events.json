@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating intermittent errors when starting or resuming Codex Cloud tasks.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from OpenAI",
+  "id": "openai:01M917EE0Y1DMFPWYC5PNV4KP1:opened:investigating:none:2026-12-04T19:10:39+00:00",
+  "impact": "none",
+  "incident_id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-04T19:15:24.084284+00:00",
+  "started_at": "2026-12-04T19:10:39+00:00",
+  "status": "investigating",
+  "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+ },
+ {
   "body": "Status: Investigating Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service. User data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available. Last night we detected malicious activity from static API keys stored on Pipedream’s platform and promptly notified Pipedream.…",
   "components": [],
   "duration": "",
@@ -7693,27 +7711,6 @@
   "status": "monitoring",
   "title": "Incident with Webhooks and Actions",
   "transition": "progress",
-  "url": "https://stspg.io/4vdghm7tycm4"
- },
- {
-  "body": "Webhooks is experiencing degraded availability. We are continuing to investigate.",
-  "components": [
-   "Webhooks",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "🔺 Upgrade your concern: GitHub is now major",
-  "id": "github:xxb3l2bm76dr:escalated:investigating:major:2026-11-09T11:17:28.548000+00:00",
-  "impact": "major",
-  "incident_id": "xxb3l2bm76dr",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T11:30:49.358098+00:00",
-  "started_at": "2026-11-09T10:00:35.209000+00:00",
-  "status": "investigating",
-  "title": "Incident with Webhooks and Actions",
-  "transition": "escalated",
   "url": "https://stspg.io/4vdghm7tycm4"
  }
 ]
