@@ -1,5 +1,23 @@
 [
  {
+  "body": "Status: Investigating We are continuing to investigate the issue.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Perplexity: Slack integrations unavailable",
+  "id": "perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:investigating:minor:2026-12-05T00:15:27.294539+00:00",
+  "impact": "minor",
+  "incident_id": "01M910J9KVFNZVQ1SESSS2VFZF",
+  "kind": "incident",
+  "provider_key": "perplexity",
+  "provider_name": "Perplexity",
+  "published_at": "2026-12-05T00:15:27.294539+00:00",
+  "started_at": "2026-12-04T23:26:09+00:00",
+  "status": "investigating",
+  "title": "Slack integrations unavailable",
+  "transition": "progress",
+  "url": "https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF"
+ },
+ {
   "body": "Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.",
   "components": [],
   "duration": "",
@@ -7673,33 +7691,6 @@
   "status": "in_progress",
   "title": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC)",
   "transition": "progress",
-  "url": "https://stspg.io/jhrm1plcyg85"
- },
- {
-  "body": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC) We will be performing scheduled maintenance during the window above. No service outage or disruption is expected — all services will remain fully available throughout the maintenance period. We’re posting this notice for transparency and awareness. No action is required on your part. If you experience any unexpected issues during this window, please contact support and we’ll assist you right away. We’ll update this page when maintenance is complete.",
-  "components": [
-   "SambaCloud Playground",
-   "MiniMax-M2.7",
-   "SambaCloud API Gateway",
-   "gpt-oss-120b",
-   "gemma-4-31B-it",
-   "Meta-Llama-3.3-70B-Instruct",
-   "SambaCloud - Japan",
-   "DeepSeek-V3.1"
-  ],
-  "duration": "",
-  "headline": "🔧 SambaNova has scheduled a lie-down",
-  "id": "sambanova:zw752rgdzhv4:opened:scheduled:maintenance:2026-11-09T19:23:48.583000+00:00",
-  "impact": "maintenance",
-  "incident_id": "zw752rgdzhv4",
-  "kind": "maintenance",
-  "provider_key": "sambanova",
-  "provider_name": "SambaNova",
-  "published_at": "2026-11-09T19:30:17.556520+00:00",
-  "started_at": "2026-11-09T19:23:48.293000+00:00",
-  "status": "scheduled",
-  "title": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC)",
-  "transition": "opened",
   "url": "https://stspg.io/jhrm1plcyg85"
  }
 ]

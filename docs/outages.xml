@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Perplexity: Slack integrations unavailable]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:investigating:minor:2026-12-05T00:15:27.294539+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 00:15:27 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 23:26:09 +0000</p><p>Status: Investigating We are continuing to investigate the issue.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 Perplexity knows what it did]]></title>
 <link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
 <guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:00:27.514104+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 17:45:42 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 19 Nov 2026 17:06:26 +0000</p><p>Starting around 18:02 UTC on November 5, GitHub web sessions stopped being renewed based on recent activity, so users were signed out when their sessions expired due to inactivity. These sign-outs were caused by a bug in session renewal, not due to a security incident. We believe we fixed the bug at 05:23 UTC on November 19, and sessions created since then should renew as usual. We’re continuing to monitor the situation. If you had an inactive session from that period, you may still find that you’re signed out when you return to GitHub. If that happens, all you need to do is sign back in.</p><p><a href="https://stspg.io/pvjz2g01trc7">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 All clear from ElevenLabs after 1d 1h]]></title>
-<link>https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2</link>
-<guid isPermaLink='false'>elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:major:2026-11-19T17:02:01+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 17:15:40 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Increased Latency and Errors</strong></p><p>Impact: major · Status: resolved · Duration: 1d 1h · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>After further monitoring, we can confirm that the root cause of the conversation initiation failures has been resolved. We will post a root cause analysis for the incident after further review.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

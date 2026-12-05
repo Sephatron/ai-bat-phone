@@ -7342,7 +7342,7 @@
   },
   "perplexity:01M1Z156VYPETMR4QRNMQMF3AM": {
    "impact": "minor",
-   "last_seen_at": "2026-12-04T00:00:00+00:00",
+   "last_seen_at": "2026-12-05T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-09-05T07:09:00+00:00"
   },
@@ -7367,8 +7367,8 @@
   "perplexity:01M910J9KVFNZVQ1SESSS2VFZF": {
    "impact": "minor",
    "last_seen_at": "2026-12-05T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-04T23:59:19+00:00"
+   "status": "investigating",
+   "updated_at": "2026-12-04T23:26:09+00:00"
   },
   "perplexity:01M915PACNW98P5015NZ4NTQHE": {
    "impact": "minor",
