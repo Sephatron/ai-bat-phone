@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 Cursor is out. Go and look at a tree.]]></title>
+<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267</link>
+<guid isPermaLink='false'>cursor:ps_cd4d9d35290c3267:opened:investigating:major:2026-12-05T06:05:47+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 06:15:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Tab completion requests failing</strong></p><p>Impact: major · Status: investigating · Affects: IDE · Opened: Sat, 05 Dec 2026 06:05:47 +0000</p><p>We're investigating an issue where some Tab completion requests are failing, so users may not see a Tab suggestion. We'll share another update soon.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Perplexity thinks it's fixed and is watching nervously]]></title>
 <link>https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE</link>
 <guid isPermaLink='false'>perplexity:01M915PACNW98P5015NZ4NTQHE:progress:monitoring:minor:2026-12-05T02:15:25.844863+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K3.1 Pro Highspeed 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K3.1 Pro Highspeed · Opened: Fri, 20 Nov 2026 13:10:48 +0000</p><p>K3.1 Pro Highspeed 部分请求可能响应异常</p><p><a href="https://stspg.io/4qc14v5m1nx3">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/wgs63blgmmhm</link>
-<guid isPermaLink='false'>moonshot:vzlv2wj1qpqg:opened:investigating:critical:2026-11-20T13:10:47.207000+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K3 · Opened: Fri, 20 Nov 2026 13:10:47 +0000</p><p>K3 部分请求可能响应异常</p><p><a href="https://stspg.io/wgs63blgmmhm">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,25 @@
 [
  {
+  "body": "We're investigating an issue where some Tab completion requests are failing, so users may not see a Tab suggestion. We'll share another update soon.",
+  "components": [
+   "IDE"
+  ],
+  "duration": "",
+  "headline": "🔴 Cursor is out. Go and look at a tree.",
+  "id": "cursor:ps_cd4d9d35290c3267:opened:investigating:major:2026-12-05T06:05:47+00:00",
+  "impact": "major",
+  "incident_id": "ps_cd4d9d35290c3267",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-05T06:15:26.401608+00:00",
+  "started_at": "2026-12-05T06:05:47+00:00",
+  "status": "investigating",
+  "title": "Tab completion requests failing",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267"
+ },
+ {
   "body": "Status: Monitoring We have contacted all customers with affected credentials. Pipedream connectors remain disabled.",
   "components": [],
   "duration": "",
@@ -7657,26 +7677,5 @@
   "title": "Kimi Code K2.8 Preview TTFT 响应延迟升高",
   "transition": "opened",
   "url": "https://stspg.io/w8ch3lz033z7"
- },
- {
-  "body": "Copilot is operating normally.",
-  "components": [
-   "Copilot",
-   "Copilot AI Model Providers"
-  ],
-  "duration": "",
-  "headline": "🔴 GitHub has gone dark. Nothing you did. Probably.",
-  "id": "github:6jm5k16vyhfg:opened:investigating:major:2026-11-09T23:22:46.530000+00:00",
-  "impact": "major",
-  "incident_id": "6jm5k16vyhfg",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-09T23:30:17.685258+00:00",
-  "started_at": "2026-11-09T23:16:32.224000+00:00",
-  "status": "investigating",
-  "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
-  "transition": "opened",
-  "url": "https://stspg.io/t5gqmprtrdf2"
  }
 ]
