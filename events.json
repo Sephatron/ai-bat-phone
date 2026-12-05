@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating elevated error rates affecting some ChatGPT conversations.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI has a limp, not a break",
+  "id": "openai:01M944191D1M1Z7RX5S060K8Y5:opened:investigating:minor:2026-12-05T22:08:45+00:00",
+  "impact": "minor",
+  "incident_id": "01M944191D1M1Z7RX5S060K8Y5",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-05T22:15:27.186617+00:00",
+  "started_at": "2026-12-05T22:08:45+00:00",
+  "status": "investigating",
+  "title": "Elevated errors in ChatGPT conversations",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5"
+ },
+ {
   "body": "All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "20h 34m",
@@ -7651,29 +7669,5 @@
   "title": "Elevated Errors On API",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M7193DWYRFWQM5W6E3VZ7TM7"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Automations",
-   "Cloud Agents",
-   "CLI",
-   "IDE",
-   "Third-party models"
-  ],
-  "duration": "34 min",
-  "headline": "🟢 Cursor has stopped wobbling",
-  "id": "cursor:ps_36cccee22d7e0c91:resolved:resolved:minor:2026-11-09T23:44:34+00:00",
-  "impact": "minor",
-  "incident_id": "ps_36cccee22d7e0c91",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-09T23:45:16.536770+00:00",
-  "started_at": "2026-11-09T23:10:16+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for OpenAI model requests",
-  "transition": "resolved",
-  "url": "https://status.x.ai/history?incident=automations%2Fps_36cccee22d7e0c91"
  }
 ]

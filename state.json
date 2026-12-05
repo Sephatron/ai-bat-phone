@@ -7262,6 +7262,12 @@
    "status": "resolved",
    "updated_at": "2026-12-05T19:20:24+00:00"
   },
+  "openai:01M944191D1M1Z7RX5S060K8Y5": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-05T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-05T22:08:45+00:00"
+  },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",
    "last_seen_at": "2026-09-11T00:00:00+00:00",
