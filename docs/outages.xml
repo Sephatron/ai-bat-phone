@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Perplexity knows what it did]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:00:27.514104+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:27 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: identified · Opened: Fri, 04 Dec 2026 23:59:19 +0000</p><p>Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek sorted itself out after a while]]></title>
 <link>https://status.deepseek.com/incidents/7341763777072</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 19 Nov 2026 17:15:40 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Increased Latency and Errors</strong></p><p>Impact: major · Status: resolved · Duration: 1d 1h · Opened: Wed, 18 Nov 2026 15:34:42 +0000</p><p>After further monitoring, we can confirm that the root cause of the conversation initiation failures has been resolved. We will post a root cause analysis for the incident after further review.</p><p><a href="https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is having a wobble]]></title>
-<link>https://stspg.io/pvjz2g01trc7</link>
-<guid isPermaLink='false'>github:m310qbkfm3ww:opened:investigating:minor:2026-11-19T17:06:27.042000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 17:15:40 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 19 Nov 2026 17:06:26 +0000</p><p>We are investigating reports of impacted performance for some GitHub services.</p><p><a href="https://stspg.io/pvjz2g01trc7">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

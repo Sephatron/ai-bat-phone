@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔍 Perplexity knows what it did]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:00:27.514104+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:27 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: identified · Opened: Fri, 04 Dec 2026 23:59:19 +0000</p><p>Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 DeepSeek sorted itself out after a while]]></title>
 <link>https://status.deepseek.com/incidents/7341763777072</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K3.1 Pro 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K3.1 Pro · Opened: Fri, 20 Nov 2026 13:04:48 +0000</p><p>K3.1 Pro 部分请求可能响应异常</p><p><a href="https://stspg.io/140y4386n6rj">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub has stopped wobbling]]></title>
-<link>https://stspg.io/pvjz2g01trc7</link>
-<guid isPermaLink='false'>github:m310qbkfm3ww:resolved:resolved:minor:2026-11-19T18:17:42.609000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 18:30:40 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 11m · Opened: Thu, 19 Nov 2026 17:06:26 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/pvjz2g01trc7">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

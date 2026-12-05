@@ -1,5 +1,23 @@
 [
  {
+  "body": "Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 Perplexity knows what it did",
+  "id": "perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:00:27.514104+00:00",
+  "impact": "minor",
+  "incident_id": "01M910J9KVFNZVQ1SESSS2VFZF",
+  "kind": "incident",
+  "provider_key": "perplexity",
+  "provider_name": "Perplexity",
+  "published_at": "2026-12-05T00:00:27.514104+00:00",
+  "started_at": "2026-12-04T23:59:19+00:00",
+  "status": "identified",
+  "title": "Slack integrations unavailable",
+  "transition": "progress",
+  "url": "https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 搜索API服务(Search API Service)",
   "components": [
    "搜索API服务(Search API Service)"
@@ -7683,23 +7701,5 @@
   "title": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC)",
   "transition": "opened",
   "url": "https://stspg.io/jhrm1plcyg85"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "52 min",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M70RDA2GWD2WXE58ANY0WV5R:resolved:resolved:minor:2026-11-09T19:08:31+00:00",
-  "impact": "minor",
-  "incident_id": "01M70RDA2GWD2WXE58ANY0WV5R",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-09T19:15:17.862802+00:00",
-  "started_at": "2026-11-09T18:16:30+00:00",
-  "status": "resolved",
-  "title": "Elevated ChatGPT Conversation Errors",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M70RDA2GWD2WXE58ANY0WV5R"
  }
 ]
