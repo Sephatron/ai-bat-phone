@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
+<link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
+<guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:progress:monitoring:minor:2026-12-05T22:25:43+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 22:30:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors in ChatGPT conversations</strong></p><p>Impact: minor · Status: monitoring · Opened: Sat, 05 Dec 2026 22:08:45 +0000</p><p>Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.</p><p><a href="https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 OpenAI has a limp, not a break]]></title>
 <link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
 <guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:opened:investigating:minor:2026-12-05T22:08:45+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 13:30:45 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.8 Preview 请求处理严重异常</strong></p><p>Impact: critical · Status: resolved · Affects: K2.8 Preview · Duration: 12 min · Opened: Fri, 20 Nov 2026 13:11:09 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/4r3xq304tx4m">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Moonshot AI (Kimi) is upright again. That took 12 min.]]></title>
-<link>https://stspg.io/4qc14v5m1nx3</link>
-<guid isPermaLink='false'>moonshot:y0y7r1h45h2f:resolved:resolved:critical:2026-11-20T13:22:48.413000+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 13:30:45 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3.1 Pro Highspeed 请求处理严重异常</strong></p><p>Impact: critical · Status: resolved · Affects: K3.1 Pro Highspeed · Duration: 12 min · Opened: Fri, 20 Nov 2026 13:10:48 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/4qc14v5m1nx3">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

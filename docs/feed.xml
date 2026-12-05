@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
+<link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
+<guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:progress:monitoring:minor:2026-12-05T22:25:43+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 22:30:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors in ChatGPT conversations</strong></p><p>Impact: minor · Status: monitoring · Opened: Sat, 05 Dec 2026 22:08:45 +0000</p><p>Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.</p><p><a href="https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 OpenAI has a limp, not a break]]></title>
 <link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
 <guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:opened:investigating:minor:2026-12-05T22:08:45+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 16:30:45 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Intermittent errors for some users</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 20 Nov 2026 16:29:22 +0000</p><p>Some users may see occasional errors when using Lovable, including when sending messages in chat. Our team is investigating and working on a fix.</p><p><a href="https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[📡 Still watching. Nothing to report.]]></title>
-<link>https://sephatron.github.io/ai-bat-phone</link>
-<guid isPermaLink='false'>meta:all:alive:2026-11-20</guid>
-<pubDate>Fri, 20 Nov 2026 15:00:46 +0000</pubDate>
-<category>AI Bat Phone</category>
-<description><![CDATA[<p><strong>Still watching 21 provider status pages</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.</p><p><a href="https://sephatron.github.io/ai-bat-phone">AI Bat Phone status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,23 @@
 [
  {
+  "body": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI has applied a fix and is holding its breath",
+  "id": "openai:01M944191D1M1Z7RX5S060K8Y5:progress:monitoring:minor:2026-12-05T22:25:43+00:00",
+  "impact": "minor",
+  "incident_id": "01M944191D1M1Z7RX5S060K8Y5",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-05T22:30:25.359737+00:00",
+  "started_at": "2026-12-05T22:08:45+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors in ChatGPT conversations",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5"
+ },
+ {
   "body": "We’re investigating elevated error rates affecting some ChatGPT conversations.",
   "components": [],
   "duration": "",
@@ -7651,23 +7669,5 @@
   "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
   "transition": "progress",
   "url": "https://stspg.io/t5gqmprtrdf2"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "42 min",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M7193DWYRFWQM5W6E3VZ7TM7:resolved:resolved:minor:2026-11-09T23:50:46+00:00",
-  "impact": "minor",
-  "incident_id": "01M7193DWYRFWQM5W6E3VZ7TM7",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-10T00:00:17.491148+00:00",
-  "started_at": "2026-11-09T23:08:12+00:00",
-  "status": "resolved",
-  "title": "Elevated Errors On API",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7193DWYRFWQM5W6E3VZ7TM7"
  }
 ]
