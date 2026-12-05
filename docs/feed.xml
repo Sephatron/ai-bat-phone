@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
+<link>https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC</link>
+<guid isPermaLink='false'>openai:01M91KSA0G2CSC3N9HSRBXSWJC:progress:monitoring:minor:2026-12-05T00:29:23+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 00:30:26 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🔍 Perplexity knows what it did]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:30:26.122938+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 00:30:26 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: identified · Opened: Fri, 04 Dec 2026 23:59:19 +0000</p><p>Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Perplexity: Slack integrations unavailable]]></title>
 <link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
 <guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:investigating:minor:2026-12-05T00:15:27.294539+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.8 Preview 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K2.8 Preview · Opened: Fri, 20 Nov 2026 13:11:09 +0000</p><p>K2.8 Preview 部分请求可能响应异常</p><p><a href="https://stspg.io/4r3xq304tx4m">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Tools down: Moonshot AI (Kimi) is broken]]></title>
-<link>https://stspg.io/4qc14v5m1nx3</link>
-<guid isPermaLink='false'>moonshot:y0y7r1h45h2f:opened:investigating:critical:2026-11-20T13:10:48.478000+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3.1 Pro Highspeed 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K3.1 Pro Highspeed · Opened: Fri, 20 Nov 2026 13:10:48 +0000</p><p>K3.1 Pro Highspeed 部分请求可能响应异常</p><p><a href="https://stspg.io/4qc14v5m1nx3">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/wgs63blgmmhm</link>
-<guid isPermaLink='false'>moonshot:vzlv2wj1qpqg:opened:investigating:critical:2026-11-20T13:10:47.207000+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K3 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K3 · Opened: Fri, 20 Nov 2026 13:10:47 +0000</p><p>K3 部分请求可能响应异常</p><p><a href="https://stspg.io/wgs63blgmmhm">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
