@@ -1,5 +1,23 @@
 [
  {
+  "body": "Status: Monitoring We have contacted all customers with affected credentials. Pipedream connectors remain disabled.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 Perplexity thinks it's fixed and is watching nervously",
+  "id": "perplexity:01M915PACNW98P5015NZ4NTQHE:progress:monitoring:minor:2026-12-05T02:15:25.844863+00:00",
+  "impact": "minor",
+  "incident_id": "01M915PACNW98P5015NZ4NTQHE",
+  "kind": "incident",
+  "provider_key": "perplexity",
+  "provider_name": "Perplexity",
+  "published_at": "2026-12-05T02:15:25.844863+00:00",
+  "started_at": "2026-12-05T02:03:50+00:00",
+  "status": "monitoring",
+  "title": "Third-party Computer connectors unavailable",
+  "transition": "progress",
+  "url": "https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE"
+ },
+ {
   "body": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
   "components": [],
   "duration": "",
@@ -7660,28 +7678,5 @@
   "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
   "transition": "opened",
   "url": "https://stspg.io/t5gqmprtrdf2"
- },
- {
-  "body": "We're investigating elevated errors affecting requests to OpenAI models. Some users may see failed or incomplete responses. Other models are unaffected and can be used in the meantime. We'll share another update as soon as we have more information.",
-  "components": [
-   "Automations",
-   "Cloud Agents",
-   "CLI",
-   "IDE"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is having a wobble",
-  "id": "cursor:ps_36cccee22d7e0c91:opened:investigating:minor:2026-11-09T23:10:16+00:00",
-  "impact": "minor",
-  "incident_id": "ps_36cccee22d7e0c91",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-09T23:15:17.793575+00:00",
-  "started_at": "2026-11-09T23:10:16+00:00",
-  "status": "investigating",
-  "title": "Elevated errors for OpenAI model requests",
-  "transition": "opened",
-  "url": "https://status.x.ai/history?incident=automations%2Fps_36cccee22d7e0c91"
  }
 ]

@@ -7373,8 +7373,8 @@
   "perplexity:01M915PACNW98P5015NZ4NTQHE": {
    "impact": "minor",
    "last_seen_at": "2026-12-05T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-04T18:40:00+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-05T02:03:50+00:00"
   },
   "perplexity:cm8t22p39002dg69u0yxplqiq": {
    "impact": "minor",

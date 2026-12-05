@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Perplexity thinks it's fixed and is watching nervously]]></title>
+<link>https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE</link>
+<guid isPermaLink='false'>perplexity:01M915PACNW98P5015NZ4NTQHE:progress:monitoring:minor:2026-12-05T02:15:25.844863+00:00</guid>
+<pubDate>Sat, 05 Dec 2026 02:15:25 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Third-party Computer connectors unavailable</strong></p><p>Impact: minor · Status: monitoring · Opened: Sat, 05 Dec 2026 02:03:50 +0000</p><p>Status: Monitoring We have contacted all customers with affected credentials. Pipedream connectors remain disabled.</p><p><a href="https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE">Perplexity status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC</link>
 <guid isPermaLink='false'>openai:01M91KSA0G2CSC3N9HSRBXSWJC:progress:monitoring:minor:2026-12-05T00:29:23+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 13:30:45 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K3 请求处理严重异常</strong></p><p>Impact: critical · Status: resolved · Affects: K3 · Duration: 6 min · Opened: Fri, 20 Nov 2026 13:10:47 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/wgs63blgmmhm">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) has gone dark. Nothing you did. Probably.]]></title>
-<link>https://stspg.io/4r3xq304tx4m</link>
-<guid isPermaLink='false'>moonshot:697tpdrtb30q:opened:investigating:critical:2026-11-20T13:11:09.878000+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 13:15:45 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>Kimi Code K2.8 Preview 请求处理严重异常</strong></p><p>Impact: critical · Status: investigating · Affects: K2.8 Preview · Opened: Fri, 20 Nov 2026 13:11:09 +0000</p><p>K2.8 Preview 部分请求可能响应异常</p><p><a href="https://stspg.io/4r3xq304tx4m">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
