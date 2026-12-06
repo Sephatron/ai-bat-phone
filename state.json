@@ -4283,8 +4283,8 @@
   "fireworks:01M9661PXACHG32FTA0JK9CAVM": {
    "impact": "minor",
    "last_seen_at": "2026-12-06T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-06T17:22:25+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-06T17:45:21+00:00"
   },
   "github:0f6hndclsk21": {
    "impact": "minor",
