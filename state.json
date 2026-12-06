@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-06T02:00:00+00:00",
+ "heartbeat": "2026-12-06T03:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -7241,8 +7241,8 @@
   "openai:01M94FTRJS73YW2AP7XEB4WSES": {
    "impact": "minor",
    "last_seen_at": "2026-12-06T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-06T01:34:55+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-06T02:58:59+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",

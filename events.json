@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "1h 24m",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M94FTRJS73YW2AP7XEB4WSES:resolved:resolved:minor:2026-12-06T02:58:59+00:00",
+  "impact": "minor",
+  "incident_id": "01M94FTRJS73YW2AP7XEB4WSES",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-06T03:00:26.286186+00:00",
+  "started_at": "2026-12-06T01:34:55+00:00",
+  "status": "resolved",
+  "title": "Delayed sign-in verification in ChatGPT",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES"
+ },
+ {
   "body": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
   "components": [],
   "duration": "",
@@ -7636,32 +7654,5 @@
   "title": "Incorrect cost data in Costs API exports",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M71W79MAGEXEX93QTVTBYJ4K"
- },
- {
-  "body": "The scheduled maintenance has been completed.",
-  "components": [
-   "SambaCloud Playground",
-   "MiniMax-M2.7",
-   "SambaCloud API Gateway",
-   "gpt-oss-120b",
-   "gemma-4-31B-it",
-   "Meta-Llama-3.3-70B-Instruct",
-   "SambaCloud - Japan",
-   "DeepSeek-V3.1"
-  ],
-  "duration": "5h 37m",
-  "headline": "🔧 SambaNova has put the tools away",
-  "id": "sambanova:zw752rgdzhv4:resolved:completed:maintenance:2026-11-10T01:00:51.817000+00:00",
-  "impact": "maintenance",
-  "incident_id": "zw752rgdzhv4",
-  "kind": "maintenance",
-  "provider_key": "sambanova",
-  "provider_name": "SambaNova",
-  "published_at": "2026-11-10T01:15:16.979675+00:00",
-  "started_at": "2026-11-09T19:23:48.293000+00:00",
-  "status": "completed",
-  "title": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC)",
-  "transition": "resolved",
-  "url": "https://stspg.io/jhrm1plcyg85"
  }
 ]
