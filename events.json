@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has identified the problem. Fix pending.",
+  "id": "openai:01M94FTRJS73YW2AP7XEB4WSES:opened:identified:minor:2026-12-06T01:34:55+00:00",
+  "impact": "minor",
+  "incident_id": "01M94FTRJS73YW2AP7XEB4WSES",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-06T01:45:26.850250+00:00",
+  "started_at": "2026-12-06T01:34:55+00:00",
+  "status": "identified",
+  "title": "Delayed sign-in verification in ChatGPT",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "3h 20m",
@@ -7645,26 +7663,5 @@
   "title": "Scheduled Maintenance — Monday, November 9, 2026 2:00 PM – 5:00 PM PT (22:00 – 01:00 UTC)",
   "transition": "resolved",
   "url": "https://stspg.io/jhrm1plcyg85"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Copilot",
-   "Copilot AI Model Providers"
-  ],
-  "duration": "49 min",
-  "headline": "🟢 All clear from GitHub after 49 min",
-  "id": "github:6jm5k16vyhfg:resolved:resolved:major:2026-11-10T00:05:52.370000+00:00",
-  "impact": "major",
-  "incident_id": "6jm5k16vyhfg",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-10T00:12:38.682298+00:00",
-  "started_at": "2026-11-09T23:16:32.224000+00:00",
-  "status": "resolved",
-  "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
-  "transition": "resolved",
-  "url": "https://stspg.io/t5gqmprtrdf2"
  }
 ]
