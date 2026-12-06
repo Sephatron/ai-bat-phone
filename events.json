@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Fireworks AI",
+  "id": "fireworks:01M9661PXACHG32FTA0JK9CAVM:opened:investigating:minor:2026-12-06T17:22:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M9661PXACHG32FTA0JK9CAVM",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-06T17:30:26.281961+00:00",
+  "started_at": "2026-12-06T17:22:25+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM 5.3 Fast",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9661PXACHG32FTA0JK9CAVM"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "1h 24m",
@@ -7636,23 +7654,5 @@
   "title": "Service Degradation for Kimi K3 US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M72040E6H95JDHRXK56F749G"
- },
- {
-  "body": "We have identified an issue causing incorrect cost data in Costs API exports published between November 6 and 9. We are working to correct the affected records and will provide an update once recovery is confirmed.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
-  "id": "openai:01M71W79MAGEXEX93QTVTBYJ4K:opened:monitoring:none:2026-11-10T04:42:21+00:00",
-  "impact": "none",
-  "incident_id": "01M71W79MAGEXEX93QTVTBYJ4K",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-10T04:45:16.515681+00:00",
-  "started_at": "2026-11-10T04:42:21+00:00",
-  "status": "monitoring",
-  "title": "Incorrect cost data in Costs API exports",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M71W79MAGEXEX93QTVTBYJ4K"
  }
 ]
