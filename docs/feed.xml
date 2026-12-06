@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
+<link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
+<guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:resolved:resolved:minor:2026-12-06T01:29:11+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 01:30:26 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors in ChatGPT conversations</strong></p><p>Impact: minor · Status: resolved · Duration: 3h 20m · Opened: Sat, 05 Dec 2026 22:08:45 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
 <link>https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5</link>
 <guid isPermaLink='false'>openai:01M944191D1M1Z7RX5S060K8Y5:progress:monitoring:minor:2026-12-05T22:25:43+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 20 Nov 2026 19:15:46 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Kimi K3.1 Pro</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 20 Nov 2026 19:07:29 +0000</p><p>We are seeing impacted performance for Kimi K3.1 Pro. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7X5PJYCPVF5QHBZP544HJ8N">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Lovable has a limp, not a break]]></title>
-<link>https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1</link>
-<guid isPermaLink='false'>lovable:01M7WWN25ZB1G2EBRE035KJYV1:opened:investigating:minor:2026-11-20T16:29:22+00:00</guid>
-<pubDate>Fri, 20 Nov 2026 16:30:45 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Intermittent errors for some users</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 20 Nov 2026 16:29:22 +0000</p><p>Some users may see occasional errors when using Lovable, including when sending messages in chat. Our team is investigating and working on a fix.</p><p><a href="https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

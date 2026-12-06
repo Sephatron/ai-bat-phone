@@ -7235,8 +7235,8 @@
   "openai:01M944191D1M1Z7RX5S060K8Y5": {
    "impact": "minor",
    "last_seen_at": "2026-12-06T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-05T22:25:43+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-06T01:29:11+00:00"
   },
   "openrouter:0DVmalJZ9ozn": {
    "impact": "none",
