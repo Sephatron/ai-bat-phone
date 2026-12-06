@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Perplexity is fine again]]></title>
+<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
+<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:resolved:resolved:minor:2026-12-06T18:15:25.438167+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 18:15:25 +0000</pubDate>
+<category>Perplexity</category>
+<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: resolved · Opened: Sun, 06 Dec 2026 18:01:57 +0000</p><p>Status: Resolved Slack for Computer is available again. Slack re-enabled the Perplexity app on the evening of Friday, December 4 (US Eastern), and Computer in Slack and the Slack connector are working. Some workspaces need a few steps to get fully back: 1. If Computer does not respond in your workspace, a Slack admin needs to reinstall the app. It is one click: https://www.perplexity.ai/rest/slackbot/install 2. After a reinstall, Computer is no longer in the channels it was in before. You can bring it back one channel at a time or all at once. For a single channel, either: - Add it directly:…</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI sorted itself out after 22 min]]></title>
 <link>https://status.fireworks.ai/incidents/01M9661PXACHG32FTA0JK9CAVM</link>
 <guid isPermaLink='false'>fireworks:01M9661PXACHG32FTA0JK9CAVM:resolved:resolved:minor:2026-12-06T17:45:21+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 21 Nov 2026 02:00:45 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Qwen 3.8 Max</strong></p><p>Impact: minor · Status: investigating · Opened: Sat, 21 Nov 2026 01:55:29 +0000</p><p>We are seeing impacted performance for Qwen 3.8 Max. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M7XX1N1YYAE08SRM0K22GSG3">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
-<link>https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD</link>
-<guid isPermaLink='false'>fireworks:01M7XK4TWY6EG3FJ31Q1GP8HZD:resolved:resolved:minor:2026-11-21T00:00:54+00:00</guid>
-<pubDate>Sat, 21 Nov 2026 00:15:47 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Fast</strong></p><p>Impact: minor · Status: resolved · Duration: 58 min · Opened: Fri, 20 Nov 2026 23:02:28 +0000</p><p>Performance for GLM 5.3 Fast has recovered and is now operating normally.</p><p><a href="https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
