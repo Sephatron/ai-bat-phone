@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
+<link>https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6</link>
+<guid isPermaLink='false'>openai:01M9771AXPCZWVY3RR7NRE11N6:progress:monitoring:minor:2026-12-07T03:01:35+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 03:15:26 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: monitoring · Opened: Mon, 07 Dec 2026 02:58:56 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 OpenAI knows what it did]]></title>
 <link>https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6</link>
 <guid isPermaLink='false'>openai:01M9771AXPCZWVY3RR7NRE11N6:opened:identified:minor:2026-12-07T02:58:56+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 03:15:42 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Grok 4.5 Degraded</strong></p><p>Impact: major · Status: monitoring · Affects: IDE · Opened: Mon, 23 Nov 2026 03:02:19 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI sorted itself out after 1h 24m]]></title>
-<link>https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38</link>
-<guid isPermaLink='false'>fireworks:01M8300306Q16Q2QRBXJ3C7W38:resolved:resolved:minor:2026-11-23T02:48:13+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 03:00:42 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Muse Spark Open US</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 24m · Opened: Mon, 23 Nov 2026 01:23:16 +0000</p><p>We’ve resolved the incident and the affected service is now operational</p><p><a href="https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
