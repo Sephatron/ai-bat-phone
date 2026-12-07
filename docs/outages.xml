@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
+<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
+<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:resolved:resolved:none:2026-12-07T17:38:05+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: resolved · Duration: 2d 22h · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 OpenAI sorted itself out after 14h 34m]]></title>
+<link>https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6</link>
+<guid isPermaLink='false'>openai:01M9771AXPCZWVY3RR7NRE11N6:resolved:resolved:minor:2026-12-07T17:33:53+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: resolved · Duration: 14h 34m · Opened: Mon, 07 Dec 2026 02:58:56 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 All clear from Cursor after 1h 24m]]></title>
 <link>https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516</link>
 <guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:resolved:resolved:major:2026-12-07T16:40:19+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 16:15:43 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors with GPT-6 conversations on paid ChatGPT plans</strong></p><p>Impact: minor · Status: monitoring · Opened: Mon, 23 Nov 2026 15:50:14 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 OpenAI has found the culprit]]></title>
-<link>https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP</link>
-<guid isPermaLink='false'>openai:01M84HKHX73RF7HTVZQ2A9GFXP:opened:identified:minor:2026-11-23T15:58:23+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 16:00:43 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with GPT-6 conversations on paid ChatGPT plans</strong></p><p>Impact: minor · Status: identified · Opened: Mon, 23 Nov 2026 15:50:14 +0000</p><p>We’ve identified the issue causing intermittent errors in GPT-6 conversations on paid ChatGPT plans. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI sorted itself out after 15 min]]></title>
-<link>https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H</link>
-<guid isPermaLink='false'>fireworks:01M84CPGD66CWC38Y760PYE76H:resolved:resolved:minor:2026-11-23T14:40:22+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 14:45:43 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Kimi K3</strong></p><p>Impact: minor · Status: resolved · Duration: 15 min · Opened: Mon, 23 Nov 2026 14:24:28 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

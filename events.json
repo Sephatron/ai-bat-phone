@@ -1,5 +1,41 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "2d 22h",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M917EE0Y1DMFPWYC5PNV4KP1:resolved:resolved:none:2026-12-07T17:38:05+00:00",
+  "impact": "none",
+  "incident_id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-07T17:45:25.824051+00:00",
+  "started_at": "2026-12-04T19:10:39+00:00",
+  "status": "resolved",
+  "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+ },
+ {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "14h 34m",
+  "headline": "🟢 OpenAI sorted itself out after 14h 34m",
+  "id": "openai:01M9771AXPCZWVY3RR7NRE11N6:resolved:resolved:minor:2026-12-07T17:33:53+00:00",
+  "impact": "minor",
+  "incident_id": "01M9771AXPCZWVY3RR7NRE11N6",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-07T17:45:25.824051+00:00",
+  "started_at": "2026-12-07T02:58:56+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+ },
+ {
   "body": "This incident has been resolved. Grok Bot response times and Bugbot reviews have returned to normal. We apologize for the inconvenience.",
   "components": [
    "Grok Build: Review Agents"
@@ -7643,41 +7679,5 @@
   "title": "Model APIs are down for all models",
   "transition": "opened",
   "url": "https://stspg.io/1bf5v9jhdwt8"
- },
- {
-  "body": "Our database provider has recovered, and database creation in the Asia-Pacific region is operating normally.",
-  "components": [],
-  "duration": "2h 01m",
-  "headline": "🟢 Lovable has stopped wobbling",
-  "id": "lovable:01M75SK5DGJ4NX2M3P4E0EM2QZ:resolved:resolved:minor:2026-11-11T19:15:02+00:00",
-  "impact": "minor",
-  "incident_id": "01M75SK5DGJ4NX2M3P4E0EM2QZ",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-11T19:15:18.936668+00:00",
-  "started_at": "2026-11-11T17:13:22+00:00",
-  "status": "resolved",
-  "title": "Database creation failures in APAC",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M75SK5DGJ4NX2M3P4E0EM2QZ"
- },
- {
-  "body": "Some users may be unable to create databases for projects in the Asia-Pacific region. The failures appear related to an ongoing incident with our database provider affecting project creation in Tokyo.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 Lovable has identified the problem. Fix pending.",
-  "id": "lovable:01M75SK5DGJ4NX2M3P4E0EM2QZ:opened:identified:minor:2026-11-11T17:13:22+00:00",
-  "impact": "minor",
-  "incident_id": "01M75SK5DGJ4NX2M3P4E0EM2QZ",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-11T17:15:16.651785+00:00",
-  "started_at": "2026-11-11T17:13:22+00:00",
-  "status": "identified",
-  "title": "Database creation failures in APAC",
-  "transition": "opened",
-  "url": "https://status.lovable.dev/incidents/01M75SK5DGJ4NX2M3P4E0EM2QZ"
  }
 ]

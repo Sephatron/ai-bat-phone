@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
+<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
+<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:resolved:resolved:none:2026-12-07T17:38:05+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: resolved · Duration: 2d 22h · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 OpenAI sorted itself out after 14h 34m]]></title>
+<link>https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6</link>
+<guid isPermaLink='false'>openai:01M9771AXPCZWVY3RR7NRE11N6:resolved:resolved:minor:2026-12-07T17:33:53+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: resolved · Duration: 14h 34m · Opened: Mon, 07 Dec 2026 02:58:56 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 All clear from Cursor after 1h 24m]]></title>
 <link>https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516</link>
 <guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:resolved:resolved:major:2026-12-07T16:40:19+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Tue, 24 Nov 2026 00:15:45 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude for Microsoft 365 add-in missing for some users</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai · Opened: Tue, 24 Nov 2026 00:10:40 +0000</p><p>We are investigating an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint for users signed in to Microsoft Office with a personal Microsoft account. Work and school accounts do not appear affected and core Claude functionality is unaffected. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/ffdq2qfv8frk">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔧 Baseten is booking time off: DB Upgrade. Inference will not be affected]]></title>
-<link>https://stspg.io/449gqs1wzjdw</link>
-<guid isPermaLink='false'>baseten:415r1wg9pv7j:opened:scheduled:maintenance:2026-11-23T23:21:41.480000+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 23:30:43 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>DB Upgrade. Inference will not be affected</strong></p><p>Scheduled maintenance · Status: scheduled · Affects: Model Management API, Web Application · Opened: Mon, 23 Nov 2026 23:21:41 +0000</p><p>We will be performing a database upgrade between 9:30PM and 10:30 PM PDT. During this window, you may experience a brief interruption of approximately 1 minute at some point during this hour, impacting new model deploys along with some pages in the application and REST API endpoints. Model APIs and Dedicated Inference are not impacted and will continue to operate normally.</p><p><a href="https://stspg.io/449gqs1wzjdw">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI sorted itself out after 48 min]]></title>
-<link>https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP</link>
-<guid isPermaLink='false'>openai:01M84HKHX73RF7HTVZQ2A9GFXP:resolved:resolved:minor:2026-11-23T16:38:46+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 16:45:51 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with GPT-6 conversations on paid ChatGPT plans</strong></p><p>Impact: minor · Status: resolved · Duration: 48 min · Opened: Mon, 23 Nov 2026 15:50:14 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
