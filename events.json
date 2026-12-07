@@ -1,5 +1,28 @@
 [
  {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "",
+  "headline": "🔴 Claude has gone dark. Nothing you did. Probably.",
+  "id": "anthropic:ghh37vs48662:opened:investigating:critical:2026-12-07T07:30:16.265000+00:00",
+  "impact": "critical",
+  "incident_id": "ghh37vs48662",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-07T07:45:26.503721+00:00",
+  "started_at": "2026-12-07T07:30:15.938000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors for multiple models",
+  "transition": "opened",
+  "url": "https://stspg.io/cqvbn61lxbwh"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7629,27 +7652,6 @@
   "status": "resolved",
   "title": "Incident with Git Operations and Pull Requests",
   "transition": "resolved",
-  "url": "https://stspg.io/16nsnk2th3rv"
- },
- {
-  "body": "Actions and Pull Requests are experiencing degraded availability. We are continuing to investigate.",
-  "components": [
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "🔺 It got worse: GitHub is now a critical outage",
-  "id": "github:hnf21m9jkl3c:escalated:investigating:critical:2026-11-10T16:26:37.314000+00:00",
-  "impact": "critical",
-  "incident_id": "hnf21m9jkl3c",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-10T16:30:18.327945+00:00",
-  "started_at": "2026-11-10T16:10:52.162000+00:00",
-  "status": "investigating",
-  "title": "Incident with Git Operations and Pull Requests",
-  "transition": "escalated",
   "url": "https://stspg.io/16nsnk2th3rv"
  }
 ]
