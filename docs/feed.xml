@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Claude has identified the problem. Fix pending.]]></title>
+<link>https://stspg.io/cqvbn61lxbwh</link>
+<guid isPermaLink='false'>anthropic:ghh37vs48662:progress:identified:critical:2026-12-07T08:03:20.476000+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 08:15:28 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: critical · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 07 Dec 2026 07:30:15 +0000</p><p>We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/cqvbn61lxbwh">Claude status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee</link>
+<guid isPermaLink='false'>cursor:ps_b8d31b3ae0d081ee:opened:monitoring:minor:2026-12-07T08:14:05+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 08:15:28 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Degraded performance affecting Grok models</strong></p><p>Impact: minor · Status: monitoring · Affects: Grok Build: Automations, Grok Build: Cloud Agents, Grok Build: Terminal UI, IDE · Opened: Mon, 07 Dec 2026 08:06:56 +0000</p><p>Grok models have recovered and error rates have returned to normal. We are monitoring to confirm stability.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Claude has gone dark. Nothing you did. Probably.]]></title>
 <link>https://stspg.io/cqvbn61lxbwh</link>
 <guid isPermaLink='false'>anthropic:ghh37vs48662:opened:investigating:critical:2026-12-07T07:30:16.265000+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 10:15:42 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 23 Nov 2026 09:49:22 +0000</p><p>A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.</p><p><a href="https://stspg.io/q2ptbwdjx31m">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Claude has found the culprit]]></title>
-<link>https://stspg.io/q2ptbwdjx31m</link>
-<guid isPermaLink='false'>anthropic:yzs0s90d8fm8:opened:identified:major:2026-11-23T09:56:38.880000+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 10:00:43 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: major · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 23 Nov 2026 09:49:22 +0000</p><p>We have identified the cause of elevated errors on requests to Claude Mythos 5.2, Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, and other Claude models and are working on a fix. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/q2ptbwdjx31m">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
-<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd</link>
-<guid isPermaLink='false'>cursor:ps_ce2b4247388345bd:resolved:resolved:major:2026-11-23T03:36:53+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 03:45:44 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Grok 4.5 Degraded</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 34 min · Opened: Mon, 23 Nov 2026 03:02:19 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

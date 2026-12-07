@@ -347,8 +347,8 @@
   "anthropic:ghh37vs48662": {
    "impact": "critical",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-07T07:30:16.265000+00:00"
+   "status": "identified",
+   "updated_at": "2026-12-07T08:03:20.476000+00:00"
   },
   "anthropic:h101vcmhnfky": {
    "impact": "critical",
@@ -2155,6 +2155,12 @@
    "last_seen_at": "2026-12-07T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-11-03T22:53:01+00:00"
+  },
+  "cursor:ps_b8d31b3ae0d081ee": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-07T00:00:00+00:00",
+   "status": "monitoring",
+   "updated_at": "2026-12-07T08:14:05+00:00"
   },
   "cursor:ps_c0cee9e504398968": {
    "impact": "minor",

@@ -1,5 +1,51 @@
 [
  {
+  "body": "We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "",
+  "headline": "🔍 Claude has identified the problem. Fix pending.",
+  "id": "anthropic:ghh37vs48662:progress:identified:critical:2026-12-07T08:03:20.476000+00:00",
+  "impact": "critical",
+  "incident_id": "ghh37vs48662",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-07T08:15:28.314224+00:00",
+  "started_at": "2026-12-07T07:30:15.938000+00:00",
+  "status": "identified",
+  "title": "Elevated errors for multiple models",
+  "transition": "progress",
+  "url": "https://stspg.io/cqvbn61lxbwh"
+ },
+ {
+  "body": "Grok models have recovered and error rates have returned to normal. We are monitoring to confirm stability.",
+  "components": [
+   "Grok Build: Automations",
+   "Grok Build: Cloud Agents",
+   "Grok Build: Terminal UI",
+   "IDE"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_b8d31b3ae0d081ee:opened:monitoring:minor:2026-12-07T08:14:05+00:00",
+  "impact": "minor",
+  "incident_id": "ps_b8d31b3ae0d081ee",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-07T08:15:28.314224+00:00",
+  "started_at": "2026-12-07T08:06:56+00:00",
+  "status": "monitoring",
+  "title": "Degraded performance affecting Grok models",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee"
+ },
+ {
   "body": "We are currently investigating this issue.",
   "components": [
    "claude.ai",
@@ -7614,44 +7660,5 @@
   "title": "Scribe v3 Live outage",
   "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M742FS08N2GNKA0M26ZW6WAW"
- },
- {
-  "body": "We are currently investigating an issue with Scribe v3 Live, resulting in the model being unavailable at this time.",
-  "components": [],
-  "duration": "",
-  "headline": "🔴 ElevenLabs is out. Go and look at a tree.",
-  "id": "elevenlabs:01M742FS08N2GNKA0M26ZW6WAW:opened:investigating:major:2026-11-11T01:10:19+00:00",
-  "impact": "major",
-  "incident_id": "01M742FS08N2GNKA0M26ZW6WAW",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-11T01:15:17.950296+00:00",
-  "started_at": "2026-11-11T01:10:19+00:00",
-  "status": "investigating",
-  "title": "Scribe v3 Live outage",
-  "transition": "opened",
-  "url": "https://status.elevenlabs.io/incidents/01M742FS08N2GNKA0M26ZW6WAW"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "1h 44m",
-  "headline": "🟢 All clear from GitHub after 1h 44m",
-  "id": "github:hnf21m9jkl3c:resolved:resolved:critical:2026-11-10T17:55:03.579000+00:00",
-  "impact": "critical",
-  "incident_id": "hnf21m9jkl3c",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-10T18:00:19.589323+00:00",
-  "started_at": "2026-11-10T16:10:52.162000+00:00",
-  "status": "resolved",
-  "title": "Incident with Git Operations and Pull Requests",
-  "transition": "resolved",
-  "url": "https://stspg.io/16nsnk2th3rv"
  }
 ]

@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Claude has identified the problem. Fix pending.]]></title>
+<link>https://stspg.io/cqvbn61lxbwh</link>
+<guid isPermaLink='false'>anthropic:ghh37vs48662:progress:identified:critical:2026-12-07T08:03:20.476000+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 08:15:28 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: critical · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 07 Dec 2026 07:30:15 +0000</p><p>We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/cqvbn61lxbwh">Claude status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee</link>
+<guid isPermaLink='false'>cursor:ps_b8d31b3ae0d081ee:opened:monitoring:minor:2026-12-07T08:14:05+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 08:15:28 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Degraded performance affecting Grok models</strong></p><p>Impact: minor · Status: monitoring · Affects: Grok Build: Automations, Grok Build: Cloud Agents, Grok Build: Terminal UI, IDE · Opened: Mon, 07 Dec 2026 08:06:56 +0000</p><p>Grok models have recovered and error rates have returned to normal. We are monitoring to confirm stability.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Claude has gone dark. Nothing you did. Probably.]]></title>
 <link>https://stspg.io/cqvbn61lxbwh</link>
 <guid isPermaLink='false'>anthropic:ghh37vs48662:opened:investigating:critical:2026-12-07T07:30:16.265000+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 03:15:42 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Grok 4.5 Degraded</strong></p><p>Impact: major · Status: monitoring · Affects: IDE · Opened: Mon, 23 Nov 2026 03:02:19 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI sorted itself out after 1h 24m]]></title>
-<link>https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38</link>
-<guid isPermaLink='false'>fireworks:01M8300306Q16Q2QRBXJ3C7W38:resolved:resolved:minor:2026-11-23T02:48:13+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 03:00:42 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Muse Spark Open US</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 24m · Opened: Mon, 23 Nov 2026 01:23:16 +0000</p><p>We’ve resolved the incident and the affected service is now operational</p><p><a href="https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
-<link>https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38</link>
-<guid isPermaLink='false'>fireworks:01M8300306Q16Q2QRBXJ3C7W38:opened:investigating:minor:2026-11-23T01:23:16+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 01:30:44 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Muse Spark Open US</strong></p><p>Impact: minor · Status: investigating · Opened: Mon, 23 Nov 2026 01:23:16 +0000</p><p>We are seeing impacted performance for Muse Spark Open US. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
