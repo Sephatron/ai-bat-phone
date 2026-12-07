@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-07T15:00:00+00:00",
+ "heartbeat": "2026-12-07T16:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -2088,7 +2088,7 @@
    "impact": "minor",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
    "status": "investigating",
-   "updated_at": "2026-12-07T15:16:05+00:00"
+   "updated_at": "2026-12-07T15:53:44+00:00"
   },
   "cursor:ps_502521fc26eb22b9": {
    "impact": "critical",
