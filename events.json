@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI knows what it did",
+  "id": "openai:01M9771AXPCZWVY3RR7NRE11N6:opened:identified:minor:2026-12-07T02:58:56+00:00",
+  "impact": "minor",
+  "incident_id": "01M9771AXPCZWVY3RR7NRE11N6",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-07T03:00:25.869324+00:00",
+  "started_at": "2026-12-07T02:58:56+00:00",
+  "status": "identified",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "18 min",
@@ -7636,23 +7654,5 @@
   "title": "Incident with Actions and Pull Requests",
   "transition": "opened",
   "url": "https://stspg.io/16nsnk2th3rv"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "3d 21h",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M6S2FV5TZWQ753NHRB7BF5K7:resolved:resolved:none:2026-11-10T16:06:18+00:00",
-  "impact": "none",
-  "incident_id": "01M6S2FV5TZWQ753NHRB7BF5K7",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-10T16:15:18.890861+00:00",
-  "started_at": "2026-11-06T18:38:43+00:00",
-  "status": "resolved",
-  "title": "Elevated error rates with some U.S. business Mastercards",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M6S2FV5TZWQ753NHRB7BF5K7"
  }
 ]
