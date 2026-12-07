@@ -4457,8 +4457,8 @@
   "github:53t083fsgv4t": {
    "impact": "critical",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-07T19:58:12.346000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-07T20:09:21.995000+00:00"
   },
   "github:53t2nlxs8016": {
    "impact": "maintenance",

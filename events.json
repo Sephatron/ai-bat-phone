@@ -1,5 +1,26 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Actions",
+   "Pages"
+  ],
+  "duration": "40 min",
+  "headline": "🟢 GitHub is upright again. That took 40 min.",
+  "id": "github:53t083fsgv4t:resolved:resolved:critical:2026-12-07T20:09:21.995000+00:00",
+  "impact": "critical",
+  "incident_id": "53t083fsgv4t",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-07T20:15:26.656175+00:00",
+  "started_at": "2026-12-07T19:29:21.272000+00:00",
+  "status": "resolved",
+  "title": "Disruption with GitHub Actions",
+  "transition": "resolved",
+  "url": "https://stspg.io/cnznxb68y8n8"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Grok Bot"
@@ -7654,29 +7675,6 @@
   "status": "resolved",
   "title": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
   "transition": "resolved",
-  "url": "https://stspg.io/jdjlq5zjyl48"
- },
- {
-  "body": "We’re seeing recovery across all services and continuing to monitor. The backlog of Actions jobs are being processed. We’ll update when we see full recovery.",
-  "components": [
-   "Webhooks",
-   "Actions",
-   "Pages",
-   "Copilot"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub has applied a fix and is holding its breath",
-  "id": "github:dvy0t3mvh1lg:progress:monitoring:critical:2026-11-11T21:07:26.449000+00:00",
-  "impact": "critical",
-  "incident_id": "dvy0t3mvh1lg",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-11T21:15:20.845162+00:00",
-  "started_at": "2026-11-11T20:48:12.260000+00:00",
-  "status": "monitoring",
-  "title": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
-  "transition": "progress",
   "url": "https://stspg.io/jdjlq5zjyl48"
  }
 ]

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub is upright again. That took 40 min.]]></title>
+<link>https://stspg.io/cnznxb68y8n8</link>
+<guid isPermaLink='false'>github:53t083fsgv4t:resolved:resolved:critical:2026-12-07T20:09:21.995000+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 20:15:26 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with GitHub Actions</strong></p><p>Impact: critical · Status: resolved · Affects: Actions, Pages · Duration: 40 min · Opened: Mon, 07 Dec 2026 19:29:21 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/cnznxb68y8n8">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61</link>
 <guid isPermaLink='false'>cursor:ps_af5fc9e39d093d61:resolved:resolved:none:2026-12-07T19:46:56+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 24 Nov 2026 06:45:43 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 39 min · Opened: Tue, 24 Nov 2026 06:01:27 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M862A6JWHCC3HK71CWGJZ3SY">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
-<link>https://status.fireworks.ai/incidents/01M862A6JWHCC3HK71CWGJZ3SY</link>
-<guid isPermaLink='false'>fireworks:01M862A6JWHCC3HK71CWGJZ3SY:opened:investigating:minor:2026-11-24T06:01:27+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 06:15:44 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 24 Nov 2026 06:01:27 +0000</p><p>We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M862A6JWHCC3HK71CWGJZ3SY">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
