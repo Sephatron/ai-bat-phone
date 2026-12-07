@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 All clear from Cursor after 1h 24m]]></title>
+<link>https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516</link>
+<guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:resolved:resolved:major:2026-12-07T16:40:19+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 16:45:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Bugbot reviews delayed or not completing</strong></p><p>Impact: major · Status: resolved · Affects: Grok Build: Review Agents · Duration: 1h 24m · Opened: Mon, 07 Dec 2026 15:16:05 +0000</p><p>This incident has been resolved. Grok Bot response times and Bugbot reviews have returned to normal. We apologize for the inconvenience.</p><p><a href="https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔺 Cursor went from annoying to actual]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_45bb55f3127cb516</link>
 <guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:escalated:investigating:major:2026-12-07T16:19:56+00:00</guid>
