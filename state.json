@@ -2085,10 +2085,10 @@
    "updated_at": "2026-10-27T20:43:04+00:00"
   },
   "cursor:ps_45bb55f3127cb516": {
-   "impact": "minor",
+   "impact": "major",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
    "status": "investigating",
-   "updated_at": "2026-12-07T15:53:44+00:00"
+   "updated_at": "2026-12-07T16:19:56+00:00"
   },
   "cursor:ps_502521fc26eb22b9": {
    "impact": "critical",
@@ -4446,7 +4446,7 @@
    "impact": "minor",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
    "status": "resolved",
-   "updated_at": "2026-12-03T21:31:35.373000+00:00"
+   "updated_at": "2026-12-07T16:22:08.327000+00:00"
   },
   "github:51drrqvsv66g": {
    "impact": "minor",

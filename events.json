@@ -1,5 +1,26 @@
 [
  {
+  "body": "We are investigating an issue causing delayed responses in Grok Bot and delayed or failed Bugbot reviews. Some users may experience slow responses or longer wait times before Grok Bot begins replying. We are actively working to restore normal performance.",
+  "components": [
+   "Grok Bot",
+   "Grok Build: Review Agents"
+  ],
+  "duration": "",
+  "headline": "🔺 Cursor went from annoying to actual",
+  "id": "cursor:ps_45bb55f3127cb516:escalated:investigating:major:2026-12-07T16:19:56+00:00",
+  "impact": "major",
+  "incident_id": "ps_45bb55f3127cb516",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-07T16:30:36.396219+00:00",
+  "started_at": "2026-12-07T15:16:05+00:00",
+  "status": "investigating",
+  "title": "Bugbot reviews delayed or not completing",
+  "transition": "escalated",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_45bb55f3127cb516"
+ },
+ {
   "body": "We are investigating an issue causing Bugbot code reviews to be delayed or not complete. Affected users may not receive Bugbot review comments on their pull requests. Other features remain available. Our team is actively working on a fix.",
   "components": [
    "Grok Build: Review Agents"
@@ -7655,24 +7676,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M75909X87VQWABH7DWGMYR1X"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is having a wobble",
-  "id": "fireworks:01M75909X87VQWABH7DWGMYR1X:opened:investigating:minor:2026-11-11T12:23:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M75909X87VQWABH7DWGMYR1X",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-11T12:30:18.094569+00:00",
-  "started_at": "2026-11-11T12:23:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M75909X87VQWABH7DWGMYR1X"
  }
 ]
