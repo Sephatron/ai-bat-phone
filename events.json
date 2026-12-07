@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01M96Z96PY3J17MCPJRJ27R1VG:opened:investigating:minor:2026-12-07T00:43:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M96Z96PY3J17MCPJRJ27R1VG",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-07T00:45:26.262322+00:00",
+  "started_at": "2026-12-07T00:43:25+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M96Z96PY3J17MCPJRJ27R1VG"
+ },
+ {
   "body": "Status: Resolved Slack for Computer is available again. Slack re-enabled the Perplexity app on the evening of Friday, December 4 (US Eastern), and Computer in Slack and the Slack connector are working. Some workspaces need a few steps to get fully back: 1. If Computer does not respond in your workspace, a Slack admin needs to reinstall the app. It is one click: https://www.perplexity.ai/rest/slackbot/install 2. After a reinstall, Computer is no longer in the channels it was in before. You can bring it back one channel at a time or all at once. For a single channel, either: - Add it directly:…",
   "components": [],
   "duration": "",
@@ -7636,23 +7654,5 @@
   "title": "Incorrect cost data in Costs API exports",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M71W79MAGEXEX93QTVTBYJ4K"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "1h 05m",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M72040E6H95JDHRXK56F749G:resolved:resolved:minor:2026-11-10T06:56:12+00:00",
-  "impact": "minor",
-  "incident_id": "01M72040E6H95JDHRXK56F749G",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-10T07:00:20.719679+00:00",
-  "started_at": "2026-11-10T05:50:28+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3 US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M72040E6H95JDHRXK56F749G"
  }
 ]
