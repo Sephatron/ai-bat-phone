@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Cursor is a bit under the weather]]></title>
+<link>https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516</link>
+<guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:opened:investigating:minor:2026-12-07T15:16:05+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 15:30:27 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Bugbot reviews delayed or not completing</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Build: Review Agents · Opened: Mon, 07 Dec 2026 15:16:05 +0000</p><p>We are investigating an issue causing Bugbot code reviews to be delayed or not complete. Affected users may not receive Bugbot review comments on their pull requests. Other features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Cursor]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61</link>
 <guid isPermaLink='false'>cursor:ps_af5fc9e39d093d61:opened:investigating:none:2026-12-07T14:47:43+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 16:00:43 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors with GPT-6 conversations on paid ChatGPT plans</strong></p><p>Impact: minor · Status: identified · Opened: Mon, 23 Nov 2026 15:50:14 +0000</p><p>We’ve identified the issue causing intermittent errors in GPT-6 conversations on paid ChatGPT plans. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI sorted itself out after 15 min]]></title>
-<link>https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H</link>
-<guid isPermaLink='false'>fireworks:01M84CPGD66CWC38Y760PYE76H:resolved:resolved:minor:2026-11-23T14:40:22+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 14:45:43 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Kimi K3</strong></p><p>Impact: minor · Status: resolved · Duration: 15 min · Opened: Mon, 23 Nov 2026 14:24:28 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

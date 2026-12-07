@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating an issue causing Bugbot code reviews to be delayed or not complete. Affected users may not receive Bugbot review comments on their pull requests. Other features remain available. Our team is actively working on a fix.",
+  "components": [
+   "Grok Build: Review Agents"
+  ],
+  "duration": "",
+  "headline": "🟠 Cursor is a bit under the weather",
+  "id": "cursor:ps_45bb55f3127cb516:opened:investigating:minor:2026-12-07T15:16:05+00:00",
+  "impact": "minor",
+  "incident_id": "ps_45bb55f3127cb516",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-07T15:30:27.214737+00:00",
+  "started_at": "2026-12-07T15:16:05+00:00",
+  "status": "investigating",
+  "title": "Bugbot reviews delayed or not completing",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516"
+ },
+ {
   "body": "We are investigating an issue causing the Gmail connector in Grok Bot to fail for some users. Affected users may see errors when using Gmail through Grok Bot. Other Grok Bot features remain available. Our team is actively working on a fix.",
   "components": [
    "Grok Bot"
@@ -7654,23 +7674,5 @@
   "title": "Service Degradation for GLM 5.3",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M75909X87VQWABH7DWGMYR1X"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "1h 25m",
-  "headline": "🟢 Fireworks AI sorted itself out after 1h 25m",
-  "id": "fireworks:01M74BBSSE9HG6AAQY3NQMAJ1K:resolved:resolved:minor:2026-11-11T05:10:53+00:00",
-  "impact": "minor",
-  "incident_id": "01M74BBSSE9HG6AAQY3NQMAJ1K",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-11T05:15:16.689669+00:00",
-  "started_at": "2026-11-11T03:45:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M74BBSSE9HG6AAQY3NQMAJ1K"
  }
 ]
