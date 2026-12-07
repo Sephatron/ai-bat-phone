@@ -1,5 +1,46 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "4h 59m",
+  "headline": "🟢 Cursor has stopped wobbling",
+  "id": "cursor:ps_af5fc9e39d093d61:resolved:resolved:none:2026-12-07T19:46:56+00:00",
+  "impact": "none",
+  "incident_id": "ps_af5fc9e39d093d61",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-07T20:00:32.123046+00:00",
+  "started_at": "2026-12-07T14:47:43+00:00",
+  "status": "resolved",
+  "title": "Gmail connector errors in Grok Bot",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61"
+ },
+ {
+  "body": "The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident.",
+  "components": [
+   "Actions",
+   "Pages"
+  ],
+  "duration": "",
+  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
+  "id": "github:53t083fsgv4t:progress:monitoring:critical:2026-12-07T19:58:12.346000+00:00",
+  "impact": "critical",
+  "incident_id": "53t083fsgv4t",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-07T20:00:32.123046+00:00",
+  "started_at": "2026-12-07T19:29:21.272000+00:00",
+  "status": "monitoring",
+  "title": "Disruption with GitHub Actions",
+  "transition": "progress",
+  "url": "https://stspg.io/cnznxb68y8n8"
+ },
+ {
   "body": "Pages is experiencing degraded performance. We are continuing to investigate.",
   "components": [
    "Actions",
@@ -7637,48 +7678,5 @@
   "title": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
   "transition": "progress",
   "url": "https://stspg.io/jdjlq5zjyl48"
- },
- {
-  "body": "Copilot is experiencing degraded availability. We are continuing to investigate.",
-  "components": [
-   "Webhooks",
-   "Actions",
-   "Pages",
-   "Copilot"
-  ],
-  "duration": "",
-  "headline": "🔴 GitHub has gone dark. Nothing you did. Probably.",
-  "id": "github:dvy0t3mvh1lg:opened:investigating:critical:2026-11-11T20:59:33.747000+00:00",
-  "impact": "critical",
-  "incident_id": "dvy0t3mvh1lg",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-11T21:00:19.426873+00:00",
-  "started_at": "2026-11-11T20:48:12.260000+00:00",
-  "status": "investigating",
-  "title": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
-  "transition": "opened",
-  "url": "https://stspg.io/jdjlq5zjyl48"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "21 min",
-  "headline": "🟢 Baseten is fixed. You may resume being productive.",
-  "id": "baseten:gctvsk327syh:resolved:resolved:critical:2026-11-11T19:38:31.963000+00:00",
-  "impact": "critical",
-  "incident_id": "gctvsk327syh",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-11T19:45:17.682320+00:00",
-  "started_at": "2026-11-11T19:17:23.490000+00:00",
-  "status": "resolved",
-  "title": "Model APIs are down for all models",
-  "transition": "resolved",
-  "url": "https://stspg.io/1bf5v9jhdwt8"
  }
 ]
