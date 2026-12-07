@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 GitHub has downed tools — and so, probably, have you]]></title>
+<link>https://stspg.io/cnznxb68y8n8</link>
+<guid isPermaLink='false'>github:53t083fsgv4t:opened:investigating:critical:2026-12-07T19:33:27.824000+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 19:34:41 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with GitHub Actions</strong></p><p>Impact: critical · Status: investigating · Affects: Actions, Pages · Opened: Mon, 07 Dec 2026 19:29:21 +0000</p><p>Pages is experiencing degraded performance. We are continuing to investigate.</p><p><a href="https://stspg.io/cnznxb68y8n8">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
 <link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
 <guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:resolved:resolved:none:2026-12-07T17:38:05+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 24 Nov 2026 02:30:43 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>DB Upgrade. Inference will not be affected</strong></p><p>Scheduled maintenance · Status: in progress · Affects: Model Management API, Web Application · Opened: Mon, 23 Nov 2026 23:21:41 +0000</p><p>Scheduled maintenance is currently in progress. We will provide updates as necessary.</p><p><a href="https://stspg.io/449gqs1wzjdw">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Claude is having a wobble]]></title>
-<link>https://stspg.io/ffdq2qfv8frk</link>
-<guid isPermaLink='false'>anthropic:3vbyqgnswwxq:opened:investigating:minor:2026-11-24T00:10:40.113000+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 00:15:45 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Claude for Microsoft 365 add-in missing for some users</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai · Opened: Tue, 24 Nov 2026 00:10:40 +0000</p><p>We are investigating an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint for users signed in to Microsoft Office with a personal Microsoft account. Work and school accounts do not appear affected and core Claude functionality is unaffected. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/ffdq2qfv8frk">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

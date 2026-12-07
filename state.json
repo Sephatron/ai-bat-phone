@@ -64,9 +64,7 @@
    "consecutive_failures": 0
   },
   "windsurf": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-07T19:00:00+00:00",
-   "last_error": "https://status.windsurf.com/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   }
  },
  "seen": {
@@ -4455,6 +4453,12 @@
    "last_seen_at": "2026-12-07T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-11-13T21:38:45.913000+00:00"
+  },
+  "github:53t083fsgv4t": {
+   "impact": "critical",
+   "last_seen_at": "2026-12-07T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-07T19:33:27.824000+00:00"
   },
   "github:53t2nlxs8016": {
    "impact": "maintenance",

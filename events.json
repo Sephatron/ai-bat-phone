@@ -1,5 +1,26 @@
 [
  {
+  "body": "Pages is experiencing degraded performance. We are continuing to investigate.",
+  "components": [
+   "Actions",
+   "Pages"
+  ],
+  "duration": "",
+  "headline": "🔴 GitHub has downed tools — and so, probably, have you",
+  "id": "github:53t083fsgv4t:opened:investigating:critical:2026-12-07T19:33:27.824000+00:00",
+  "impact": "critical",
+  "incident_id": "53t083fsgv4t",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-07T19:34:41.856631+00:00",
+  "started_at": "2026-12-07T19:29:21.272000+00:00",
+  "status": "investigating",
+  "title": "Disruption with GitHub Actions",
+  "transition": "opened",
+  "url": "https://stspg.io/cnznxb68y8n8"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "2d 22h",
@@ -7658,26 +7679,6 @@
   "status": "resolved",
   "title": "Model APIs are down for all models",
   "transition": "resolved",
-  "url": "https://stspg.io/1bf5v9jhdwt8"
- },
- {
-  "body": "We've identified the cause and expect recovery in the next 10 minutes.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "🔍 Baseten knows what it did",
-  "id": "baseten:gctvsk327syh:opened:identified:critical:2026-11-11T19:23:43.631000+00:00",
-  "impact": "critical",
-  "incident_id": "gctvsk327syh",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-11T19:30:16.727710+00:00",
-  "started_at": "2026-11-11T19:17:23.490000+00:00",
-  "status": "identified",
-  "title": "Model APIs are down for all models",
-  "transition": "opened",
   "url": "https://stspg.io/1bf5v9jhdwt8"
  }
 ]
