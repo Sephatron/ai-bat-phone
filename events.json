@@ -1,5 +1,28 @@
 [
  {
+  "body": "The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "51 min",
+  "headline": "🟢 Claude is back. Grass sufficiently touched.",
+  "id": "anthropic:ghh37vs48662:resolved:resolved:critical:2026-12-07T08:21:35.557000+00:00",
+  "impact": "critical",
+  "incident_id": "ghh37vs48662",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-07T08:30:26.303603+00:00",
+  "started_at": "2026-12-07T07:30:15.938000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors for multiple models",
+  "transition": "resolved",
+  "url": "https://stspg.io/cqvbn61lxbwh"
+ },
+ {
   "body": "We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.",
   "components": [
    "claude.ai",
@@ -7641,24 +7664,6 @@
   "status": "resolved",
   "title": "Scribe v3 Live outage",
   "transition": "resolved",
-  "url": "https://status.elevenlabs.io/incidents/01M742FS08N2GNKA0M26ZW6WAW"
- },
- {
-  "body": "We have identified and remedied the issue, Scribe v3 Live is available again. We are continuing to monitor performance. The outage occurred between 00:50AM to 01:11AM BST.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 ElevenLabs thinks it's fixed and is watching nervously",
-  "id": "elevenlabs:01M742FS08N2GNKA0M26ZW6WAW:progress:monitoring:major:2026-11-11T01:19:46+00:00",
-  "impact": "major",
-  "incident_id": "01M742FS08N2GNKA0M26ZW6WAW",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-11T01:30:16.713330+00:00",
-  "started_at": "2026-11-11T01:10:19+00:00",
-  "status": "monitoring",
-  "title": "Scribe v3 Live outage",
-  "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M742FS08N2GNKA0M26ZW6WAW"
  }
 ]

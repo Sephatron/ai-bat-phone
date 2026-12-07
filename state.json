@@ -347,8 +347,8 @@
   "anthropic:ghh37vs48662": {
    "impact": "critical",
    "last_seen_at": "2026-12-07T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-07T08:03:20.476000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-07T08:21:35.557000+00:00"
   },
   "anthropic:h101vcmhnfky": {
    "impact": "critical",
