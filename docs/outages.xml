@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor is fine again]]></title>
+<link>https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee</link>
+<guid isPermaLink='false'>cursor:ps_b8d31b3ae0d081ee:resolved:resolved:minor:2026-12-07T08:38:18+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 08:45:27 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Degraded performance affecting Grok models</strong></p><p>Impact: minor · Status: resolved · Affects: Grok Build: Automations, Grok Build: Cloud Agents, Grok Build: Terminal UI, IDE · Duration: 31 min · Opened: Mon, 07 Dec 2026 08:06:56 +0000</p><p>This incident has been resolved. Grok models are operating normally.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
 <link>https://stspg.io/cqvbn61lxbwh</link>
 <guid isPermaLink='false'>anthropic:ghh37vs48662:resolved:resolved:critical:2026-12-07T08:21:35.557000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 23 Nov 2026 10:00:43 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: major · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 23 Nov 2026 09:49:22 +0000</p><p>We have identified the cause of elevated errors on requests to Claude Mythos 5.2, Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, and other Claude models and are working on a fix. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/q2ptbwdjx31m">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
-<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd</link>
-<guid isPermaLink='false'>cursor:ps_ce2b4247388345bd:resolved:resolved:major:2026-11-23T03:36:53+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 03:45:44 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Grok 4.5 Degraded</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 34 min · Opened: Mon, 23 Nov 2026 03:02:19 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
