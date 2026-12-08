@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "4 min",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01M9BVEBKHP77Y0F9QV0NG65SQ:resolved:resolved:minor:2026-12-08T22:17:28+00:00",
+  "impact": "minor",
+  "incident_id": "01M9BVEBKHP77Y0F9QV0NG65SQ",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-08T22:30:27.962686+00:00",
+  "started_at": "2026-12-08T22:12:32+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Kimi K3.1 Pro",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ"
+ },
+ {
   "body": "We are seeing impacted performance for Kimi K3.1 Pro. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7652,24 +7670,6 @@
   "status": "resolved",
   "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
   "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M77FAXVFV338GY7G9VRENRS5"
- },
- {
-  "body": "We have identified that users are experiencing elevated errors for GPT-image-2.5 Sunburst / Flare, and 2.6 Sunburst / Flare. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI has found the culprit",
-  "id": "openai:01M77FAXVFV338GY7G9VRENRS5:opened:identified:minor:2026-11-12T08:58:29+00:00",
-  "impact": "minor",
-  "incident_id": "01M77FAXVFV338GY7G9VRENRS5",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-12T09:01:04.353568+00:00",
-  "started_at": "2026-11-12T08:52:35+00:00",
-  "status": "identified",
-  "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
-  "transition": "opened",
   "url": "https://status.openai.com/incidents/01M77FAXVFV338GY7G9VRENRS5"
  }
 ]
