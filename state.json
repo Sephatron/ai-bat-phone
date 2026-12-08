@@ -674,6 +674,12 @@
    "status": "resolved",
    "updated_at": "2026-05-20T01:54:13.266000+00:00"
   },
+  "baseten:27pf4l0j08rl": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-08T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-08T02:17:23.058000+00:00"
+  },
   "baseten:2cdfmzkrt2fd": {
    "impact": "none",
    "last_seen_at": "2026-09-29T00:00:00+00:00",
