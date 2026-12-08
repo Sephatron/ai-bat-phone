@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3.1 Pro. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is sulking, mildly",
+  "id": "fireworks:01M9BVEBKHP77Y0F9QV0NG65SQ:opened:investigating:minor:2026-12-08T22:12:32+00:00",
+  "impact": "minor",
+  "incident_id": "01M9BVEBKHP77Y0F9QV0NG65SQ",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-08T22:15:37.727321+00:00",
+  "started_at": "2026-12-08T22:12:32+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3.1 Pro",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ"
+ },
+ {
   "body": "We are seeing impacted performance for Qwen 3.8 Max. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7653,23 +7671,5 @@
   "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M77FAXVFV338GY7G9VRENRS5"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "9h 42m",
-  "headline": "🟢 OpenAI is fixed. You may resume being productive.",
-  "id": "openai:01M76CW2D7FM7K7F8NJ4W0G08N:resolved:resolved:critical:2026-11-12T08:32:37+00:00",
-  "impact": "critical",
-  "incident_id": "01M76CW2D7FM7K7F8NJ4W0G08N",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-12T08:46:05.463403+00:00",
-  "started_at": "2026-11-11T22:50:17+00:00",
-  "status": "resolved",
-  "title": "Unable to start new Workspace Agent runs",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M76CW2D7FM7K7F8NJ4W0G08N"
  }
 ]
