@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Qwen 3.8 Max. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI has a limp, not a break",
+  "id": "fireworks:01M9AB8DKS3SESQ3CQWDNSDXJQ:opened:investigating:minor:2026-12-08T08:10:26+00:00",
+  "impact": "minor",
+  "incident_id": "01M9AB8DKS3SESQ3CQWDNSDXJQ",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-08T08:15:27.413734+00:00",
+  "started_at": "2026-12-08T08:10:26+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Qwen 3.8 Max",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9AB8DKS3SESQ3CQWDNSDXJQ"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "4 min",
@@ -7653,23 +7671,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M770AY4DSAP38KCNWN4MHH6N"
- },
- {
-  "body": "We are investigating an issue preventing users from starting new Workspace Agent runs. We will share another update as more information becomes available.",
-  "components": [],
-  "duration": "",
-  "headline": "🔴 OpenAI is having a proper one. This is not your code.",
-  "id": "openai:01M76CW2D7FM7K7F8NJ4W0G08N:opened:investigating:critical:2026-11-11T22:50:17+00:00",
-  "impact": "critical",
-  "incident_id": "01M76CW2D7FM7K7F8NJ4W0G08N",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-11T23:00:18.740751+00:00",
-  "started_at": "2026-11-11T22:50:17+00:00",
-  "status": "investigating",
-  "title": "Unable to start new Workspace Agent runs",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M76CW2D7FM7K7F8NJ4W0G08N"
  }
 ]
