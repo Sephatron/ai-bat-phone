@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Baseten has found the culprit]]></title>
+<link>https://stspg.io/q9qn0w7zn1sk</link>
+<guid isPermaLink='false'>baseten:6851p1kxsjxq:progress:identified:major:2026-12-09T02:44:02.844000+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 02:45:27 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Outage on US-only GLM 5.4 on Model APIs</strong></p><p>Impact: major · Status: identified · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:35:40 +0000</p><p>Kimi 3.1 has recovered, US-only GLM 5.4 is still down and we expect recovery in 20 mins</p><p><a href="https://stspg.io/q9qn0w7zn1sk">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Baseten lives. Pick your tools back up.]]></title>
 <link>https://stspg.io/83d3c1k3g0wh</link>
 <guid isPermaLink='false'>baseten:nkqryrlvq098:resolved:resolved:major:2026-12-09T01:47:42.022000+00:00</guid>

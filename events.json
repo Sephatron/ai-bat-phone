@@ -1,5 +1,25 @@
 [
  {
+  "body": "Kimi 3.1 has recovered, US-only GLM 5.4 is still down and we expect recovery in 20 mins",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🔍 Baseten has found the culprit",
+  "id": "baseten:6851p1kxsjxq:progress:identified:major:2026-12-09T02:44:02.844000+00:00",
+  "impact": "major",
+  "incident_id": "6851p1kxsjxq",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T02:45:27.810882+00:00",
+  "started_at": "2026-12-09T01:35:40.548000+00:00",
+  "status": "identified",
+  "title": "Outage on US-only GLM 5.4 on Model APIs",
+  "transition": "progress",
+  "url": "https://stspg.io/q9qn0w7zn1sk"
+ },
+ {
   "body": "The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 4:18pm to 5:57pm PT on December 8 (00:18 to 01:57 UTC on December 9).",
   "components": [
    "claude.ai"
@@ -7655,26 +7675,6 @@
   "status": "resolved",
   "title": "Incident with Webhooks API",
   "transition": "resolved",
-  "url": "https://stspg.io/ns57pv7lmynl"
- },
- {
-  "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Webhooks"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub has applied a fix and is holding its breath",
-  "id": "github:gl7yhd7jx00v:progress:monitoring:minor:2026-11-12T19:20:14.207000+00:00",
-  "impact": "minor",
-  "incident_id": "gl7yhd7jx00v",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-12T19:31:03.816710+00:00",
-  "started_at": "2026-11-12T18:43:13.810000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Webhooks API",
-  "transition": "progress",
   "url": "https://stspg.io/ns57pv7lmynl"
  }
 ]
