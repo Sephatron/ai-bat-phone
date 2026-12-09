@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-09T01:00:00+00:00",
+ "heartbeat": "2026-12-09T02:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -1019,8 +1019,8 @@
   "baseten:nkqryrlvq098": {
    "impact": "major",
    "last_seen_at": "2026-12-09T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-09T01:37:22.803000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-09T01:47:42.022000+00:00"
   },
   "baseten:nlnfgpnrc0kc": {
    "impact": "minor",

@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 09 Dec 2026 01:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Baseten lives. Pick your tools back up.]]></title>
+<link>https://stspg.io/83d3c1k3g0wh</link>
+<guid isPermaLink='false'>baseten:nkqryrlvq098:resolved:resolved:major:2026-12-09T01:47:42.022000+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 02:00:26 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: major · Status: resolved · Affects: Model APIs · Duration: 27 min · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔴 Baseten is having a proper one. This is not your code.]]></title>
 <link>https://stspg.io/q9qn0w7zn1sk</link>
@@ -1032,14 +1040,6 @@
 <pubDate>Thu, 12 Nov 2026 20:46:04 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Elevated errors for some requests</strong></p><p>Impact: major · Status: monitoring · Affects: cursor.com, Grok Bot · Opened: Thu, 12 Nov 2026 20:08:15 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=cursor-com%2Fps_94275750e294382d">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Claude knows what it did]]></title>
-<link>https://stspg.io/m0rbx38nmy1c</link>
-<guid isPermaLink='false'>anthropic:sqn3fg1l96dl:progress:identified:major:2026-11-12T18:34:20.062000+00:00</guid>
-<pubDate>Thu, 12 Nov 2026 18:46:05 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors affecting the Microsoft 365 connector</strong></p><p>Impact: major · Status: identified · Affects: claude.ai, Claude Cowork · Opened: Thu, 12 Nov 2026 17:52:44 +0000</p><p>We have identified an issue with an upstream provider affecting the Microsoft 365 connector. Mail, calendar and search tools are failing for most requests, and new connections to the connector may not complete. We are in contact with them and will provide an update as soon as possible.</p><p><a href="https://stspg.io/m0rbx38nmy1c">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

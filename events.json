@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "27 min",
+  "headline": "🟢 Baseten lives. Pick your tools back up.",
+  "id": "baseten:nkqryrlvq098:resolved:resolved:major:2026-12-09T01:47:42.022000+00:00",
+  "impact": "major",
+  "incident_id": "nkqryrlvq098",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T02:00:26.494842+00:00",
+  "started_at": "2026-12-09T01:19:43.893000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors on US-only Kimi K3 on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/83d3c1k3g0wh"
+ },
+ {
   "body": "We are currently investigating this issue.",
   "components": [
    "Model APIs"
@@ -7656,26 +7676,5 @@
   "title": "Incident with Webhooks API",
   "transition": "opened",
   "url": "https://stspg.io/ns57pv7lmynl"
- },
- {
-  "body": "We have identified an issue with an upstream provider affecting the Microsoft 365 connector. Mail, calendar and search tools are failing for most requests, and new connections to the connector may not complete. We are in contact with them and will provide an update as soon as possible.",
-  "components": [
-   "claude.ai",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "🔍 Claude knows what it did",
-  "id": "anthropic:sqn3fg1l96dl:progress:identified:major:2026-11-12T18:34:20.062000+00:00",
-  "impact": "major",
-  "incident_id": "sqn3fg1l96dl",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-12T18:46:05.512950+00:00",
-  "started_at": "2026-11-12T17:52:44.926000+00:00",
-  "status": "identified",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "progress",
-  "url": "https://stspg.io/m0rbx38nmy1c"
  }
 ]
