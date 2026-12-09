@@ -791,8 +791,8 @@
   "baseten:6851p1kxsjxq": {
    "impact": "major",
    "last_seen_at": "2026-12-09T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-09T02:44:02.844000+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-09T03:13:52.673000+00:00"
   },
   "baseten:6bmdhvgtqykg": {
    "impact": "maintenance",

@@ -1,5 +1,25 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring the results.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "👀 Baseten thinks it's fixed and is watching nervously",
+  "id": "baseten:6851p1kxsjxq:progress:monitoring:major:2026-12-09T03:13:52.673000+00:00",
+  "impact": "major",
+  "incident_id": "6851p1kxsjxq",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T03:15:28.533285+00:00",
+  "started_at": "2026-12-09T01:35:40.548000+00:00",
+  "status": "monitoring",
+  "title": "Outage on US-only GLM 5.4 on Model APIs",
+  "transition": "progress",
+  "url": "https://stspg.io/q9qn0w7zn1sk"
+ },
+ {
   "body": "Kimi 3.1 has recovered, US-only GLM 5.4 is still down and we expect recovery in 20 mins",
   "components": [
    "Model APIs"
@@ -7656,25 +7676,5 @@
   "title": "Disruption with Sign-in and Sign-up",
   "transition": "opened",
   "url": "https://stspg.io/lr8v4v8t7gs2"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Webhooks"
-  ],
-  "duration": "50 min",
-  "headline": "🟢 GitHub sorted itself out after 50 min",
-  "id": "github:gl7yhd7jx00v:resolved:resolved:minor:2026-11-12T19:33:54.277000+00:00",
-  "impact": "minor",
-  "incident_id": "gl7yhd7jx00v",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-12T19:46:04.860542+00:00",
-  "started_at": "2026-11-12T18:43:13.810000+00:00",
-  "status": "resolved",
-  "title": "Incident with Webhooks API",
-  "transition": "resolved",
-  "url": "https://stspg.io/ns57pv7lmynl"
  }
 ]
