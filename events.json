@@ -2,6 +2,24 @@
  {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
+  "duration": "15h 41m",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01M9AEBA07QD18M2EJZM1Y7XC7:resolved:resolved:minor:2026-12-09T00:45:30+00:00",
+  "impact": "minor",
+  "incident_id": "01M9AEBA07QD18M2EJZM1Y7XC7",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-09T01:00:28.911446+00:00",
+  "started_at": "2026-12-08T09:04:26+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Qwen 3.8 Max",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7"
+ },
+ {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
   "duration": "4 min",
   "headline": "🟢 Fireworks AI is fine again",
   "id": "fireworks:01M9BVEBKHP77Y0F9QV0NG65SQ:resolved:resolved:minor:2026-12-08T22:17:28+00:00",
@@ -7653,23 +7671,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M784NNAS3WCYQNX4SACETKK3"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "32 min",
-  "headline": "🟢 OpenAI sorted itself out after 32 min",
-  "id": "openai:01M77FAXVFV338GY7G9VRENRS5:resolved:resolved:minor:2026-11-12T09:25:12+00:00",
-  "impact": "minor",
-  "incident_id": "01M77FAXVFV338GY7G9VRENRS5",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-12T09:31:04.512149+00:00",
-  "started_at": "2026-11-12T08:52:35+00:00",
-  "status": "resolved",
-  "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M77FAXVFV338GY7G9VRENRS5"
  }
 ]
