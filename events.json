@@ -1,5 +1,45 @@
 [
  {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🔴 Baseten is having a proper one. This is not your code.",
+  "id": "baseten:6851p1kxsjxq:opened:investigating:major:2026-12-09T01:35:40.785000+00:00",
+  "impact": "major",
+  "incident_id": "6851p1kxsjxq",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T01:45:25.541101+00:00",
+  "started_at": "2026-12-09T01:35:40.548000+00:00",
+  "status": "investigating",
+  "title": "Outage on US-only GLM 5.4 in Model APIs",
+  "transition": "opened",
+  "url": "https://stspg.io/q9qn0w7zn1sk"
+ },
+ {
+  "body": "A fix has been implemented and we are monitoring the results.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🔺 It got worse: Baseten is now a major outage",
+  "id": "baseten:nkqryrlvq098:escalated:monitoring:major:2026-12-09T01:37:22.803000+00:00",
+  "impact": "major",
+  "incident_id": "nkqryrlvq098",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T01:45:25.541101+00:00",
+  "started_at": "2026-12-09T01:19:43.893000+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors on US-only Kimi K3 on Model APIs",
+  "transition": "escalated",
+  "url": "https://stspg.io/83d3c1k3g0wh"
+ },
+ {
   "body": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
   "components": [
    "claude.ai"
@@ -7636,44 +7676,6 @@
   "status": "identified",
   "title": "Elevated errors affecting the Microsoft 365 connector",
   "transition": "progress",
-  "url": "https://stspg.io/m0rbx38nmy1c"
- },
- {
-  "body": "We’re investigating an issue with Microsoft connectors where new connections may be broken and tools are not working as expected. We’ll share an update when we know more.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from OpenAI",
-  "id": "openai:01M78GAT3AK9P9W8Z230KHFVE8:opened:investigating:minor:2026-11-12T18:29:14+00:00",
-  "impact": "minor",
-  "incident_id": "01M78GAT3AK9P9W8Z230KHFVE8",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-12T18:31:04.676874+00:00",
-  "started_at": "2026-11-12T18:29:14+00:00",
-  "status": "investigating",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M78GAT3AK9P9W8Z230KHFVE8"
- },
- {
-  "body": "We are investigating elevated errors and slow responses affecting the Microsoft 365 connector. Requests to mail, SharePoint, Teams chat and calendar through the connector may fail, and new connections to the connector may not complete. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude has downed tools — and so, probably, have you",
-  "id": "anthropic:sqn3fg1l96dl:opened:investigating:major:2026-11-12T17:52:45.046000+00:00",
-  "impact": "major",
-  "incident_id": "sqn3fg1l96dl",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-12T18:01:04.728409+00:00",
-  "started_at": "2026-11-12T17:52:44.926000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "opened",
   "url": "https://stspg.io/m0rbx38nmy1c"
  }
 ]

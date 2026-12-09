@@ -788,6 +788,12 @@
    "status": "resolved",
    "updated_at": "2026-07-09T14:38:26.419000+00:00"
   },
+  "baseten:6851p1kxsjxq": {
+   "impact": "major",
+   "last_seen_at": "2026-12-09T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-09T01:35:40.785000+00:00"
+  },
   "baseten:6bmdhvgtqykg": {
    "impact": "maintenance",
    "last_seen_at": "2026-12-09T00:00:00+00:00",
@@ -1011,10 +1017,10 @@
    "updated_at": "2026-07-08T23:03:09.205000+00:00"
   },
   "baseten:nkqryrlvq098": {
-   "impact": "minor",
+   "impact": "major",
    "last_seen_at": "2026-12-09T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-09T01:19:44.009000+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-09T01:37:22.803000+00:00"
   },
   "baseten:nlnfgpnrc0kc": {
    "impact": "minor",
