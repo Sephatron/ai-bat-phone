@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Claude knows what it did]]></title>
+<link>https://stspg.io/w8qh6bxhn3vr</link>
+<guid isPermaLink='false'>anthropic:9hy5kp9hjyd2:opened:identified:minor:2026-12-09T01:17:10.465000+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 01:30:26 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some users unable to make purchases in the Claude iOS app</strong></p><p>Impact: minor · Status: identified · Affects: claude.ai · Opened: Wed, 09 Dec 2026 01:17:10 +0000</p><p>We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/w8qh6bxhn3vr">Claude status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Baseten is sulking, mildly]]></title>
+<link>https://stspg.io/83d3c1k3g0wh</link>
+<guid isPermaLink='false'>baseten:nkqryrlvq098:opened:investigating:minor:2026-12-09T01:19:44.009000+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 01:30:26 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
 <link>https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7</link>
 <guid isPermaLink='false'>fireworks:01M9AEBA07QD18M2EJZM1Y7XC7:resolved:resolved:minor:2026-12-09T00:45:30+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Tue, 24 Nov 2026 17:30:43 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for Claude Haiku 5.5</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Tue, 24 Nov 2026 17:19:31 +0000</p><p>A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.</p><p><a href="https://stspg.io/n7769lzz1dvy">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔺 Claude went from annoying to actual]]></title>
-<link>https://stspg.io/ffdq2qfv8frk</link>
-<guid isPermaLink='false'>anthropic:3vbyqgnswwxq:escalated:investigating:major:2026-11-24T17:19:32.218000+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 17:30:43 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Claude for Microsoft 365 add-in missing for some users</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Tue, 24 Nov 2026 00:10:40 +0000</p><p>We are continuing to investigate an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. In the meantime, we recommend using the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. Work and school accounts do not appear affected. We will provide another update as soon as possible.</p><p><a href="https://stspg.io/ffdq2qfv8frk">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is fine again]]></title>
-<link>https://stspg.io/d5wbprv122kh</link>
-<guid isPermaLink='false'>github:d56dzxzzlw0b:resolved:resolved:minor:2026-11-24T14:14:05.762000+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 14:15:44 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Degraded Availability for MAI Code 2 in Copilot</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 29 min · Opened: Tue, 24 Nov 2026 13:44:07 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/d5wbprv122kh">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,45 @@
 [
  {
+  "body": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "",
+  "headline": "🔍 Claude knows what it did",
+  "id": "anthropic:9hy5kp9hjyd2:opened:identified:minor:2026-12-09T01:17:10.465000+00:00",
+  "impact": "minor",
+  "incident_id": "9hy5kp9hjyd2",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-09T01:30:26.664396+00:00",
+  "started_at": "2026-12-09T01:17:10.343000+00:00",
+  "status": "identified",
+  "title": "Some users unable to make purchases in the Claude iOS app",
+  "transition": "opened",
+  "url": "https://stspg.io/w8qh6bxhn3vr"
+ },
+ {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🟠 Baseten is sulking, mildly",
+  "id": "baseten:nkqryrlvq098:opened:investigating:minor:2026-12-09T01:19:44.009000+00:00",
+  "impact": "minor",
+  "incident_id": "nkqryrlvq098",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-09T01:30:26.664396+00:00",
+  "started_at": "2026-12-09T01:19:43.893000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors on US-only Kimi K3 on Model APIs",
+  "transition": "opened",
+  "url": "https://stspg.io/83d3c1k3g0wh"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "15h 41m",
@@ -7635,41 +7675,5 @@
   "title": "Elevated errors affecting the Microsoft 365 connector",
   "transition": "opened",
   "url": "https://stspg.io/m0rbx38nmy1c"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "14 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 14 min",
-  "id": "fireworks:01M784NNAS3WCYQNX4SACETKK3:resolved:resolved:minor:2026-11-12T15:19:48+00:00",
-  "impact": "minor",
-  "incident_id": "01M784NNAS3WCYQNX4SACETKK3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T15:31:04.554165+00:00",
-  "started_at": "2026-11-12T15:05:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M784NNAS3WCYQNX4SACETKK3"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Fireworks AI",
-  "id": "fireworks:01M784NNAS3WCYQNX4SACETKK3:opened:investigating:minor:2026-11-12T15:05:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M784NNAS3WCYQNX4SACETKK3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T15:16:05.484136+00:00",
-  "started_at": "2026-11-12T15:05:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M784NNAS3WCYQNX4SACETKK3"
  }
 ]
