@@ -4286,6 +4286,12 @@
    "status": "resolved",
    "updated_at": "2026-12-10T01:07:51+00:00"
   },
+  "github:07jlls0lbzmr": {
+   "impact": "critical",
+   "last_seen_at": "2026-12-10T00:00:00+00:00",
+   "status": "monitoring",
+   "updated_at": "2026-12-10T17:28:16.259000+00:00"
+  },
   "github:0f6hndclsk21": {
    "impact": "minor",
    "last_seen_at": "2026-09-14T00:00:00+00:00",
@@ -4314,7 +4320,7 @@
    "impact": "critical",
    "last_seen_at": "2026-12-10T00:00:00+00:00",
    "status": "resolved",
-   "updated_at": "2026-12-02T20:51:24.555000+00:00"
+   "updated_at": "2026-12-10T17:27:24.793000+00:00"
   },
   "github:13b6lyl8d7bz": {
    "impact": "minor",
@@ -7261,6 +7267,12 @@
    "last_seen_at": "2026-12-10T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-10-08T02:22:59+00:00"
+  },
+  "replit:038fe8a3-ec82-4cf6-a065-8e29ac5f1442": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-10T00:00:00+00:00",
+   "status": "monitoring",
+   "updated_at": "2026-12-10T17:17:47+00:00"
   },
   "replit:0427a9eb-c674-41ec-9731-1a325a89e7de": {
    "impact": "minor",
