@@ -7145,8 +7145,8 @@
   "openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN": {
    "impact": "minor",
    "last_seen_at": "2026-12-10T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-10T09:46:58+00:00"
+   "status": "identified",
+   "updated_at": "2026-12-10T10:04:06+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",
