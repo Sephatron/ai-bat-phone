@@ -4592,6 +4592,12 @@
    "status": "completed",
    "updated_at": "2021-01-09T17:00:35.570000+00:00"
   },
+  "github:b88q5hs9vljn": {
+   "impact": "none",
+   "last_seen_at": "2026-12-10T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-10T16:44:29.495000+00:00"
+  },
   "github:bhbcjn4n3jzp": {
    "impact": "critical",
    "last_seen_at": "2026-11-03T00:00:00+00:00",
