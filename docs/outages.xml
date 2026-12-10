@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub is back. Grass sufficiently touched.]]></title>
+<link>https://stspg.io/63dlnl09zxzw</link>
+<guid isPermaLink='false'>github:07jlls0lbzmr:resolved:resolved:critical:2026-12-10T17:32:26.810000+00:00</guid>
+<pubDate>Thu, 10 Dec 2026 17:45:27 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: resolved · Affects: Issues, Pull Requests, Actions · Duration: 15 min · Opened: Thu, 10 Dec 2026 17:16:56 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/63dlnl09zxzw">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 GitHub has applied a fix and is holding its breath]]></title>
 <link>https://stspg.io/63dlnl09zxzw</link>
 <guid isPermaLink='false'>github:07jlls0lbzmr:opened:monitoring:critical:2026-12-10T17:28:16.259000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 13:30:49 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 25 Nov 2026 11:48:13 +0000</p><p>We have applied mitigations and are seeing recovery across ChatGPT, ChatGPT Work, and Codex cloud threads. We are monitoring the affected services to ensure continued stability. Our investigation into the underlying cause remains ongoing.</p><p><a href="https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is fine again]]></title>
-<link>https://stspg.io/djn1brd9cmzj</link>
-<guid isPermaLink='false'>github:189rrqcfhc75:resolved:resolved:minor:2026-11-25T12:03:55.281000+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 12:15:41 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>MAI Code 2 Degredation</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 5 min · Opened: Wed, 25 Nov 2026 11:58:36 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/djn1brd9cmzj">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
