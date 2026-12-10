@@ -1,5 +1,23 @@
 [
  {
+  "body": "The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption.",
+  "components": [],
+  "duration": "1h 08m",
+  "headline": "🟢 OpenAI sorted itself out after 1h 08m",
+  "id": "openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN:resolved:resolved:minor:2026-12-10T10:40:41+00:00",
+  "impact": "minor",
+  "incident_id": "01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-10T10:45:28.594061+00:00",
+  "started_at": "2026-12-10T09:32:04+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT web and Codex Web",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+ },
+ {
   "body": "We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue. Users may experience difficulties loading conversations, Dots, Projects, GPTs, Pages, and Sites, accessing the Admin Console, downloading files, or using ChatGPT Work and Codex Web. We will continue to monitor the impact as the fix rolls out and provide further updates.",
   "components": [],
   "duration": "",
@@ -7655,26 +7673,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M78QE4QA5Y7GGFCG945HESCT"
- },
- {
-  "body": "A fix has been implemented and we are monitoring for service restoration.",
-  "components": [
-   "cursor.com",
-   "Grok Bot"
-  ],
-  "duration": "",
-  "headline": "🔺 Cursor went from annoying to actual",
-  "id": "cursor:ps_94275750e294382d:escalated:monitoring:major:2026-11-12T20:43:56+00:00",
-  "impact": "major",
-  "incident_id": "ps_94275750e294382d",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-12T20:46:04.089749+00:00",
-  "started_at": "2026-11-12T20:08:15+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors for some requests",
-  "transition": "escalated",
-  "url": "https://status.x.ai/history?incident=cursor-com%2Fps_94275750e294382d"
  }
 ]
