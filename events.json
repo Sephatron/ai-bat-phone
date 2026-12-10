@@ -1,5 +1,23 @@
 [
  {
+  "body": "Stuck custom domains should now be live. We’ll continue to monitor the situation. Thank you for your patience.",
+  "components": [],
+  "duration": "52 min",
+  "headline": "🟢 Lovable has stopped wobbling",
+  "id": "lovable:01M9FYVNXVGMA47WV720FNBDXA:resolved:resolved:minor:2026-12-10T13:21:30+00:00",
+  "impact": "minor",
+  "incident_id": "01M9FYVNXVGMA47WV720FNBDXA",
+  "kind": "incident",
+  "provider_key": "lovable",
+  "provider_name": "Lovable",
+  "published_at": "2026-12-10T13:30:27.409667+00:00",
+  "started_at": "2026-12-10T12:29:12+00:00",
+  "status": "resolved",
+  "title": "Delays in setting up a custom domain",
+  "transition": "resolved",
+  "url": "https://status.lovable.dev/incidents/01M9FYVNXVGMA47WV720FNBDXA"
+ },
+ {
   "body": "We have identified an issue causing elevated error rates within Grok bot, and are monitoring for improvement.",
   "components": [
    "Grok Bot"
@@ -7657,23 +7675,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M78QE4QA5Y7GGFCG945HESCT"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "12 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 12 min",
-  "id": "fireworks:01M78QS7FF6ZZG766MPN791KX7:resolved:resolved:minor:2026-11-12T20:51:35+00:00",
-  "impact": "minor",
-  "incident_id": "01M78QS7FF6ZZG766MPN791KX7",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T21:01:05.671720+00:00",
-  "started_at": "2026-11-12T20:39:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M78QS7FF6ZZG766MPN791KX7"
  }
 ]
