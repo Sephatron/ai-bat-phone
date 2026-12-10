@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Grok Bot users who were unable to start a session can do so again as of 12:46 UTC. All services have returned to normal operation.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "1h 42m",
+  "headline": "🟢 Cursor has stopped wobbling",
+  "id": "cursor:ps_ff669d22e205588a:resolved:resolved:minor:2026-12-10T14:36:53+00:00",
+  "impact": "minor",
+  "incident_id": "ps_ff669d22e205588a",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-10T14:45:28.523219+00:00",
+  "started_at": "2026-12-10T12:54:30+00:00",
+  "status": "resolved",
+  "title": "Elevated error rates affecting Grok Bot",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a"
+ },
+ {
   "body": "Stuck custom domains should now be live. We’ll continue to monitor the situation. Thank you for your patience.",
   "components": [],
   "duration": "52 min",
@@ -7657,23 +7677,5 @@
   "title": "Elevated errors for some requests",
   "transition": "resolved",
   "url": "https://status.x.ai/history?incident=cursor-com%2Fps_94275750e294382d"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "53 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M78QE4QA5Y7GGFCG945HESCT:resolved:resolved:minor:2026-11-12T21:26:40+00:00",
-  "impact": "minor",
-  "incident_id": "01M78QE4QA5Y7GGFCG945HESCT",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T21:31:04.732660+00:00",
-  "started_at": "2026-11-12T20:33:24+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M78QE4QA5Y7GGFCG945HESCT"
  }
 ]

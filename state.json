@@ -2219,8 +2219,8 @@
   "cursor:ps_ff669d22e205588a": {
    "impact": "minor",
    "last_seen_at": "2026-12-10T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-10T12:54:30+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-10T14:36:53+00:00"
   },
   "cursor:qy67qt0s4n18": {
    "impact": "minor",

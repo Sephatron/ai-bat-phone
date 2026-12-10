@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a</link>
+<guid isPermaLink='false'>cursor:ps_ff669d22e205588a:resolved:resolved:minor:2026-12-10T14:36:53+00:00</guid>
+<pubDate>Thu, 10 Dec 2026 14:45:28 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated error rates affecting Grok Bot</strong></p><p>Impact: minor · Status: resolved · Affects: Grok Bot · Duration: 1h 42m · Opened: Thu, 10 Dec 2026 12:54:30 +0000</p><p>This incident has been resolved. Grok Bot users who were unable to start a session can do so again as of 12:46 UTC. All services have returned to normal operation.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Lovable has stopped wobbling]]></title>
 <link>https://status.lovable.dev/incidents/01M9FYVNXVGMA47WV720FNBDXA</link>
 <guid isPermaLink='false'>lovable:01M9FYVNXVGMA47WV720FNBDXA:resolved:resolved:minor:2026-12-10T13:21:30+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 12:00:39 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>MAI Code 2 Degredation</strong></p><p>Impact: minor · Status: investigating · Affects: Copilot AI Model Providers · Opened: Wed, 25 Nov 2026 11:58:36 +0000</p><p>We are experiencing degraded availability for the MAI Code 2 model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting 'Auto' to continue using Copilot.</p><p><a href="https://stspg.io/djn1brd9cmzj">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is upright again. That took 1h 07m.]]></title>
-<link>https://stspg.io/bk5200jsb13k</link>
-<guid isPermaLink='false'>github:m0wx9qml7yjh:resolved:resolved:critical:2026-11-25T01:15:18.762000+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 01:15:29 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with Code Completions and Next Edit Suggestions</strong></p><p>Impact: critical · Status: resolved · Duration: 1h 07m · Opened: Wed, 25 Nov 2026 00:08:17 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/bk5200jsb13k">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
