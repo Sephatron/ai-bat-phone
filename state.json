@@ -5744,6 +5744,12 @@
    "status": "resolved",
    "updated_at": "2026-12-03T14:45:54+00:00"
   },
+  "lovable:01M9FYVNXVGMA47WV720FNBDXA": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-10T00:00:00+00:00",
+   "status": "identified",
+   "updated_at": "2026-12-10T12:29:12+00:00"
+  },
   "moonshot:0lz7sbsxn418": {
    "impact": "critical",
    "last_seen_at": "2026-10-31T00:00:00+00:00",

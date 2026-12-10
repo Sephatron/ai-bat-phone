@@ -1,5 +1,23 @@
 [
  {
+  "body": "Some newly connected custom domains are taking longer than usual to get an HTTPS certificate and become live. We have rolled out a fix for new domain connections and are working to get domains that are already affected live. Existing custom domains are not affected.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 Lovable has found the culprit",
+  "id": "lovable:01M9FYVNXVGMA47WV720FNBDXA:opened:identified:minor:2026-12-10T12:29:12+00:00",
+  "impact": "minor",
+  "incident_id": "01M9FYVNXVGMA47WV720FNBDXA",
+  "kind": "incident",
+  "provider_key": "lovable",
+  "provider_name": "Lovable",
+  "published_at": "2026-12-10T12:30:27.506301+00:00",
+  "started_at": "2026-12-10T12:29:12+00:00",
+  "status": "identified",
+  "title": "Delays in setting up a custom domain",
+  "transition": "opened",
+  "url": "https://status.lovable.dev/incidents/01M9FYVNXVGMA47WV720FNBDXA"
+ },
+ {
   "body": "The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption.",
   "components": [],
   "duration": "1h 08m",
@@ -7655,23 +7673,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M78QS7FF6ZZG766MPN791KX7"
- },
- {
-  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is sulking, mildly",
-  "id": "fireworks:01M78QE4QA5Y7GGFCG945HESCT:opened:investigating:minor:2026-11-12T20:33:24+00:00",
-  "impact": "minor",
-  "incident_id": "01M78QE4QA5Y7GGFCG945HESCT",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T20:46:04.089749+00:00",
-  "started_at": "2026-11-12T20:33:24+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M78QE4QA5Y7GGFCG945HESCT"
  }
 ]
