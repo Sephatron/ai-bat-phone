@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub has stopped wobbling]]></title>
+<link>https://stspg.io/1c77lncpsvrs</link>
+<guid isPermaLink='false'>github:t1q0vzcsl87y:resolved:resolved:minor:2026-12-10T19:00:35.565000+00:00</guid>
+<pubDate>Thu, 10 Dec 2026 19:15:35 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Copilot</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot · Duration: 58 min · Opened: Thu, 10 Dec 2026 18:01:50 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/1c77lncpsvrs">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
 <link>https://stspg.io/1c77lncpsvrs</link>
 <guid isPermaLink='false'>github:t1q0vzcsl87y:opened:investigating:minor:2026-12-10T18:08:02.956000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 15:00:44 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Degraded performance — Grok Bot inbound email</strong></p><p>Impact: major · Status: resolved · Affects: Grok Bot · Duration: 1h 02m · Opened: Wed, 25 Nov 2026 13:57:41 +0000</p><p>The issue affecting inbound emails to Grok Bot inboxes and access to grokbot.com has been resolved. Inbound email delivery is restored, and any emails that bounced during the disruption can now be re-sent.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Cursor is sulking, mildly]]></title>
-<link>https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66</link>
-<guid isPermaLink='false'>cursor:ps_107ced4bd129ed66:opened:investigating:minor:2026-11-25T13:57:41+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 14:00:42 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Degraded performance — Grok Bot inbound email</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Bot · Opened: Wed, 25 Nov 2026 13:57:41 +0000</p><p>We are investigating a service degradation affecting Grok Bot inbound email.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Copilot"
+  ],
+  "duration": "58 min",
+  "headline": "🟢 GitHub has stopped wobbling",
+  "id": "github:t1q0vzcsl87y:resolved:resolved:minor:2026-12-10T19:00:35.565000+00:00",
+  "impact": "minor",
+  "incident_id": "t1q0vzcsl87y",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-10T19:15:35.089584+00:00",
+  "started_at": "2026-12-10T18:01:50.831000+00:00",
+  "status": "resolved",
+  "title": "Incident with Copilot",
+  "transition": "resolved",
+  "url": "https://stspg.io/1c77lncpsvrs"
+ },
+ {
   "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
   "components": [
    "Copilot"
@@ -7666,23 +7686,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M797GR9J4WV67CX093FCW481"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI has a limp, not a break",
-  "id": "fireworks:01M796HKVM502P1SGZXGJ5QG7V:opened:investigating:minor:2026-11-13T00:57:26+00:00",
-  "impact": "minor",
-  "incident_id": "01M796HKVM502P1SGZXGJ5QG7V",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T01:01:04.891071+00:00",
-  "started_at": "2026-11-13T00:57:26+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M796HKVM502P1SGZXGJ5QG7V"
  }
 ]
