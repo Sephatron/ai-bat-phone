@@ -1,5 +1,25 @@
 [
  {
+  "body": "We have identified an issue causing elevated error rates within Grok bot, and are monitoring for improvement.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_ff669d22e205588a:opened:monitoring:minor:2026-12-10T12:54:30+00:00",
+  "impact": "minor",
+  "incident_id": "ps_ff669d22e205588a",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-10T13:00:29.635744+00:00",
+  "started_at": "2026-12-10T12:54:30+00:00",
+  "status": "monitoring",
+  "title": "Elevated error rates affecting Grok Bot",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a"
+ },
+ {
   "body": "Some newly connected custom domains are taking longer than usual to get an HTTPS certificate and become live. We have rolled out a fix for new domain connections and are working to get domains that are already affected live. Existing custom domains are not affected.",
   "components": [],
   "duration": "",
@@ -7654,24 +7674,6 @@
   "status": "resolved",
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M78QS7FF6ZZG766MPN791KX7"
- },
- {
-  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is having a wobble",
-  "id": "fireworks:01M78QS7FF6ZZG766MPN791KX7:opened:investigating:minor:2026-11-12T20:39:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M78QS7FF6ZZG766MPN791KX7",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-12T20:46:04.089749+00:00",
-  "started_at": "2026-11-12T20:39:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M78QS7FF6ZZG766MPN791KX7"
  }
 ]

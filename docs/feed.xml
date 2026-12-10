@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a</link>
+<guid isPermaLink='false'>cursor:ps_ff669d22e205588a:opened:monitoring:minor:2026-12-10T12:54:30+00:00</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:29 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated error rates affecting Grok Bot</strong></p><p>Impact: minor · Status: monitoring · Affects: Grok Bot · Opened: Thu, 10 Dec 2026 12:54:30 +0000</p><p>We have identified an issue causing elevated error rates within Grok bot, and are monitoring for improvement.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_ff669d22e205588a">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔍 Lovable has found the culprit]]></title>
 <link>https://status.lovable.dev/incidents/01M9FYVNXVGMA47WV720FNBDXA</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 00:45:24 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Opened: Wed, 25 Nov 2026 00:08:17 +0000</p><p>We are investigating reports of issues with Code Completions and Next Edit Suggestions. We will continue to keep users updated on progress towards mitigation.</p><p><a href="https://stspg.io/bk5200jsb13k">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
-<link>https://stspg.io/bk5200jsb13k</link>
-<guid isPermaLink='false'>github:m0wx9qml7yjh:opened:investigating:minor:2026-11-25T00:08:18.042000+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 00:15:30 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 25 Nov 2026 00:08:17 +0000</p><p>We are investigating reports of impacted performance for some GitHub services.</p><p><a href="https://stspg.io/bk5200jsb13k">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
