@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
+<link>https://stspg.io/1c77lncpsvrs</link>
+<guid isPermaLink='false'>github:t1q0vzcsl87y:opened:investigating:minor:2026-12-10T18:08:02.956000+00:00</guid>
+<pubDate>Thu, 10 Dec 2026 18:15:26 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Copilot</strong></p><p>Impact: minor · Status: investigating · Affects: Copilot · Opened: Thu, 10 Dec 2026 18:01:50 +0000</p><p>Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.</p><p><a href="https://stspg.io/1c77lncpsvrs">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 GitHub is back. Grass sufficiently touched.]]></title>
 <link>https://stspg.io/63dlnl09zxzw</link>
 <guid isPermaLink='false'>github:07jlls0lbzmr:resolved:resolved:critical:2026-12-10T17:32:26.810000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 14:00:42 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Degraded performance — Grok Bot inbound email</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Bot · Opened: Wed, 25 Nov 2026 13:57:41 +0000</p><p>We are investigating a service degradation affecting Grok Bot inbound email.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
-<link>https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8</link>
-<guid isPermaLink='false'>openai:01M898HVZGXFV2XC4775CG9GF8:progress:monitoring:minor:2026-11-25T13:22:34+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 13:30:49 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 25 Nov 2026 11:48:13 +0000</p><p>We have applied mitigations and are seeing recovery across ChatGPT, ChatGPT Work, and Codex cloud threads. We are monitoring the affected services to ensure continued stability. Our investigation into the underlying cause remains ongoing.</p><p><a href="https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

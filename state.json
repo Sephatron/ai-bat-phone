@@ -5108,6 +5108,12 @@
    "status": "resolved",
    "updated_at": "2026-11-16T21:54:50.376000+00:00"
   },
+  "github:t1q0vzcsl87y": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-10T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-10T18:08:02.956000+00:00"
+  },
   "github:t89g2q1800fr": {
    "impact": "minor",
    "last_seen_at": "2026-12-10T00:00:00+00:00",
