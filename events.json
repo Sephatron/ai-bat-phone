@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M9HNXJMJS7GX6CTBV93TCCWH:progress:monitoring:none:2026-12-11T04:59:58+00:00",
+  "impact": "none",
+  "incident_id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T05:00:27.011284+00:00",
+  "started_at": "2026-12-11T04:31:26+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with Codex and ChatGPT conversations",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+ },
+ {
   "body": "We are investigating elevated errors affecting Codex requests, including starting and resuming threads, and some ChatGPT conversations.",
   "components": [],
   "duration": "",
@@ -7677,24 +7695,6 @@
   "status": "resolved",
   "title": "Sites: Publishing failing",
   "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M79GYA0GA772Y6D089AH5478"
- },
- {
-  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI knows what it did",
-  "id": "openai:01M79GYA0GA772Y6D089AH5478:opened:identified:minor:2026-11-13T03:59:08+00:00",
-  "impact": "minor",
-  "incident_id": "01M79GYA0GA772Y6D089AH5478",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-13T04:01:05.400011+00:00",
-  "started_at": "2026-11-13T03:59:08+00:00",
-  "status": "identified",
-  "title": "Sites: Publishing failing",
-  "transition": "opened",
   "url": "https://status.openai.com/incidents/01M79GYA0GA772Y6D089AH5478"
  }
 ]

@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 11 Dec 2026 04:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
+<link>https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH</link>
+<guid isPermaLink='false'>openai:01M9HNXJMJS7GX6CTBV93TCCWH:progress:monitoring:none:2026-12-11T04:59:58+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 05:00:27 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with Codex and ChatGPT conversations</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Fri, 11 Dec 2026 04:31:26 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH">OpenAI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Minor grumbles from OpenAI]]></title>
 <link>https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 16:45:39 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Investigating degraded experiences across GitHub products</strong></p><p>Impact: critical · Status: monitoring · Affects: Git Operations, Webhooks, API Requests, Issues, Pull Requests, Actions, Packages, Pages · Opened: Wed, 25 Nov 2026 15:55:19 +0000</p><p>The degradation has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/5qj9j0p5g4cr">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 OpenAI has identified the problem. Fix pending.]]></title>
-<link>https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H</link>
-<guid isPermaLink='false'>openai:01M89RGC3STKK2MT53TXHFMY4H:opened:identified:minor:2026-11-25T16:27:02+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 16:30:46 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with Codex GitHub reviews and pull request merges</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 25 Nov 2026 16:27:02 +0000</p><p>Some Codex users may not receive automated reviews on GitHub pull requests or may encounter errors when merging pull requests from Codex. We have identified these failures as related to a GitHub service disruption. We will provide further updates as more information becomes available.</p><p><a href="https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
