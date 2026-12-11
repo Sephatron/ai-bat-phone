@@ -1,5 +1,28 @@
 [
  {
+  "body": "The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm PT / December 11 00:48 UTC.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "27 min",
+  "headline": "🟢 Claude lives. Pick your tools back up.",
+  "id": "anthropic:ny2cxjf1b0hr:resolved:resolved:major:2026-12-11T01:17:31.820000+00:00",
+  "impact": "major",
+  "incident_id": "ny2cxjf1b0hr",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-11T01:30:30.941677+00:00",
+  "started_at": "2026-12-11T00:49:32.182000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+  "transition": "resolved",
+  "url": "https://stspg.io/pdz23zjf7lbg"
+ },
+ {
   "body": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.",
   "components": [
    "claude.ai",
@@ -7673,23 +7696,5 @@
   "title": "Service Degradation for GLM 5.3",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M796HKVM502P1SGZXGJ5QG7V"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "10 min",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M797GR9J4WV67CX093FCW481:resolved:resolved:minor:2026-11-13T01:24:35+00:00",
-  "impact": "minor",
-  "incident_id": "01M797GR9J4WV67CX093FCW481",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T01:31:03.754874+00:00",
-  "started_at": "2026-11-13T01:14:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M797GR9J4WV67CX093FCW481"
  }
 ]

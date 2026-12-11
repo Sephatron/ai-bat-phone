@@ -479,8 +479,8 @@
   "anthropic:ny2cxjf1b0hr": {
    "impact": "major",
    "last_seen_at": "2026-12-11T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-11T00:52:35.315000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-11T01:17:31.820000+00:00"
   },
   "anthropic:pgz8r13pk4sm": {
    "impact": "none",
