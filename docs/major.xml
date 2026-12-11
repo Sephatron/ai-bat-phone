@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
+<link>https://stspg.io/pdz23zjf7lbg</link>
+<guid isPermaLink='false'>anthropic:ny2cxjf1b0hr:opened:monitoring:major:2026-12-11T00:52:35.315000+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 01:00:28 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Fri, 11 Dec 2026 00:49:32 +0000</p><p>A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.</p><p><a href="https://stspg.io/pdz23zjf7lbg">Claude status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 GitHub is back. Grass sufficiently touched.]]></title>
 <link>https://stspg.io/63dlnl09zxzw</link>

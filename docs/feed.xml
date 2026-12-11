@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
+<link>https://stspg.io/pdz23zjf7lbg</link>
+<guid isPermaLink='false'>anthropic:ny2cxjf1b0hr:opened:monitoring:major:2026-12-11T00:52:35.315000+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 01:00:28 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Fri, 11 Dec 2026 00:49:32 +0000</p><p>A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.</p><p><a href="https://stspg.io/pdz23zjf7lbg">Claude status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 GitHub has stopped wobbling]]></title>
 <link>https://stspg.io/1c77lncpsvrs</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 16:15:40 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Investigating degraded experiences across GitHub products</strong></p><p>Impact: critical · Status: investigating · Affects: Git Operations, Webhooks, Issues, Pull Requests, Actions, Packages, Pages · Opened: Wed, 25 Nov 2026 15:55:19 +0000</p><p>We are investigating increased failures due to high database load and are working on mitigations to reduce load and restore service.</p><p><a href="https://stspg.io/5qj9j0p5g4cr">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 All clear from Cursor after 1h 02m]]></title>
-<link>https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66</link>
-<guid isPermaLink='false'>cursor:ps_107ced4bd129ed66:resolved:resolved:major:2026-11-25T15:00:01+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 15:00:44 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Degraded performance — Grok Bot inbound email</strong></p><p>Impact: major · Status: resolved · Affects: Grok Bot · Duration: 1h 02m · Opened: Wed, 25 Nov 2026 13:57:41 +0000</p><p>The issue affecting inbound emails to Grok Bot inboxes and access to grokbot.com has been resolved. Inbound email delivery is restored, and any emails that bounced during the disruption can now be re-sent.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_107ced4bd129ed66">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,28 @@
 [
  {
+  "body": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "",
+  "headline": "👀 Claude has applied a fix and is holding its breath",
+  "id": "anthropic:ny2cxjf1b0hr:opened:monitoring:major:2026-12-11T00:52:35.315000+00:00",
+  "impact": "major",
+  "incident_id": "ny2cxjf1b0hr",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-11T01:00:28.331562+00:00",
+  "started_at": "2026-12-11T00:49:32.182000+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+  "transition": "opened",
+  "url": "https://stspg.io/pdz23zjf7lbg"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Copilot"
@@ -7667,24 +7690,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M797GR9J4WV67CX093FCW481"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is sulking, mildly",
-  "id": "fireworks:01M797GR9J4WV67CX093FCW481:opened:investigating:minor:2026-11-13T01:14:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M797GR9J4WV67CX093FCW481",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T01:16:18.204291+00:00",
-  "started_at": "2026-11-13T01:14:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M797GR9J4WV67CX093FCW481"
  }
 ]
