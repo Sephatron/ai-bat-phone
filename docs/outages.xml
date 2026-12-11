@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A</link>
+<guid isPermaLink='false'>openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:progress:monitoring:minor:2026-12-11T12:46:53+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:27 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 11 Dec 2026 12:19:44 +0000</p><p>We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe. We are continuing to monitor recovery to ensure service stability.</p><p><a href="https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A">OpenAI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔍 OpenAI knows what it did]]></title>
 <link>https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 18:30:38 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Agents SIP Audio Quality Degradation in US (Global) region</strong></p><p>Impact: minor · Status: resolved · Duration: 27 min · Opened: Wed, 25 Nov 2026 18:03:01 +0000</p><p>We have verified that the mitigation steps have resolved the root cause of the issue. The cause was one overloaded node of our telephony infrastructure handling audio in SIP calls suboptimally. We have a fix prepared to resolve similar overloading moving forward. Twilio Native, SIP messaging, and call setup were not impacted, and the impact of the audio quality loss was confirmed to be isolated in scope.</p><p><a href="https://status.elevenlabs.io/incidents/01M89Y040968P03KMCNK3Z6BA9">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 ElevenLabs thinks it's fixed and is watching nervously]]></title>
-<link>https://status.elevenlabs.io/incidents/01M89Y040968P03KMCNK3Z6BA9</link>
-<guid isPermaLink='false'>elevenlabs:01M89Y040968P03KMCNK3Z6BA9:opened:monitoring:minor:2026-11-25T18:15:12+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 18:15:38 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Agents SIP Audio Quality Degradation in US (Global) region</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 25 Nov 2026 18:03:01 +0000</p><p>We have detected and have already taken steps to mitigate an issue where a small subset of Agents in the US region using SIP experienced choppy and/or slightly delayed audio. We are currently monitoring to ensure full resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M89Y040968P03KMCNK3Z6BA9">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

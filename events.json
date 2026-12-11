@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe. We are continuing to monitor recovery to ensure service stability.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
+  "id": "openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:progress:monitoring:minor:2026-12-11T12:46:53+00:00",
+  "impact": "minor",
+  "incident_id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T13:00:27.347160+00:00",
+  "started_at": "2026-12-11T12:19:44+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+ },
+ {
   "body": "We are continuing to investigate elevated errors affecting primarily affecting users in Europe on ChatGPT Business, Education and Team plans, as well as ChatGPT Work. We will provide further updates as our investigation progresses.",
   "components": [],
   "duration": "",
@@ -7672,29 +7690,6 @@
   "status": "monitoring",
   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
   "transition": "progress",
-  "url": "https://stspg.io/6kqyd0c5b1gr"
- },
- {
-  "body": "We are investigating an issue with users authenticating to Claude.ai and Claude Code. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai",
-   "Claude Console (platform.claude.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude is on the floor. Kettle on, grass outside.",
-  "id": "anthropic:nn11wk485zfn:opened:investigating:major:2026-11-13T09:58:58.258000+00:00",
-  "impact": "major",
-  "incident_id": "nn11wk485zfn",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-13T10:00:19.120595+00:00",
-  "started_at": "2026-11-13T09:58:58.049000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-  "transition": "opened",
   "url": "https://stspg.io/6kqyd0c5b1gr"
  }
 ]
