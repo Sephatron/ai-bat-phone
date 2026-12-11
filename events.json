@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are investigating conversation failures affecting some ChatGPT users on Business, Education and Team plans, with errors also reported in Work.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is having a wobble",
+  "id": "openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:opened:investigating:minor:2026-12-11T12:19:44+00:00",
+  "impact": "minor",
+  "incident_id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T12:30:26.796655+00:00",
+  "started_at": "2026-12-11T12:19:44+00:00",
+  "status": "investigating",
+  "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "1h 55m",
@@ -7677,24 +7695,6 @@
   "status": "resolved",
   "title": "Reserved VM publishes failing at Promote: \"inspect shared VPC attachment\" error",
   "transition": "resolved",
-  "url": "https://status.replit.com/incidents/e43270bd-a929-4239-8e75-d558c7f26610"
- },
- {
-  "body": "[Identified] There is an outage for reserved VM publishing. We have identified the root cause and is addressing it. Impacted: Publishing",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 Replit has identified the problem. Fix pending.",
-  "id": "replit:e43270bd-a929-4239-8e75-d558c7f26610:opened:identified:minor:2026-11-13T07:01:03.808508+00:00",
-  "impact": "minor",
-  "incident_id": "e43270bd-a929-4239-8e75-d558c7f26610",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-13T07:01:03.808508+00:00",
-  "started_at": "2026-11-13T06:51:46+00:00",
-  "status": "identified",
-  "title": "Reserved VM publishes failing at Promote: \"inspect shared VPC attachment\" error",
-  "transition": "opened",
   "url": "https://status.replit.com/incidents/e43270bd-a929-4239-8e75-d558c7f26610"
  }
 ]
