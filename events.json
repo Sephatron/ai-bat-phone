@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are continuing to investigate elevated errors affecting primarily affecting users in Europe on ChatGPT Business, Education and Team plans, as well as ChatGPT Work. We will provide further updates as our investigation progresses.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI knows what it did",
+  "id": "openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:progress:identified:minor:2026-12-11T12:35:15+00:00",
+  "impact": "minor",
+  "incident_id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T12:45:26.004370+00:00",
+  "started_at": "2026-12-11T12:19:44+00:00",
+  "status": "identified",
+  "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+ },
+ {
   "body": "We are investigating conversation failures affecting some ChatGPT users on Business, Education and Team plans, with errors also reported in Work.",
   "components": [],
   "duration": "",
@@ -7678,23 +7696,5 @@
   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
   "transition": "opened",
   "url": "https://stspg.io/6kqyd0c5b1gr"
- },
- {
-  "body": "[Resolved] The issue is resolved. Thanks for your patience. Impacted: Publishing",
-  "components": [],
-  "duration": "",
-  "headline": "🟢 Replit is fine again",
-  "id": "replit:e43270bd-a929-4239-8e75-d558c7f26610:resolved:resolved:minor:2026-11-13T07:31:06.418501+00:00",
-  "impact": "minor",
-  "incident_id": "e43270bd-a929-4239-8e75-d558c7f26610",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-13T07:31:06.418501+00:00",
-  "started_at": "2026-11-13T07:26:52+00:00",
-  "status": "resolved",
-  "title": "Reserved VM publishes failing at Promote: \"inspect shared VPC attachment\" error",
-  "transition": "resolved",
-  "url": "https://status.replit.com/incidents/e43270bd-a929-4239-8e75-d558c7f26610"
  }
 ]
