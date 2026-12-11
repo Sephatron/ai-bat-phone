@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "1h 55m",
+  "headline": "🟢 OpenAI is fine again",
+  "id": "openai:01M9HNXJMJS7GX6CTBV93TCCWH:resolved:resolved:none:2026-12-11T06:27:21+00:00",
+  "impact": "none",
+  "incident_id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T06:30:28.338634+00:00",
+  "started_at": "2026-12-11T04:31:26+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with Codex and ChatGPT conversations",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7678,23 +7696,5 @@
   "title": "Reserved VM publishes failing at Promote: \"inspect shared VPC attachment\" error",
   "transition": "opened",
   "url": "https://status.replit.com/incidents/e43270bd-a929-4239-8e75-d558c7f26610"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "1h 56m",
-  "headline": "🟢 OpenAI sorted itself out after 1h 56m",
-  "id": "openai:01M79GYA0GA772Y6D089AH5478:resolved:resolved:minor:2026-11-13T05:55:44+00:00",
-  "impact": "minor",
-  "incident_id": "01M79GYA0GA772Y6D089AH5478",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-13T06:01:05.153412+00:00",
-  "started_at": "2026-11-13T03:59:08+00:00",
-  "status": "resolved",
-  "title": "Sites: Publishing failing",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M79GYA0GA772Y6D089AH5478"
  }
 ]
