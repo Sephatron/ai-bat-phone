@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
+<link>https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A</link>
+<guid isPermaLink='false'>openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:resolved:resolved:minor:2026-12-11T13:01:59+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 13:15:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work</strong></p><p>Impact: minor · Status: resolved · Duration: 42 min · Opened: Fri, 11 Dec 2026 12:19:44 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A</link>
 <guid isPermaLink='false'>openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:progress:monitoring:minor:2026-12-11T12:46:53+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 20:30:12 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude for Microsoft 365 add-in missing for some users</strong></p><p>Impact: major · Status: identified · Affects: claude.ai · Opened: Tue, 24 Nov 2026 00:10:40 +0000</p><p>We have identified an issue with an upstream provider that is causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. We are in contact with them. In the meantime, we recommend using the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.</p><p><a href="https://stspg.io/ffdq2qfv8frk">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 ElevenLabs sorted itself out after 27 min]]></title>
-<link>https://status.elevenlabs.io/incidents/01M89Y040968P03KMCNK3Z6BA9</link>
-<guid isPermaLink='false'>elevenlabs:01M89Y040968P03KMCNK3Z6BA9:resolved:resolved:minor:2026-11-25T18:30:06+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 18:30:38 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Agents SIP Audio Quality Degradation in US (Global) region</strong></p><p>Impact: minor · Status: resolved · Duration: 27 min · Opened: Wed, 25 Nov 2026 18:03:01 +0000</p><p>We have verified that the mitigation steps have resolved the root cause of the issue. The cause was one overloaded node of our telephony infrastructure handling audio in SIP calls suboptimally. We have a fix prepared to resolve similar overloading moving forward. Twilio Native, SIP messaging, and call setup were not impacted, and the impact of the audio quality loss was confirmed to be isolated in scope.</p><p><a href="https://status.elevenlabs.io/incidents/01M89Y040968P03KMCNK3Z6BA9">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

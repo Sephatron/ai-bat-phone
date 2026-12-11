@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "42 min",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A:resolved:resolved:minor:2026-12-11T13:01:59+00:00",
+  "impact": "minor",
+  "incident_id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-11T13:15:25.880626+00:00",
+  "started_at": "2026-12-11T12:19:44+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+ },
+ {
   "body": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe. We are continuing to monitor recovery to ensure service stability.",
   "components": [],
   "duration": "",
@@ -7668,28 +7686,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7A9QQAKDCHWHFR679S35Q16"
- },
- {
-  "body": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.",
-  "components": [
-   "claude.ai",
-   "Claude Console (platform.claude.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "👀 Claude thinks it's fixed and is watching nervously",
-  "id": "anthropic:nn11wk485zfn:progress:monitoring:major:2026-11-13T11:05:23.683000+00:00",
-  "impact": "major",
-  "incident_id": "nn11wk485zfn",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-13T11:15:57.425824+00:00",
-  "started_at": "2026-11-13T09:58:58.049000+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-  "transition": "progress",
-  "url": "https://stspg.io/6kqyd0c5b1gr"
  }
 ]

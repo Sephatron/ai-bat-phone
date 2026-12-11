@@ -1065,13 +1065,5 @@
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors on claude.ai, Claude Code, and platform.claude.com</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude Console (platform.claude.com), Claude Code, Claude Cowork · Duration: 1h 59m · Opened: Fri, 13 Nov 2026 09:58:58 +0000</p><p>The issue affecting claude.ai and Claude Cowork has been resolved.</p><p><a href="https://stspg.io/6kqyd0c5b1gr">Claude status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[👀 Claude thinks it's fixed and is watching nervously]]></title>
-<link>https://stspg.io/6kqyd0c5b1gr</link>
-<guid isPermaLink='false'>anthropic:nn11wk485zfn:progress:monitoring:major:2026-11-13T11:05:23.683000+00:00</guid>
-<pubDate>Fri, 13 Nov 2026 11:15:57 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors on claude.ai, Claude Code, and platform.claude.com</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude Console (platform.claude.com), Claude Code, Claude Cowork · Opened: Fri, 13 Nov 2026 09:58:58 +0000</p><p>A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.</p><p><a href="https://stspg.io/6kqyd0c5b1gr">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
