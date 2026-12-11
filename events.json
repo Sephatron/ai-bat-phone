@@ -1,5 +1,23 @@
 [
  {
+  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
+  "components": [],
+  "duration": "",
+  "headline": "📡 Still watching. Nothing to report.",
+  "id": "meta:all:alive:2026-12-11",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "batphone",
+  "provider_name": "AI Bat Phone",
+  "published_at": "2026-12-11T15:15:25.841486+00:00",
+  "started_at": "2026-12-11T15:15:25.841486+00:00",
+  "status": "alive",
+  "title": "Still watching 21 provider status pages",
+  "transition": "alive",
+  "url": "https://sephatron.github.io/ai-bat-phone"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "42 min",
@@ -7668,23 +7686,5 @@
   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
   "transition": "resolved",
   "url": "https://stspg.io/6kqyd0c5b1gr"
- },
- {
-  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI has a limp, not a break",
-  "id": "fireworks:01M7A9QQAKDCHWHFR679S35Q16:opened:investigating:minor:2026-11-13T11:12:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M7A9QQAKDCHWHFR679S35Q16",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T11:15:57.425824+00:00",
-  "started_at": "2026-11-13T11:12:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M7A9QQAKDCHWHFR679S35Q16"
  }
 ]
