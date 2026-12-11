@@ -2684,6 +2684,12 @@
    "status": "resolved",
    "updated_at": "2026-12-04T23:09:03+00:00"
   },
+  "deepseek:urn:flashduty:change:7369300194456": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-11T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-11T04:32:34+00:00"
+  },
   "elevenlabs:01KSNPHXTB32AMA6SREQYGNB19": {
    "impact": "minor",
    "last_seen_at": "2026-09-19T00:00:00+00:00",
@@ -7165,6 +7171,12 @@
    "last_seen_at": "2026-12-11T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-10T10:40:41+00:00"
+  },
+  "openai:01M9HNXJMJS7GX6CTBV93TCCWH": {
+   "impact": "none",
+   "last_seen_at": "2026-12-11T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-11T04:31:26+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",

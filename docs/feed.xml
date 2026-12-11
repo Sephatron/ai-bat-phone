@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Minor grumbles from OpenAI]]></title>
+<link>https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH</link>
+<guid isPermaLink='false'>openai:01M9HNXJMJS7GX6CTBV93TCCWH:opened:investigating:none:2026-12-11T04:31:26+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 04:45:26 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with Codex and ChatGPT conversations</strong></p><p>Impact: unclassified · Status: investigating · Opened: Fri, 11 Dec 2026 04:31:26 +0000</p><p>We are investigating elevated errors affecting Codex requests, including starting and resuming threads, and some ChatGPT conversations.</p><p><a href="https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude lives. Pick your tools back up.]]></title>
 <link>https://stspg.io/pdz23zjf7lbg</link>
 <guid isPermaLink='false'>anthropic:ny2cxjf1b0hr:resolved:resolved:major:2026-12-11T01:17:31.820000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 25 Nov 2026 16:30:46 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors with Codex GitHub reviews and pull request merges</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 25 Nov 2026 16:27:02 +0000</p><p>Some Codex users may not receive automated reviews on GitHub pull requests or may encounter errors when merging pull requests from Codex. We have identified these failures as related to a GitHub service disruption. We will provide further updates as more information becomes available.</p><p><a href="https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI is fine again]]></title>
-<link>https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8</link>
-<guid isPermaLink='false'>openai:01M898HVZGXFV2XC4775CG9GF8:resolved:resolved:minor:2026-11-25T16:12:21+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 16:15:40 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors</strong></p><p>Impact: minor · Status: resolved · Duration: 4h 24m · Opened: Wed, 25 Nov 2026 11:48:13 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
