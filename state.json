@@ -1172,6 +1172,12 @@
    "status": "resolved",
    "updated_at": "2026-05-26T18:55:13.796000+00:00"
   },
+  "baseten:zq45756z5qmw": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-12T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-12T05:29:44.424000+00:00"
+  },
   "cerebras:09117tynqxw2": {
    "impact": "none",
    "last_seen_at": "2026-12-12T00:00:00+00:00",

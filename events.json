@@ -1,5 +1,25 @@
 [
  {
+  "body": "Elevated errors on GLM 5.3 and DeepSeek-V4.1-Flash-1017 on Model APIs",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🟠 Baseten is sulking, mildly",
+  "id": "baseten:zq45756z5qmw:opened:investigating:minor:2026-12-12T05:29:44.424000+00:00",
+  "impact": "minor",
+  "incident_id": "zq45756z5qmw",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-12T05:30:31.850835+00:00",
+  "started_at": "2026-12-12T05:28:09.624000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors on GLM 5.3 and DeepSeek-V4.1-Flash-1017 on Model APIs",
+  "transition": "opened",
+  "url": "https://stspg.io/bx10cryz0lrm"
+ },
+ {
   "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
   "components": [],
   "duration": "",
@@ -7663,28 +7683,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M7A9QQAKDCHWHFR679S35Q16"
- },
- {
-  "body": "The issue affecting claude.ai and Claude Cowork has been resolved.",
-  "components": [
-   "claude.ai",
-   "Claude Console (platform.claude.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "1h 59m",
-  "headline": "🟢 Claude is back. Grass sufficiently touched.",
-  "id": "anthropic:nn11wk485zfn:resolved:resolved:major:2026-11-13T11:58:45.676000+00:00",
-  "impact": "major",
-  "incident_id": "nn11wk485zfn",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-13T12:00:57.101532+00:00",
-  "started_at": "2026-11-13T09:58:58.049000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-  "transition": "resolved",
-  "url": "https://stspg.io/6kqyd0c5b1gr"
  }
 ]
