@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "29 min",
+  "headline": "🟢 Baseten has stopped wobbling",
+  "id": "baseten:zq45756z5qmw:resolved:resolved:minor:2026-12-12T05:59:34.074000+00:00",
+  "impact": "minor",
+  "incident_id": "zq45756z5qmw",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-12T06:00:25.736788+00:00",
+  "started_at": "2026-12-12T05:29:44+00:00",
+  "status": "resolved",
+  "title": "Elevated errors on multiple models on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/bx10cryz0lrm"
+ },
+ {
   "body": "Elevated errors on GLM 5.3 and DeepSeek-V4.1-Flash-1017 on Model APIs",
   "components": [
    "Model APIs"
@@ -7665,23 +7685,5 @@
   "title": "Elevated errors on claude.ai, the Claude API, and Claude Code",
   "transition": "opened",
   "url": "https://stspg.io/264r547qtkky"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "44 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M7A9QQAKDCHWHFR679S35Q16:resolved:resolved:minor:2026-11-13T11:56:49+00:00",
-  "impact": "minor",
-  "incident_id": "01M7A9QQAKDCHWHFR679S35Q16",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T12:00:57.101532+00:00",
-  "started_at": "2026-11-13T11:12:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7A9QQAKDCHWHFR679S35Q16"
  }
 ]

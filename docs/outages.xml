@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Sat, 12 Dec 2026 05:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 06:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Baseten has stopped wobbling]]></title>
+<link>https://stspg.io/bx10cryz0lrm</link>
+<guid isPermaLink='false'>baseten:zq45756z5qmw:resolved:resolved:minor:2026-12-12T05:59:34.074000+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 06:00:25 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors on multiple models on Model APIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 29 min · Opened: Sat, 12 Dec 2026 05:29:44 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/bx10cryz0lrm">Baseten status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Baseten is sulking, mildly]]></title>
 <link>https://stspg.io/bx10cryz0lrm</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 26 Nov 2026 00:45:10 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>LFS degradation for some customers</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 36m · Opened: Wed, 25 Nov 2026 23:06:54 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/ywpzwl4yl621">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is a bit under the weather]]></title>
-<link>https://stspg.io/ywpzwl4yl621</link>
-<guid isPermaLink='false'>github:m0wvf9pt3l0l:opened:investigating:minor:2026-11-25T23:10:38.989000+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 23:15:11 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>LFS degradation for some customers</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 25 Nov 2026 23:06:54 +0000</p><p>We have identified an issue that impacts Large File Storage (LFS) for a small number of customers. We are working on mitigation.</p><p><a href="https://stspg.io/ywpzwl4yl621">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
