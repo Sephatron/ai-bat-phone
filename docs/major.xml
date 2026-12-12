@@ -1057,13 +1057,5 @@
 <category>AI Bat Phone</category>
 <description><![CDATA[<p><strong>Still watching 21 provider status pages</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.</p><p><a href="https://sephatron.github.io/ai-bat-phone">AI Bat Phone status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🔴 Claude is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/264r547qtkky</link>
-<guid isPermaLink='false'>anthropic:34wq7gxnxvvm:opened:investigating:major:2026-11-13T13:09:50.345000+00:00</guid>
-<pubDate>Fri, 13 Nov 2026 13:15:56 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors on claude.ai, the Claude API, and Claude Code</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Fri, 13 Nov 2026 13:09:50 +0000</p><p>We are investigating reports of degraded performance affecting claude.ai, the Claude API, and Claude Code. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/264r547qtkky">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>

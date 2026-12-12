@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01M9NH04YY8RWE0AH8QZ95EYJT:opened:investigating:minor:2026-12-12T16:22:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M9NH04YY8RWE0AH8QZ95EYJT",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-12T16:30:26.676136+00:00",
+  "started_at": "2026-12-12T16:22:25+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9NH04YY8RWE0AH8QZ95EYJT"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Model APIs"
@@ -7662,28 +7680,5 @@
   "title": "Service Degradation for Kimi K3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7AM6T4ZJ1YGHJ9F5S7PYVF3"
- },
- {
-  "body": "We are investigating reports of degraded performance affecting claude.ai, the Claude API, and Claude Code. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude is on the floor. Kettle on, grass outside.",
-  "id": "anthropic:34wq7gxnxvvm:opened:investigating:major:2026-11-13T13:09:50.345000+00:00",
-  "impact": "major",
-  "incident_id": "34wq7gxnxvvm",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-13T13:15:56.710538+00:00",
-  "started_at": "2026-11-13T13:09:50.189000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors on claude.ai, the Claude API, and Claude Code",
-  "transition": "opened",
-  "url": "https://stspg.io/264r547qtkky"
  }
 ]
