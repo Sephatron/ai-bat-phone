@@ -1,5 +1,25 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring the results.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "👀 Baseten thinks it's fixed and is watching nervously",
+  "id": "baseten:m26vk1dmyncm:progress:monitoring:minor:2026-12-13T06:14:27.890000+00:00",
+  "impact": "minor",
+  "incident_id": "m26vk1dmyncm",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-13T06:15:32.991263+00:00",
+  "started_at": "2026-12-13T04:57:22.680000+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors and latency on multiple Model APIs",
+  "transition": "progress",
+  "url": "https://stspg.io/q7cxtfvq4zlc"
+ },
+ {
   "body": "APAC-only Kimi K3 is affected, Kimi 3.1 is recovering",
   "components": [
    "Model APIs"
@@ -7664,23 +7684,5 @@
   "title": "Elevated errors affecting the Microsoft 365 connector",
   "transition": "progress",
   "url": "https://stspg.io/m0rbx38nmy1c"
- },
- {
-  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
-  "components": [],
-  "duration": "",
-  "headline": "📡 Still watching. Nothing to report.",
-  "id": "meta:all:alive:2026-11-13",
-  "impact": "none",
-  "incident_id": "monitor",
-  "kind": "meta",
-  "provider_key": "batphone",
-  "provider_name": "AI Bat Phone",
-  "published_at": "2026-11-13T14:45:56.158332+00:00",
-  "started_at": "2026-11-13T14:45:56.158332+00:00",
-  "status": "alive",
-  "title": "Still watching 21 provider status pages",
-  "transition": "alive",
-  "url": "https://sephatron.github.io/ai-bat-phone"
  }
 ]

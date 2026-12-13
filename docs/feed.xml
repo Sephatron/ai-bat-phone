@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Baseten thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/q7cxtfvq4zlc</link>
+<guid isPermaLink='false'>baseten:m26vk1dmyncm:progress:monitoring:minor:2026-12-13T06:14:27.890000+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 06:15:32 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors and latency on multiple Model APIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Sun, 13 Dec 2026 04:57:22 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/q7cxtfvq4zlc">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Baseten is sulking, mildly]]></title>
 <link>https://stspg.io/q7cxtfvq4zlc</link>
 <guid isPermaLink='false'>baseten:m26vk1dmyncm:opened:investigating:minor:2026-12-13T04:57:22.870000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 26 Nov 2026 16:30:13 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Domain features are not working for some users</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Thu, 26 Nov 2026 16:17:52 +0000</p><p>Some domain features are not working for some users right now. Adding an email domain or removing a custom domain may fail, and newly connected domains may stay in “Setting up” longer than usual. This is caused by an outage at one of our providers (). Our team is monitoring it and will post an update as service recovers.</p><p><a href="https://status.lovable.dev/incidents/01M8CACADM4DX3QKXX9R6PXYXG">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI is fine again]]></title>
-<link>https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H</link>
-<guid isPermaLink='false'>openai:01M89RGC3STKK2MT53TXHFMY4H:resolved:resolved:minor:2026-11-26T14:07:54+00:00</guid>
-<pubDate>Thu, 26 Nov 2026 14:15:11 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with Codex GitHub reviews and pull request merges</strong></p><p>Impact: minor · Status: resolved · Duration: 21h 40m · Opened: Wed, 25 Nov 2026 16:27:02 +0000</p><p>The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are operating normally</p><p><a href="https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
