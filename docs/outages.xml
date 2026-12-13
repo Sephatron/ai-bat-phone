@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Baseten: Elevated errors and latency on multiple Model APIs]]></title>
+<link>https://stspg.io/q7cxtfvq4zlc</link>
+<guid isPermaLink='false'>baseten:m26vk1dmyncm:progress:investigating:minor:2026-12-13T06:26:20.190000+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 06:30:36 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors and latency on multiple Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Sun, 13 Dec 2026 04:57:22 +0000</p><p>Kimi K3 has fully recovered. We continue to see intermittent errors on Kimi K3.1 Pro.</p><p><a href="https://stspg.io/q7cxtfvq4zlc">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Baseten thinks it's fixed and is watching nervously]]></title>
 <link>https://stspg.io/q7cxtfvq4zlc</link>
 <guid isPermaLink='false'>baseten:m26vk1dmyncm:progress:monitoring:minor:2026-12-13T06:14:27.890000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 26 Nov 2026 17:00:12 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Domain features are not working for some users</strong></p><p>Impact: unclassified · Status: resolved · Duration: 35 min · Opened: Thu, 26 Nov 2026 16:17:52 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.lovable.dev/incidents/01M8CACADM4DX3QKXX9R6PXYXG">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Lovable has applied a fix and is holding its breath]]></title>
-<link>https://status.lovable.dev/incidents/01M8CACADM4DX3QKXX9R6PXYXG</link>
-<guid isPermaLink='false'>lovable:01M8CACADM4DX3QKXX9R6PXYXG:opened:monitoring:none:2026-11-26T16:17:52+00:00</guid>
-<pubDate>Thu, 26 Nov 2026 16:30:13 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Domain features are not working for some users</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Thu, 26 Nov 2026 16:17:52 +0000</p><p>Some domain features are not working for some users right now. Adding an email domain or removing a custom domain may fail, and newly connected domains may stay in “Setting up” longer than usual. This is caused by an outage at one of our providers (). Our team is monitoring it and will post an update as service recovers.</p><p><a href="https://status.lovable.dev/incidents/01M8CACADM4DX3QKXX9R6PXYXG">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
