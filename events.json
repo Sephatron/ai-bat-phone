@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Investigating] Replit is experiencing temporary outage. We are actively investigating. Impacted: Replit Agent",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Replit is having a wobble",
+  "id": "replit:aba7babd-b1af-42c8-913d-5441b705d48d:opened:investigating:minor:2026-12-13T07:30:27.452319+00:00",
+  "impact": "minor",
+  "incident_id": "aba7babd-b1af-42c8-913d-5441b705d48d",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-13T07:30:27.452319+00:00",
+  "started_at": "2026-12-13T07:24:52+00:00",
+  "status": "investigating",
+  "title": "Replit Experiencing Temporary Outage",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/aba7babd-b1af-42c8-913d-5441b705d48d"
+ },
+ {
   "body": "All models are healthy",
   "components": [
    "Model APIs"
@@ -7660,25 +7678,5 @@
   "title": "Delayed Costs Data in the Compliance API",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
- },
- {
-  "body": "We’re investigating an issue with Pull Requests where some attempts to merge are timing out.",
-  "components": [
-   "Pull Requests"
-  ],
-  "duration": "",
-  "headline": "🔴 GitHub has downed tools — and so, probably, have you",
-  "id": "github:1xzmt89vv61l:opened:investigating:major:2026-11-13T15:49:36.446000+00:00",
-  "impact": "major",
-  "incident_id": "1xzmt89vv61l",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-13T16:00:56.687658+00:00",
-  "started_at": "2026-11-13T15:47:12.282000+00:00",
-  "status": "investigating",
-  "title": "Incident with Pull Requests",
-  "transition": "opened",
-  "url": "https://stspg.io/qzj7qjdcr8jc"
  }
 ]
