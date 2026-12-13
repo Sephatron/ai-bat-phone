@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Replit sorted itself out after a while]]></title>
+<link>https://status.replit.com/incidents/aba7babd-b1af-42c8-913d-5441b705d48d</link>
+<guid isPermaLink='false'>replit:aba7babd-b1af-42c8-913d-5441b705d48d:resolved:resolved:minor:2026-12-13T07:45:26.796061+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 07:45:26 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Resolved: Replit Experiencing Temporary Outage</strong></p><p>Impact: minor · Status: resolved · Opened: Sun, 13 Dec 2026 07:37:03 +0000</p><p>[Resolved] Replit has now recovered from the earlier outage. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/aba7babd-b1af-42c8-913d-5441b705d48d">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Replit is having a wobble]]></title>
 <link>https://status.replit.com/incidents/aba7babd-b1af-42c8-913d-5441b705d48d</link>
 <guid isPermaLink='false'>replit:aba7babd-b1af-42c8-913d-5441b705d48d:opened:investigating:minor:2026-12-13T07:30:27.452319+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 26 Nov 2026 21:30:12 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>Paid plan upgrades not activating after checkout</strong></p><p>Impact: minor · Status: resolved · Opened: Thu, 26 Nov 2026 21:23:15 +0000</p><p>[Resolved] This is resolved. Everyone charged for a plan or upgrade between 17:05 and 20:30 UTC now has the plan they paid for, and new purchases are working normally. If your account still doesn't show the right plan, please contact support. Sorry for the trouble.</p><p><a href="https://status.replit.com/incidents/c946b2b7-f4eb-413f-8109-2e5f6b82b62c">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Replit thinks it's fixed and is watching nervously]]></title>
-<link>https://status.replit.com/incidents/c946b2b7-f4eb-413f-8109-2e5f6b82b62c</link>
-<guid isPermaLink='false'>replit:c946b2b7-f4eb-413f-8109-2e5f6b82b62c:progress:monitoring:minor:2026-11-26T20:45:11.475855+00:00</guid>
-<pubDate>Thu, 26 Nov 2026 20:45:11 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Paid plan upgrades not activating after checkout</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 26 Nov 2026 20:39:27 +0000</p><p>[Monitoring] The fix is live, and new plan purchases and upgrades are activating normally again. We're now applying the plan you paid for to anyone charged between 17:05 and 20:30 UTC. You don't need to do anything or buy again. We'll post another update once everyone affected has their plan.</p><p><a href="https://status.replit.com/incidents/c946b2b7-f4eb-413f-8109-2e5f6b82b62c">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
