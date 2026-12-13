@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI knows what it did",
+  "id": "openai:01M9RNR3B60NGC52DM88NQ673R:opened:identified:minor:2026-12-13T21:43:07+00:00",
+  "impact": "minor",
+  "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-13T21:45:26.428452+00:00",
+  "started_at": "2026-12-13T21:43:07+00:00",
+  "status": "identified",
+  "title": "Elevated error rates in ChatGPT, Codex",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Webhooks"
@@ -7662,23 +7680,5 @@
   "title": "Copilot experiencing degraded model availability for some GPT models",
   "transition": "opened",
   "url": "https://stspg.io/cppzsh0j19vy"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery. Delays in cost data are still expected.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI has applied a fix and is holding its breath",
-  "id": "openai:01M7ATRS6BMZ61E4JDHJGM79Y0:progress:monitoring:minor:2026-11-13T18:56:45+00:00",
-  "impact": "minor",
-  "incident_id": "01M7ATRS6BMZ61E4JDHJGM79Y0",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-13T19:00:56.632060+00:00",
-  "started_at": "2026-11-13T16:10:07+00:00",
-  "status": "monitoring",
-  "title": "Delayed Costs Data in the Compliance API",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
  }
 ]
