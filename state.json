@@ -4439,8 +4439,8 @@
   "github:3frb6d8ttxj6": {
    "impact": "minor",
    "last_seen_at": "2026-12-13T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-13T19:47:30.597000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-13T21:00:32.488000+00:00"
   },
   "github:3jr0nb7zjpbm": {
    "impact": "maintenance",

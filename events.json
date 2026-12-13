@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [
+   "Webhooks"
+  ],
+  "duration": "1h 47m",
+  "headline": "🟢 GitHub has stopped wobbling",
+  "id": "github:3frb6d8ttxj6:resolved:resolved:minor:2026-12-13T21:00:32.488000+00:00",
+  "impact": "minor",
+  "incident_id": "3frb6d8ttxj6",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-13T21:15:34.138466+00:00",
+  "started_at": "2026-12-13T19:13:26.110000+00:00",
+  "status": "resolved",
+  "title": "Incident with Webhooks",
+  "transition": "resolved",
+  "url": "https://stspg.io/33nzwkgs8tkx"
+ },
+ {
   "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
   "components": [
    "Webhooks"
@@ -7660,23 +7680,5 @@
   "title": "Delayed Costs Data in the Compliance API",
   "transition": "progress",
   "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "11 min",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M7B3C1X649TVBXJC301BEER2:resolved:resolved:minor:2026-11-13T18:51:37+00:00",
-  "impact": "minor",
-  "incident_id": "01M7B3C1X649TVBXJC301BEER2",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T19:00:56.632060+00:00",
-  "started_at": "2026-11-13T18:40:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7B3C1X649TVBXJC301BEER2"
  }
 ]
