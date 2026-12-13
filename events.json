@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating reports of degraded performance for Webhooks",
+  "components": [
+   "Webhooks"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from GitHub",
+  "id": "github:3frb6d8ttxj6:opened:investigating:minor:2026-12-13T19:13:26.304000+00:00",
+  "impact": "minor",
+  "incident_id": "3frb6d8ttxj6",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-13T19:15:27.191579+00:00",
+  "started_at": "2026-12-13T19:13:26.110000+00:00",
+  "status": "investigating",
+  "title": "Incident with Webhooks",
+  "transition": "opened",
+  "url": "https://stspg.io/33nzwkgs8tkx"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "52 min",
@@ -7656,25 +7676,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7B3C1X649TVBXJC301BEER2"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Pull Requests"
-  ],
-  "duration": "2h 42m",
-  "headline": "🟢 GitHub is back. Grass sufficiently touched.",
-  "id": "github:1xzmt89vv61l:resolved:resolved:major:2026-11-13T18:29:31.655000+00:00",
-  "impact": "major",
-  "incident_id": "1xzmt89vv61l",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-13T18:30:57.104039+00:00",
-  "started_at": "2026-11-13T15:47:12.282000+00:00",
-  "status": "resolved",
-  "title": "Incident with Pull Requests",
-  "transition": "resolved",
-  "url": "https://stspg.io/qzj7qjdcr8jc"
  }
 ]
