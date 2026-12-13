@@ -1,5 +1,25 @@
 [
  {
+  "body": "APAC-only Kimi K3 is affected, Kimi 3.1 is recovering",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🟠 Baseten is sulking, mildly",
+  "id": "baseten:m26vk1dmyncm:opened:investigating:minor:2026-12-13T04:57:22.870000+00:00",
+  "impact": "minor",
+  "incident_id": "m26vk1dmyncm",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-13T05:00:26.776360+00:00",
+  "started_at": "2026-12-13T04:57:22.680000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors and latency on multiple Model APIs",
+  "transition": "opened",
+  "url": "https://stspg.io/q7cxtfvq4zlc"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "20 min",
@@ -7662,23 +7682,5 @@
   "title": "Still watching 21 provider status pages",
   "transition": "alive",
   "url": "https://sephatron.github.io/ai-bat-phone"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "6 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 6 min",
-  "id": "fireworks:01M7AM6T4ZJ1YGHJ9F5S7PYVF3:resolved:resolved:minor:2026-11-13T14:21:54+00:00",
-  "impact": "minor",
-  "incident_id": "01M7AM6T4ZJ1YGHJ9F5S7PYVF3",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T14:30:57.968016+00:00",
-  "started_at": "2026-11-13T14:15:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7AM6T4ZJ1YGHJ9F5S7PYVF3"
  }
 ]
