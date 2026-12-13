@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/33nzwkgs8tkx</link>
+<guid isPermaLink='false'>github:3frb6d8ttxj6:progress:monitoring:minor:2026-12-13T19:30:35.117000+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 19:45:26 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Incident with Webhooks</strong></p><p>Impact: minor · Status: monitoring · Affects: Webhooks · Opened: Sun, 13 Dec 2026 19:13:26 +0000</p><p>The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/33nzwkgs8tkx">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from GitHub]]></title>
 <link>https://stspg.io/33nzwkgs8tkx</link>
 <guid isPermaLink='false'>github:3frb6d8ttxj6:opened:investigating:minor:2026-12-13T19:13:26.304000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 27 Nov 2026 11:00:26 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Degraded performance for Claude Fable 5.2</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Duration: 15 min · Opened: Fri, 27 Nov 2026 10:34:01 +0000</p><p>The issue affecting claude.ai has been resolved. Impact occurred from 02:20 PT / 10:20 UTC to 02:40 PT / 10:40 UTC.</p><p><a href="https://stspg.io/n4l14k7m49zw">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Claude is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/n4l14k7m49zw</link>
-<guid isPermaLink='false'>anthropic:0x1yvzkfmmxj:opened:monitoring:major:2026-11-27T10:40:12.587000+00:00</guid>
-<pubDate>Fri, 27 Nov 2026 10:45:27 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Degraded performance for Claude Fable 5.2</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Fri, 27 Nov 2026 10:34:01 +0000</p><p>A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.</p><p><a href="https://stspg.io/n4l14k7m49zw">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

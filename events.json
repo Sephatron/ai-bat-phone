@@ -1,5 +1,25 @@
 [
  {
+  "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
+  "components": [
+   "Webhooks"
+  ],
+  "duration": "",
+  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
+  "id": "github:3frb6d8ttxj6:progress:monitoring:minor:2026-12-13T19:30:35.117000+00:00",
+  "impact": "minor",
+  "incident_id": "3frb6d8ttxj6",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-13T19:45:26.164065+00:00",
+  "started_at": "2026-12-13T19:13:26.110000+00:00",
+  "status": "monitoring",
+  "title": "Incident with Webhooks",
+  "transition": "progress",
+  "url": "https://stspg.io/33nzwkgs8tkx"
+ },
+ {
   "body": "We are investigating reports of degraded performance for Webhooks",
   "components": [
    "Webhooks"
@@ -7657,24 +7677,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7B3C1X649TVBXJC301BEER2"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Fireworks AI",
-  "id": "fireworks:01M7B3C1X649TVBXJC301BEER2:opened:investigating:minor:2026-11-13T18:40:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M7B3C1X649TVBXJC301BEER2",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-13T18:45:56.289916+00:00",
-  "started_at": "2026-11-13T18:40:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7B3C1X649TVBXJC301BEER2"
  }
 ]
