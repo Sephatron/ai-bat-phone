@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01M9R0ZZHM8WPC8BY69KY4T7A3:opened:investigating:minor:2026-12-13T15:40:26+00:00",
+  "impact": "minor",
+  "incident_id": "01M9R0ZZHM8WPC8BY69KY4T7A3",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-13T15:45:25.817847+00:00",
+  "started_at": "2026-12-13T15:40:26+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9R0ZZHM8WPC8BY69KY4T7A3"
+ },
+ {
   "body": "[Resolved] Replit has now recovered from the earlier outage. Impacted: Replit Agent",
   "components": [],
   "duration": "",
@@ -7660,23 +7678,5 @@
   "title": "Incident with Pull Requests",
   "transition": "progress",
   "url": "https://stspg.io/qzj7qjdcr8jc"
- },
- {
-  "body": "We’re seeing signs of recovery for the Microsoft 365 connector and are continuing to monitor the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
-  "id": "openai:01M78GAT3AK9P9W8Z230KHFVE8:progress:monitoring:minor:2026-11-13T16:20:45+00:00",
-  "impact": "minor",
-  "incident_id": "01M78GAT3AK9P9W8Z230KHFVE8",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-13T16:31:02.708503+00:00",
-  "started_at": "2026-11-12T18:29:14+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M78GAT3AK9P9W8Z230KHFVE8"
  }
 ]

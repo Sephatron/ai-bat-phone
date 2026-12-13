@@ -4310,6 +4310,12 @@
    "status": "resolved",
    "updated_at": "2026-12-12T16:43:23+00:00"
   },
+  "fireworks:01M9R0ZZHM8WPC8BY69KY4T7A3": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-13T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-13T15:40:26+00:00"
+  },
   "github:07jlls0lbzmr": {
    "impact": "critical",
    "last_seen_at": "2026-12-13T00:00:00+00:00",

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
+<link>https://status.fireworks.ai/incidents/01M9R0ZZHM8WPC8BY69KY4T7A3</link>
+<guid isPermaLink='false'>fireworks:01M9R0ZZHM8WPC8BY69KY4T7A3:opened:investigating:minor:2026-12-13T15:40:26+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 15:45:25 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: investigating · Opened: Sun, 13 Dec 2026 15:40:26 +0000</p><p>We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M9R0ZZHM8WPC8BY69KY4T7A3">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Replit sorted itself out after a while]]></title>
 <link>https://status.replit.com/incidents/aba7babd-b1af-42c8-913d-5441b705d48d</link>
 <guid isPermaLink='false'>replit:aba7babd-b1af-42c8-913d-5441b705d48d:resolved:resolved:minor:2026-12-13T07:45:26.796061+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 27 Nov 2026 01:45:12 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 27 Nov 2026 01:43:28 +0000</p><p>We are seeing impacted performance for DeepSeek V4.1 Flash 1017. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M8DAQZ9JGR6S867XWPMAYQ4T">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Replit has stopped wobbling]]></title>
-<link>https://status.replit.com/incidents/c946b2b7-f4eb-413f-8109-2e5f6b82b62c</link>
-<guid isPermaLink='false'>replit:c946b2b7-f4eb-413f-8109-2e5f6b82b62c:resolved:resolved:minor:2026-11-26T21:30:12.768927+00:00</guid>
-<pubDate>Thu, 26 Nov 2026 21:30:12 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Paid plan upgrades not activating after checkout</strong></p><p>Impact: minor · Status: resolved · Opened: Thu, 26 Nov 2026 21:23:15 +0000</p><p>[Resolved] This is resolved. Everyone charged for a plan or upgrade between 17:05 and 20:30 UTC now has the plan they paid for, and new purchases are working normally. If your account still doesn't show the right plan, please contact support. Sorry for the trouble.</p><p><a href="https://status.replit.com/incidents/c946b2b7-f4eb-413f-8109-2e5f6b82b62c">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
