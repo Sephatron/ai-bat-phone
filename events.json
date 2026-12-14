@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved as of 22:58 UTC. Grok Bot messages are getting replies normally again.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "32 min",
+  "headline": "🟢 Cursor is fine again",
+  "id": "cursor:ps_c6afe82ed042fc17:resolved:resolved:minor:2026-12-14T23:36:04+00:00",
+  "impact": "minor",
+  "incident_id": "ps_c6afe82ed042fc17",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-14T23:45:32.708216+00:00",
+  "started_at": "2026-12-14T23:03:56+00:00",
+  "status": "resolved",
+  "title": "Some Grok Bot messages not getting a reply",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c6afe82ed042fc17"
+ },
+ {
   "body": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
   "components": [],
   "duration": "",
@@ -7650,26 +7670,6 @@
   "status": "monitoring",
   "title": "Elevated errors for multiple models on Model APIs",
   "transition": "progress",
-  "url": "https://stspg.io/704gwk5n8w86"
- },
- {
-  "body": "We are seeing elevated errors on GLM 5.3 and DeepSeek V4.1 Flash",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "🟠 Baseten is sulking, mildly",
-  "id": "baseten:yg5tzf98mpyf:opened:investigating:minor:2026-11-14T06:22:15.895000+00:00",
-  "impact": "minor",
-  "incident_id": "yg5tzf98mpyf",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-14T06:30:56.066490+00:00",
-  "started_at": "2026-11-14T06:22:15.759000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors for multiple models on Model APIs",
-  "transition": "opened",
   "url": "https://stspg.io/704gwk5n8w86"
  }
 ]
