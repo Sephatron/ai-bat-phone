@@ -1,5 +1,25 @@
 [
  {
+  "body": "We're investigating an issue where some Grok Bot messages hang and never get a reply. Our team is actively working on a fix, and we'll share an update as soon as we have more information.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Cursor",
+  "id": "cursor:ps_c6afe82ed042fc17:opened:investigating:minor:2026-12-14T23:03:56+00:00",
+  "impact": "minor",
+  "incident_id": "ps_c6afe82ed042fc17",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-14T23:15:31.508101+00:00",
+  "started_at": "2026-12-14T23:03:56+00:00",
+  "status": "investigating",
+  "title": "Some Grok Bot messages not getting a reply",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_c6afe82ed042fc17"
+ },
+ {
   "body": "Performance for DeepSeek V4.1 Flash 1017 Flex has recovered",
   "components": [],
   "duration": "1h 12m",
@@ -7651,25 +7671,5 @@
   "title": "Elevated errors with ChatGPT billing and Ads billing",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962"
- },
- {
-  "body": "The issue affecting purchases and plan changes on claude.ai has been resolved, and delayed plan changes and payments have now been applied. Impact occurred from 18:34 PT on November 13 / 02:34 UTC on November 14 to 20:03 PT on November 13 / 04:03 UTC on November 14.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "1h 28m",
-  "headline": "🟢 Claude is upright again. That took 1h 28m.",
-  "id": "anthropic:qrpz8k79qm7x:resolved:resolved:major:2026-11-14T04:23:05.216000+00:00",
-  "impact": "major",
-  "incident_id": "qrpz8k79qm7x",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-14T04:30:56.291466+00:00",
-  "started_at": "2026-11-14T02:54:33.303000+00:00",
-  "status": "resolved",
-  "title": "Elevated purchasing errors on claude.ai",
-  "transition": "resolved",
-  "url": "https://stspg.io/qqf00d9r7pm4"
  }
 ]

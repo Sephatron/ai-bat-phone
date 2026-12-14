@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Minor grumbles from Cursor]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_c6afe82ed042fc17</link>
+<guid isPermaLink='false'>cursor:ps_c6afe82ed042fc17:opened:investigating:minor:2026-12-14T23:03:56+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 23:15:31 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Some Grok Bot messages not getting a reply</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Bot · Opened: Mon, 14 Dec 2026 23:03:56 +0000</p><p>We're investigating an issue where some Grok Bot messages hang and never get a reply. Our team is actively working on a fix, and we'll share an update as soon as we have more information.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_c6afe82ed042fc17">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P</link>
 <guid isPermaLink='false'>fireworks:01M9V1ZM31EXKG9324N7RGW87P:resolved:resolved:minor:2026-12-14T21:08:25+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sun, 29 Nov 2026 03:45:44 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Sun, 29 Nov 2026 03:22:08 +0000</p><p>The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/16fzv2z31r0q">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is a bit under the weather]]></title>
-<link>https://stspg.io/16fzv2z31r0q</link>
-<guid isPermaLink='false'>github:0fj57jwq889s:opened:investigating:minor:2026-11-29T03:24:36.830000+00:00</guid>
-<pubDate>Sun, 29 Nov 2026 03:30:46 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Sun, 29 Nov 2026 03:22:08 +0000</p><p>We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.</p><p><a href="https://stspg.io/16fzv2z31r0q">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
