@@ -7097,8 +7097,8 @@
   "openai:01M9RNR3B60NGC52DM88NQ673R": {
    "impact": "minor",
    "last_seen_at": "2026-12-14T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-14T14:21:27+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-14T14:31:39+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",

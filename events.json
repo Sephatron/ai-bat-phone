@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M9RNR3B60NGC52DM88NQ673R:progress:monitoring:minor:2026-12-14T14:31:39+00:00",
+  "impact": "minor",
+  "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-14T14:45:26.040259+00:00",
+  "started_at": "2026-12-13T21:43:07+00:00",
+  "status": "monitoring",
+  "title": "Elevated error rates in ChatGPT, Codex",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+ },
+ {
   "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
   "components": [],
   "duration": "",
@@ -7655,26 +7673,5 @@
   "title": "Elevated errors affecting the Microsoft 365 connector",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M78GAT3AK9P9W8Z230KHFVE8"
- },
- {
-  "body": "This incident has been resolved. From 08:03 PT / 16:03 UTC on November 12 to 08:40 PT / 16:40 UTC on November 13, mail, calendar and search tools in the Microsoft 365 connector and Claude for Outlook returned errors for many requests because of a Microsoft 365 service incident. Microsoft is still completing its recovery, so you may see occasional errors or delays.",
-  "components": [
-   "claude.ai",
-   "Claude Cowork"
-  ],
-  "duration": "1d 3h",
-  "headline": "🟢 Claude is fixed. You may resume being productive.",
-  "id": "anthropic:sqn3fg1l96dl:resolved:resolved:major:2026-11-13T21:49:44.052000+00:00",
-  "impact": "major",
-  "incident_id": "sqn3fg1l96dl",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-13T22:00:57.227541+00:00",
-  "started_at": "2026-11-12T17:52:44.926000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "resolved",
-  "url": "https://stspg.io/m0rbx38nmy1c"
  }
 ]
