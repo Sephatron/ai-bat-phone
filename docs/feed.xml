@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor sorted itself out after 54 min]]></title>
+<link>https://status.x.ai/history?incident=third-party-models%2Fps_4ef1c61bf31169f0</link>
+<guid isPermaLink='false'>cursor:ps_4ef1c61bf31169f0:resolved:resolved:minor:2026-12-14T18:26:51+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 18:30:36 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated errors on GPT models</strong></p><p>Impact: minor · Status: resolved · Affects: Third-party Model Providers · Duration: 54 min · Opened: Mon, 14 Dec 2026 17:31:57 +0000</p><p>This incident has been resolved and GPT models are operating normally.</p><p><a href="https://status.x.ai/history?incident=third-party-models%2Fps_4ef1c61bf31169f0">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Cursor has applied a fix and is holding its breath]]></title>
 <link>https://status.x.ai/history?incident=third-party-models%2Fps_4ef1c61bf31169f0</link>
 <guid isPermaLink='false'>cursor:ps_4ef1c61bf31169f0:progress:monitoring:minor:2026-12-14T18:14:20+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 28 Nov 2026 00:00:21 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 27 Nov 2026 23:59:28 +0000</p><p>We are seeing impacted performance for GLM 5.3. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M8FQ67QZ6TGHGH3X37HTZ5YZ">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/ffdq2qfv8frk</link>
-<guid isPermaLink='false'>anthropic:3vbyqgnswwxq:progress:monitoring:major:2026-11-27T19:48:22.177000+00:00</guid>
-<pubDate>Fri, 27 Nov 2026 20:00:22 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Claude for Microsoft 365 add-in missing for some users</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai · Opened: Tue, 24 Nov 2026 00:10:40 +0000</p><p>Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com, where Claude remains available for many users. We will provide another update as soon as possible.</p><p><a href="https://stspg.io/ffdq2qfv8frk">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
