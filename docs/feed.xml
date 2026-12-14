@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P</link>
+<guid isPermaLink='false'>fireworks:01M9V1ZM31EXKG9324N7RGW87P:resolved:resolved:minor:2026-12-14T21:08:25+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 21:15:28 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 12m · Opened: Mon, 14 Dec 2026 19:55:26 +0000</p><p>Performance for DeepSeek V4.1 Flash 1017 Flex has recovered</p><p><a href="https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is sulking, mildly]]></title>
 <link>https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P</link>
 <guid isPermaLink='false'>fireworks:01M9V1ZM31EXKG9324N7RGW87P:opened:investigating:minor:2026-12-14T19:55:26+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sun, 29 Nov 2026 03:30:46 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Sun, 29 Nov 2026 03:22:08 +0000</p><p>We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.</p><p><a href="https://stspg.io/16fzv2z31r0q">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
-<link>https://status.fireworks.ai/incidents/01M8FQ67QZ6TGHGH3X37HTZ5YZ</link>
-<guid isPermaLink='false'>fireworks:01M8FQ67QZ6TGHGH3X37HTZ5YZ:resolved:resolved:minor:2026-11-28T00:06:21+00:00</guid>
-<pubDate>Sat, 28 Nov 2026 00:15:20 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: resolved · Duration: 6 min · Opened: Fri, 27 Nov 2026 23:59:28 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M8FQ67QZ6TGHGH3X37HTZ5YZ">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

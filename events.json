@@ -1,5 +1,23 @@
 [
  {
+  "body": "Performance for DeepSeek V4.1 Flash 1017 Flex has recovered",
+  "components": [],
+  "duration": "1h 12m",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01M9V1ZM31EXKG9324N7RGW87P:resolved:resolved:minor:2026-12-14T21:08:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M9V1ZM31EXKG9324N7RGW87P",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-14T21:15:28.058678+00:00",
+  "started_at": "2026-12-14T19:55:26+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P"
+ },
+ {
   "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7653,23 +7671,5 @@
   "title": "Elevated purchasing errors on claude.ai",
   "transition": "resolved",
   "url": "https://stspg.io/qqf00d9r7pm4"
- },
- {
-  "body": "We are monitoring recovery from errors affecting ChatGPT billing, including checkout, and Ads invoice retrieval.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI has applied a fix and is holding its breath",
-  "id": "openai:01M7C40W0N5MZHNW0YM09QV962:opened:monitoring:none:2026-11-14T04:11:04+00:00",
-  "impact": "none",
-  "incident_id": "01M7C40W0N5MZHNW0YM09QV962",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-14T04:15:57.349623+00:00",
-  "started_at": "2026-11-14T04:11:04+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors with ChatGPT billing and Ads billing",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962"
  }
 ]
