@@ -6,7 +6,7 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Mon, 14 Dec 2026 19:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 20:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
@@ -968,14 +968,6 @@
 <pubDate>Sat, 14 Nov 2026 04:30:56 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated purchasing errors on claude.ai</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 1h 28m · Opened: Sat, 14 Nov 2026 02:54:33 +0000</p><p>The issue affecting purchases and plan changes on claude.ai has been resolved, and delayed plan changes and payments have now been applied. Impact occurred from 18:34 PT on November 13 / 02:34 UTC on November 14 to 20:03 PT on November 13 / 04:03 UTC on November 14.</p><p><a href="https://stspg.io/qqf00d9r7pm4">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Moonshot AI (Kimi) lives. Pick your tools back up.]]></title>
-<link>https://stspg.io/5lfkxvfvbsbt</link>
-<guid isPermaLink='false'>moonshot:3svbm7fd9jdf:resolved:resolved:critical:2026-11-14T03:12:18.346000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 03:15:56 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>短信登录异常</strong></p><p>Impact: critical · Status: resolved · Affects: Sign In / Sign Up · Duration: 45 min · Opened: Sat, 14 Nov 2026 02:27:18 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/5lfkxvfvbsbt">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
