@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from OpenAI",
+  "id": "openai:01M9VE1PE09RNXST33PT0ZTXPT:opened:investigating:minor:2026-12-14T23:26:17+00:00",
+  "impact": "minor",
+  "incident_id": "01M9VE1PE09RNXST33PT0ZTXPT",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-14T23:30:25.908505+00:00",
+  "started_at": "2026-12-14T23:26:17+00:00",
+  "status": "investigating",
+  "title": "Delays opening and sharing files in ChatGPT",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
+ },
+ {
   "body": "We're investigating an issue where some Grok Bot messages hang and never get a reply. Our team is actively working on a fix, and we'll share an update as soon as we have more information.",
   "components": [
    "Grok Bot"
@@ -7653,23 +7671,5 @@
   "title": "Elevated errors for multiple models on Model APIs",
   "transition": "opened",
   "url": "https://stspg.io/704gwk5n8w86"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "1h 16m",
-  "headline": "🟢 OpenAI has stopped wobbling",
-  "id": "openai:01M7C40W0N5MZHNW0YM09QV962:resolved:resolved:none:2026-11-14T05:27:53+00:00",
-  "impact": "none",
-  "incident_id": "01M7C40W0N5MZHNW0YM09QV962",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-14T05:31:03.148965+00:00",
-  "started_at": "2026-11-14T04:11:04+00:00",
-  "status": "resolved",
-  "title": "Elevated errors with ChatGPT billing and Ads billing",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962"
  }
 ]
