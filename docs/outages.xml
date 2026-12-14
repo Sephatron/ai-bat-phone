@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI is fine again]]></title>
+<link>https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R</link>
+<guid isPermaLink='false'>openai:01M9RNR3B60NGC52DM88NQ673R:resolved:resolved:minor:2026-12-14T17:27:34+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 17:30:27 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated error rates in ChatGPT, Codex</strong></p><p>Impact: minor · Status: resolved · Duration: 19h 44m · Opened: Sun, 13 Dec 2026 21:43:07 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R</link>
 <guid isPermaLink='false'>openai:01M9RNR3B60NGC52DM88NQ673R:progress:monitoring:minor:2026-12-14T14:31:39+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 27 Nov 2026 18:30:21 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Studio previews not loading for some projects</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 27 Nov 2026 17:57:09 +0000</p><p>Studio projects should be operational again.</p><p><a href="https://status.elevenlabs.io/incidents/01M8F2ETSTNCEWC0KD2H3JJ3XC">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 ElevenLabs is having a wobble]]></title>
-<link>https://status.elevenlabs.io/incidents/01M8F2ETSTNCEWC0KD2H3JJ3XC</link>
-<guid isPermaLink='false'>elevenlabs:01M8F2ETSTNCEWC0KD2H3JJ3XC:opened:investigating:minor:2026-11-27T17:57:09+00:00</guid>
-<pubDate>Fri, 27 Nov 2026 18:00:20 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Studio previews not loading for some projects</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 27 Nov 2026 17:57:09 +0000</p><p>Some Studio project previews are not loading. We are investigating the issue.</p><p><a href="https://status.elevenlabs.io/incidents/01M8F2ETSTNCEWC0KD2H3JJ3XC">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

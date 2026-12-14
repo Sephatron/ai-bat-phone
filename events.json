@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "19h 44m",
+  "headline": "🟢 OpenAI is fine again",
+  "id": "openai:01M9RNR3B60NGC52DM88NQ673R:resolved:resolved:minor:2026-12-14T17:27:34+00:00",
+  "impact": "minor",
+  "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-14T17:30:27.384802+00:00",
+  "started_at": "2026-12-13T21:43:07+00:00",
+  "status": "resolved",
+  "title": "Elevated error rates in ChatGPT, Codex",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7655,23 +7673,5 @@
   "title": "短信登录异常",
   "transition": "opened",
   "url": "https://stspg.io/5lfkxvfvbsbt"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "1d 5h",
-  "headline": "🟢 OpenAI is fine again",
-  "id": "openai:01M78GAT3AK9P9W8Z230KHFVE8:resolved:resolved:minor:2026-11-14T00:18:13+00:00",
-  "impact": "minor",
-  "incident_id": "01M78GAT3AK9P9W8Z230KHFVE8",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-14T00:30:56.771365+00:00",
-  "started_at": "2026-11-12T18:29:14+00:00",
-  "status": "resolved",
-  "title": "Elevated errors affecting the Microsoft 365 connector",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M78GAT3AK9P9W8Z230KHFVE8"
  }
 ]
