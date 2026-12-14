@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 OpenAI has found the culprit]]></title>
+<link>https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R</link>
+<guid isPermaLink='false'>openai:01M9RNR3B60NGC52DM88NQ673R:progress:identified:minor:2026-12-14T14:21:27+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 14:30:27 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated error rates in ChatGPT, Codex</strong></p><p>Impact: minor · Status: identified · Opened: Sun, 13 Dec 2026 21:43:07 +0000</p><p>We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R</link>
 <guid isPermaLink='false'>openai:01M9RNR3B60NGC52DM88NQ673R:progress:monitoring:minor:2026-12-13T21:56:13+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 27 Nov 2026 16:45:21 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Elevated errors affecting chat and agent requests</strong></p><p>Impact: critical · Status: resolved · Affects: Grok Build and Cursor: Automations, Grok Build and Cursor: Cloud Agents, IDE · Duration: 32 min · Opened: Fri, 27 Nov 2026 15:57:55 +0000</p><p>This incident has been resolved. Error rates affecting chat and agent requests have returned to normal operation.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_502521fc26eb22b9">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Cursor has applied a fix and is holding its breath]]></title>
-<link>https://status.x.ai/history?incident=automations%2Fps_502521fc26eb22b9</link>
-<guid isPermaLink='false'>cursor:ps_502521fc26eb22b9:progress:monitoring:critical:2026-11-27T16:25:23+00:00</guid>
-<pubDate>Fri, 27 Nov 2026 16:30:21 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Elevated errors affecting chat and agent requests</strong></p><p>Impact: critical · Status: monitoring · Affects: Grok Build and Cursor: Automations, Grok Build and Cursor: Cloud Agents, IDE · Opened: Fri, 27 Nov 2026 15:57:55 +0000</p><p>We have implemented a fix and are seeing recovery across chat and agent requests. We are closely monitoring the service to ensure full stability.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_502521fc26eb22b9">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

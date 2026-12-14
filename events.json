@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has found the culprit",
+  "id": "openai:01M9RNR3B60NGC52DM88NQ673R:progress:identified:minor:2026-12-14T14:21:27+00:00",
+  "impact": "minor",
+  "incident_id": "01M9RNR3B60NGC52DM88NQ673R",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-14T14:30:27.995010+00:00",
+  "started_at": "2026-12-13T21:43:07+00:00",
+  "status": "identified",
+  "title": "Elevated error rates in ChatGPT, Codex",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7658,25 +7676,5 @@
   "title": "Elevated errors affecting the Microsoft 365 connector",
   "transition": "resolved",
   "url": "https://stspg.io/m0rbx38nmy1c"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "1h 14m",
-  "headline": "🟢 GitHub sorted itself out after 1h 14m",
-  "id": "github:51drrqvsv66g:resolved:resolved:minor:2026-11-13T21:27:59.054000+00:00",
-  "impact": "minor",
-  "incident_id": "51drrqvsv66g",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-13T21:30:56.325655+00:00",
-  "started_at": "2026-11-13T20:13:51.316000+00:00",
-  "status": "resolved",
-  "title": "Copilot experiencing degraded model availability for some GPT models",
-  "transition": "resolved",
-  "url": "https://stspg.io/cppzsh0j19vy"
  }
 ]
