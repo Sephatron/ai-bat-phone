@@ -1,5 +1,25 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring for service restoration.",
+  "components": [
+   "Third-party Model Providers"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor has applied a fix and is holding its breath",
+  "id": "cursor:ps_4ef1c61bf31169f0:progress:monitoring:minor:2026-12-14T18:14:20+00:00",
+  "impact": "minor",
+  "incident_id": "ps_4ef1c61bf31169f0",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-14T18:15:28.239305+00:00",
+  "started_at": "2026-12-14T17:31:57+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors on GPT models",
+  "transition": "progress",
+  "url": "https://status.x.ai/history?incident=third-party-models%2Fps_4ef1c61bf31169f0"
+ },
+ {
   "body": "We are investigating a service degradation affecting OpenAI GPT models.",
   "components": [
    "Third-party Model Providers"
@@ -7652,26 +7672,6 @@
   "status": "monitoring",
   "title": "Elevated purchasing errors on claude.ai",
   "transition": "progress",
-  "url": "https://stspg.io/qqf00d9r7pm4"
- },
- {
-  "body": "We are investigating elevated errors affecting purchases, plan upgrades and cancellations on claude.ai. Core functionality is not affected. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🔴 Tools down: Claude is broken",
-  "id": "anthropic:qrpz8k79qm7x:opened:investigating:major:2026-11-14T02:54:33.499000+00:00",
-  "impact": "major",
-  "incident_id": "qrpz8k79qm7x",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-14T03:01:00.272635+00:00",
-  "started_at": "2026-11-14T02:54:33.303000+00:00",
-  "status": "investigating",
-  "title": "Elevated purchasing errors on claude.ai",
-  "transition": "opened",
   "url": "https://stspg.io/qqf00d9r7pm4"
  }
 ]
