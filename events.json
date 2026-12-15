@@ -1,5 +1,26 @@
 [
  {
+  "body": "Notifications, setup for multi-factor authentication (MFA), MFA recovery codes, and account deletions remain recovered. We are working to notify a subset of affected customers and resend missing notifications.",
+  "components": [
+   "Dashboard",
+   "API"
+  ],
+  "duration": "2h 10m",
+  "headline": "🟢 Vercel is back. Grass sufficiently touched.",
+  "id": "vercel:k7gbhq72cbbr:resolved:resolved:major:2026-12-15T19:30:15.582000+00:00",
+  "impact": "major",
+  "incident_id": "k7gbhq72cbbr",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-15T19:30:25.232338+00:00",
+  "started_at": "2026-12-15T17:20:04.314000+00:00",
+  "status": "resolved",
+  "title": "Errors sending notifications",
+  "transition": "resolved",
+  "url": "https://stspg.io/zmk08z76blrl"
+ },
+ {
   "body": "A fix has been implemented and new notifications are being sent out. We are investigating the status of notifications that were attempted during the impacted period, and we will share more details when they are available.",
   "components": [
    "Dashboard",
@@ -7653,23 +7674,5 @@
   "title": "Delayed Costs Data in the Compliance API",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "17 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M7GCB4X2WB830VJJRXH427BH:resolved:resolved:minor:2026-11-15T20:10:45+00:00",
-  "impact": "minor",
-  "incident_id": "01M7GCB4X2WB830VJJRXH427BH",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-15T20:15:18.168906+00:00",
-  "started_at": "2026-11-15T19:53:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7GCB4X2WB830VJJRXH427BH"
  }
 ]
