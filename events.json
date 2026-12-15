@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re continuing to work on the mitigation. Thank you for your patience.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has found the culprit",
+  "id": "openai:01M9WHGEF3X6GW7EP189WBZ7A3:progress:identified:minor:2026-12-15T10:22:53+00:00",
+  "impact": "minor",
+  "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T10:30:27.875241+00:00",
+  "started_at": "2026-12-15T09:46:00+00:00",
+  "status": "identified",
+  "title": "Elevated errors with Responses API background mode",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+ },
+ {
   "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
   "components": [],
   "duration": "",
@@ -7648,26 +7666,6 @@
   "status": "resolved",
   "title": "Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高",
   "transition": "resolved",
-  "url": "https://stspg.io/088mb9dqz4g7"
- },
- {
-  "body": "K2.7 Code Highspeed 部分请求的 TTFT 延迟可能升高",
-  "components": [
-   "K2.7 Code Highspeed"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) has downed tools — and so, probably, have you",
-  "id": "moonshot:d0kxxdm3ktq2:opened:investigating:critical:2026-11-14T15:43:44.914000+00:00",
-  "impact": "critical",
-  "incident_id": "d0kxxdm3ktq2",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-14T15:45:56.959137+00:00",
-  "started_at": "2026-11-14T15:43:44.820000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高",
-  "transition": "opened",
   "url": "https://stspg.io/088mb9dqz4g7"
  }
 ]
