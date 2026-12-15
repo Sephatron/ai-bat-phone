@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 DeepSeek has a limp, not a break]]></title>
+<link>https://status.deepseek.com/incidents/7388215969500</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7388215969500:opened:investigating:minor:2026-12-15T11:15:26.387591+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 11:15:26 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>DeepSeek API 部分中断（DeepSeek API Partially Unavailable）</strong></p><p>Impact: minor · Status: investigating · Affects: DeepSeek V4 Pro API服务(API Service) · Opened: Tue, 15 Dec 2026 11:10:13 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: DeepSeek V4 Pro API服务(API Service)</p><p><a href="https://status.deepseek.com/incidents/7388215969500">DeepSeek status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3</link>
 <guid isPermaLink='false'>openai:01M9WHGEF3X6GW7EP189WBZ7A3:progress:monitoring:minor:2026-12-15T10:52:01+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 05:45:11 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Errors viewing API usage</strong></p><p>Impact: unclassified · Status: investigating · Opened: Tue, 01 Dec 2026 05:34:13 +0000</p><p>We’ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we’ve seen no evidence of impact to model requests or ChatGPT usage reporting. We’re continuing to investigate.</p><p><a href="https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI is back. Grass sufficiently touched.]]></title>
-<link>https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ</link>
-<guid isPermaLink='false'>openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ:resolved:resolved:major:2026-11-30T21:37:34+00:00</guid>
-<pubDate>Mon, 30 Nov 2026 21:45:11 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors in ChatGPT</strong></p><p>Impact: major · Status: resolved · Duration: 51 min · Opened: Mon, 30 Nov 2026 20:45:58 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
