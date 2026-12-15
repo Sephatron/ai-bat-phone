@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01M9WHGEF3X6GW7EP189WBZ7A3:progress:monitoring:minor:2026-12-15T10:52:01+00:00",
+  "impact": "minor",
+  "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T11:00:28.320326+00:00",
+  "started_at": "2026-12-15T09:46:00+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with Responses API background mode",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+ },
+ {
   "body": "We’re continuing to work on the mitigation. Thank you for your patience.",
   "components": [],
   "duration": "",
@@ -7647,25 +7665,5 @@
   "title": "DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）",
   "transition": "opened",
   "url": "https://status.deepseek.com/incidents/7252143961119"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K2.7 Code Highspeed"
-  ],
-  "duration": "5 min",
-  "headline": "🟢 Moonshot AI (Kimi) is back. Grass sufficiently touched.",
-  "id": "moonshot:d0kxxdm3ktq2:resolved:resolved:critical:2026-11-14T15:48:45.960000+00:00",
-  "impact": "critical",
-  "incident_id": "d0kxxdm3ktq2",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-14T16:00:59.034398+00:00",
-  "started_at": "2026-11-14T15:43:44.820000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高",
-  "transition": "resolved",
-  "url": "https://stspg.io/088mb9dqz4g7"
  }
 ]
