@@ -1,5 +1,41 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "54 min",
+  "headline": "🟢 OpenAI is fine again",
+  "id": "openai:01M9VJT5YX934SDTK57YZT3N62:resolved:resolved:minor:2026-12-15T01:43:59+00:00",
+  "impact": "minor",
+  "incident_id": "01M9VJT5YX934SDTK57YZT3N62",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T01:45:27.136370+00:00",
+  "started_at": "2026-12-15T00:49:33+00:00",
+  "status": "resolved",
+  "title": "Elevated error rates across ChatGPT, Codex",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62"
+ },
+ {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI has applied a fix and is holding its breath",
+  "id": "openai:01M9VE1PE09RNXST33PT0ZTXPT:progress:monitoring:minor:2026-12-15T01:35:11+00:00",
+  "impact": "minor",
+  "incident_id": "01M9VE1PE09RNXST33PT0ZTXPT",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T01:45:27.136370+00:00",
+  "started_at": "2026-12-14T23:26:17+00:00",
+  "status": "monitoring",
+  "title": "Delays opening and sharing files in ChatGPT",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
+ },
+ {
   "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
   "components": [],
   "duration": "",
@@ -7629,45 +7665,5 @@
   "title": "Service Degradation for GLM 5.3",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7D197EJ3DD07TJK7W0XJ9T4"
- },
- {
-  "body": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is mainly affecting new accounts. New users can sign up with Google or email instead. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude is out. Go and look at a tree.",
-  "id": "anthropic:ct4c2pwf2xpj:opened:investigating:major:2026-11-14T07:11:36.220000+00:00",
-  "impact": "major",
-  "incident_id": "ct4c2pwf2xpj",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-14T07:15:56.970859+00:00",
-  "started_at": "2026-11-14T07:11:36.111000+00:00",
-  "status": "investigating",
-  "title": "Some users unable to sign up with Apple on the Claude iOS app",
-  "transition": "opened",
-  "url": "https://stspg.io/4858wf40dx89"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "36 min",
-  "headline": "🟢 Baseten is fine again",
-  "id": "baseten:yg5tzf98mpyf:resolved:resolved:minor:2026-11-14T06:58:20.617000+00:00",
-  "impact": "minor",
-  "incident_id": "yg5tzf98mpyf",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-14T07:00:56.383744+00:00",
-  "started_at": "2026-11-14T06:22:15.759000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for multiple models on Model APIs",
-  "transition": "resolved",
-  "url": "https://stspg.io/704gwk5n8w86"
  }
 ]

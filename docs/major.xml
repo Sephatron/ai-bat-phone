@@ -953,13 +953,5 @@
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高</strong></p><p>Impact: critical · Status: investigating · Affects: K2.7 Code Highspeed · Opened: Sat, 14 Nov 2026 15:43:44 +0000</p><p>K2.7 Code Highspeed 部分请求的 TTFT 延迟可能升高</p><p><a href="https://stspg.io/088mb9dqz4g7">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🔴 Claude is out. Go and look at a tree.]]></title>
-<link>https://stspg.io/4858wf40dx89</link>
-<guid isPermaLink='false'>anthropic:ct4c2pwf2xpj:opened:investigating:major:2026-11-14T07:11:36.220000+00:00</guid>
-<pubDate>Sat, 14 Nov 2026 07:15:56 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to sign up with Apple on the Claude iOS app</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Sat, 14 Nov 2026 07:11:36 +0000</p><p>We are investigating an issue with Sign in with Apple on the Claude iOS app, which is mainly affecting new accounts. New users can sign up with Google or email instead. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/4858wf40dx89">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
