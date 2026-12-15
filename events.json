@@ -1,5 +1,23 @@
 [
  {
+  "body": "Serverless sampling is experiencing availability issues for some models. We are working to restore service.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Fireworks AI",
+  "id": "fireworks:01M9XYKP73MJ0H3YDHF2TW6VVD:opened:investigating:none:2026-12-15T22:56:23+00:00",
+  "impact": "none",
+  "incident_id": "01M9XYKP73MJ0H3YDHF2TW6VVD",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-15T23:00:28.536190+00:00",
+  "started_at": "2026-12-15T22:54:12+00:00",
+  "status": "investigating",
+  "title": "Serverless sampling availability issues",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01M9XYKP73MJ0H3YDHF2TW6VVD"
+ },
+ {
   "body": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
   "components": [],
   "duration": "",
@@ -7650,29 +7668,6 @@
   "status": "monitoring",
   "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
   "transition": "progress",
-  "url": "https://stspg.io/n18qjkd7dt4q"
- },
- {
-  "body": "We are currently investigating this issue.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude has gone dark. Nothing you did. Probably.",
-  "id": "anthropic:r1b4f9bbnsx1:opened:investigating:major:2026-11-16T07:49:55.388000+00:00",
-  "impact": "major",
-  "incident_id": "r1b4f9bbnsx1",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-16T08:00:20.504226+00:00",
-  "started_at": "2026-11-16T07:49:55.052000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
-  "transition": "opened",
   "url": "https://stspg.io/n18qjkd7dt4q"
  }
 ]

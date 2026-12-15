@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Minor grumbles from Fireworks AI]]></title>
+<link>https://status.fireworks.ai/incidents/01M9XYKP73MJ0H3YDHF2TW6VVD</link>
+<guid isPermaLink='false'>fireworks:01M9XYKP73MJ0H3YDHF2TW6VVD:opened:investigating:none:2026-12-15T22:56:23+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:28 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Serverless sampling availability issues</strong></p><p>Impact: unclassified · Status: investigating · Opened: Tue, 15 Dec 2026 22:54:12 +0000</p><p>Serverless sampling is experiencing availability issues for some models. We are working to restore service.</p><p><a href="https://status.fireworks.ai/incidents/01M9XYKP73MJ0H3YDHF2TW6VVD">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔍 OpenAI has identified the problem. Fix pending.]]></title>
 <link>https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 07:30:12 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Kimi K3 US</strong></p><p>Impact: minor · Status: resolved · Duration: 8 min · Opened: Tue, 01 Dec 2026 07:08:30 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M8R6XZMS0WWMYHWPFV6GXNG9">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 DeepSeek knows what it did]]></title>
-<link>https://status.deepseek.com/incidents/7325565294107</link>
-<guid isPermaLink='false'>deepseek:urn:flashduty:change:7325565294107:opened:identified:minor:2026-12-01T07:30:12.046889+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 07:30:12 +0000</pubDate>
-<category>DeepSeek</category>
-<description><![CDATA[<p><strong>DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）</strong></p><p>Impact: minor · Status: identified · Opened: Tue, 01 Dec 2026 07:16:07 +0000</p><p>Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented.</p><p><a href="https://status.deepseek.com/incidents/7325565294107">DeepSeek status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
