@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has identified the problem. Fix pending.",
+  "id": "openai:01M9XP3AVEKE64AMNNWTR9T4TC:opened:identified:minor:2026-12-15T20:25:28+00:00",
+  "impact": "minor",
+  "incident_id": "01M9XP3AVEKE64AMNNWTR9T4TC",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T20:30:26.681681+00:00",
+  "started_at": "2026-12-15T20:25:28+00:00",
+  "status": "identified",
+  "title": "Some private plugin skills may not load in ChatGPT",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
+ },
+ {
   "body": "Notifications, setup for multi-factor authentication (MFA), MFA recovery codes, and account deletions remain recovered. We are working to notify a subset of affected customers and resend missing notifications.",
   "components": [
    "Dashboard",
@@ -7656,23 +7674,5 @@
   "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
   "transition": "opened",
   "url": "https://stspg.io/n18qjkd7dt4q"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "2d 8h",
-  "headline": "🟢 OpenAI has stopped wobbling",
-  "id": "openai:01M7ATRS6BMZ61E4JDHJGM79Y0:resolved:resolved:minor:2026-11-16T00:17:25+00:00",
-  "impact": "minor",
-  "incident_id": "01M7ATRS6BMZ61E4JDHJGM79Y0",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-16T00:30:19.210946+00:00",
-  "started_at": "2026-11-13T16:10:07+00:00",
-  "status": "resolved",
-  "title": "Delayed Costs Data in the Compliance API",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
  }
 ]
