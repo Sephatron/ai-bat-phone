@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
+  "id": "openai:01M9VJT5YX934SDTK57YZT3N62:opened:monitoring:minor:2026-12-15T00:57:43+00:00",
+  "impact": "minor",
+  "incident_id": "01M9VJT5YX934SDTK57YZT3N62",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T01:00:27.359059+00:00",
+  "started_at": "2026-12-15T00:49:33+00:00",
+  "status": "monitoring",
+  "title": "Elevated error rates across ChatGPT, Codex",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62"
+ },
+ {
   "body": "This incident has been resolved as of 22:58 UTC. Grok Bot messages are getting replies normally again.",
   "components": [
    "Grok Bot"
@@ -7650,26 +7668,6 @@
   "status": "resolved",
   "title": "Elevated errors for multiple models on Model APIs",
   "transition": "resolved",
-  "url": "https://stspg.io/704gwk5n8w86"
- },
- {
-  "body": "GLM 5.3 has recovered and we are continuing to monitor",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "👀 Baseten has applied a fix and is holding its breath",
-  "id": "baseten:yg5tzf98mpyf:progress:monitoring:minor:2026-11-14T06:45:10.106000+00:00",
-  "impact": "minor",
-  "incident_id": "yg5tzf98mpyf",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-14T06:45:55.547863+00:00",
-  "started_at": "2026-11-14T06:22:15.759000+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors for multiple models on Model APIs",
-  "transition": "progress",
   "url": "https://stspg.io/704gwk5n8w86"
  }
 ]
