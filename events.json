@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "4h 02m",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M9WHGEF3X6GW7EP189WBZ7A3:resolved:resolved:minor:2026-12-15T13:48:25+00:00",
+  "impact": "minor",
+  "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T14:00:27.365640+00:00",
+  "started_at": "2026-12-15T09:46:00+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with Responses API background mode",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service)",
   "components": [
    "DeepSeek V4 Pro API服务(API Service)"
@@ -7646,24 +7664,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7EGNB5FJ3AQNVB9A2W4N2DQ"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is sulking, mildly",
-  "id": "fireworks:01M7EGNB5FJ3AQNVB9A2W4N2DQ:opened:investigating:minor:2026-11-15T02:30:26+00:00",
-  "impact": "minor",
-  "incident_id": "01M7EGNB5FJ3AQNVB9A2W4N2DQ",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-15T02:32:45.403054+00:00",
-  "started_at": "2026-11-15T02:30:26+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7EGNB5FJ3AQNVB9A2W4N2DQ"
  }
 ]
