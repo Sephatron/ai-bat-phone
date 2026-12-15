@@ -1,5 +1,26 @@
 [
  {
+  "body": "We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new MFA recovery codes, or request account deletion. We are working on a fix and will share updates as they become available.",
+  "components": [
+   "Dashboard",
+   "API"
+  ],
+  "duration": "",
+  "headline": "🔍 Vercel has identified the problem. Fix pending.",
+  "id": "vercel:k7gbhq72cbbr:opened:identified:major:2026-12-15T17:20:04.474000+00:00",
+  "impact": "major",
+  "incident_id": "k7gbhq72cbbr",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-15T17:30:26.445248+00:00",
+  "started_at": "2026-12-15T17:20:04.314000+00:00",
+  "status": "identified",
+  "title": "Errors sending notifications",
+  "transition": "opened",
+  "url": "https://stspg.io/zmk08z76blrl"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "4h 02m",
@@ -7647,23 +7668,5 @@
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7GCB4X2WB830VJJRXH427BH"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "43 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 43 min",
-  "id": "fireworks:01M7EGNB5FJ3AQNVB9A2W4N2DQ:resolved:resolved:minor:2026-11-15T03:13:39+00:00",
-  "impact": "minor",
-  "incident_id": "01M7EGNB5FJ3AQNVB9A2W4N2DQ",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-15T03:15:18.800851+00:00",
-  "started_at": "2026-11-15T02:30:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7EGNB5FJ3AQNVB9A2W4N2DQ"
  }
 ]

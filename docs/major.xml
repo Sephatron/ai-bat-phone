@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Vercel has identified the problem. Fix pending.]]></title>
+<link>https://stspg.io/zmk08z76blrl</link>
+<guid isPermaLink='false'>vercel:k7gbhq72cbbr:opened:identified:major:2026-12-15T17:20:04.474000+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 17:30:26 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Errors sending notifications</strong></p><p>Impact: major · Status: identified · Affects: Dashboard, API · Opened: Tue, 15 Dec 2026 17:20:04 +0000</p><p>We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new MFA recovery codes, or request account deletion. We are working on a fix and will share updates as they become available.</p><p><a href="https://stspg.io/zmk08z76blrl">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📡 Still watching. Nothing to report.]]></title>
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <guid isPermaLink='false'>meta:all:alive:2026-12-11</guid>
