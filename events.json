@@ -1,5 +1,26 @@
 [
  {
+  "body": "A fix has been implemented and new notifications are being sent out. We are investigating the status of notifications that were attempted during the impacted period, and we will share more details when they are available.",
+  "components": [
+   "Dashboard",
+   "API"
+  ],
+  "duration": "",
+  "headline": "👀 Vercel is on the mend. Don't get comfortable yet.",
+  "id": "vercel:k7gbhq72cbbr:progress:monitoring:major:2026-12-15T18:01:00.634000+00:00",
+  "impact": "major",
+  "incident_id": "k7gbhq72cbbr",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-15T18:15:30.457783+00:00",
+  "started_at": "2026-12-15T17:20:04.314000+00:00",
+  "status": "monitoring",
+  "title": "Errors sending notifications",
+  "transition": "progress",
+  "url": "https://stspg.io/zmk08z76blrl"
+ },
+ {
   "body": "We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new MFA recovery codes, or request account deletion. We are working on a fix and will share updates as they become available.",
   "components": [
    "Dashboard",
@@ -7649,24 +7670,6 @@
   "status": "resolved",
   "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7GCB4X2WB830VJJRXH427BH"
- },
- {
-  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Fireworks AI",
-  "id": "fireworks:01M7GCB4X2WB830VJJRXH427BH:opened:investigating:minor:2026-11-15T19:53:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M7GCB4X2WB830VJJRXH427BH",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-15T20:00:19.111670+00:00",
-  "started_at": "2026-11-15T19:53:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for DeepSeek V4.1 Flash 1017",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7GCB4X2WB830VJJRXH427BH"
  }
 ]

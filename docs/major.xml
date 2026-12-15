@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Vercel is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/zmk08z76blrl</link>
+<guid isPermaLink='false'>vercel:k7gbhq72cbbr:progress:monitoring:major:2026-12-15T18:01:00.634000+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 18:15:30 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Errors sending notifications</strong></p><p>Impact: major · Status: monitoring · Affects: Dashboard, API · Opened: Tue, 15 Dec 2026 17:20:04 +0000</p><p>A fix has been implemented and new notifications are being sent out. We are investigating the status of notifications that were attempted during the impacted period, and we will share more details when they are available.</p><p><a href="https://stspg.io/zmk08z76blrl">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 Vercel has identified the problem. Fix pending.]]></title>
 <link>https://stspg.io/zmk08z76blrl</link>
 <guid isPermaLink='false'>vercel:k7gbhq72cbbr:opened:identified:major:2026-12-15T17:20:04.474000+00:00</guid>

@@ -8069,8 +8069,8 @@
   "vercel:k7gbhq72cbbr": {
    "impact": "major",
    "last_seen_at": "2026-12-15T00:00:00+00:00",
-   "status": "identified",
-   "updated_at": "2026-12-15T17:20:04.474000+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-15T18:01:00.634000+00:00"
   },
   "vercel:kndhly1hl696": {
    "impact": "minor",
