@@ -1,5 +1,25 @@
 [
  {
+  "body": "Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented. Affected components: 对话服务(Chatservice)",
+  "components": [
+   "对话服务(Chatservice)"
+  ],
+  "duration": "",
+  "headline": "🔍 DeepSeek knows what it did",
+  "id": "deepseek:urn:flashduty:change:7387201450716:opened:identified:minor:2026-12-15T05:45:25.439425+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7387201450716",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-15T05:45:25.439425+00:00",
+  "started_at": "2026-12-15T05:39:58+00:00",
+  "status": "identified",
+  "title": "DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7387201450716"
+ },
+ {
   "body": "Status: Resolved This incident has been resolved.",
   "components": [],
   "duration": "",
@@ -7647,23 +7667,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7D4DXFWX3K1H75X12AZNT1M"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "14 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 14 min",
-  "id": "fireworks:01M7D197EJ3DD07TJK7W0XJ9T4:resolved:resolved:minor:2026-11-14T12:56:52+00:00",
-  "impact": "minor",
-  "incident_id": "01M7D197EJ3DD07TJK7W0XJ9T4",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-14T13:00:54.934768+00:00",
-  "started_at": "2026-11-14T12:42:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7D197EJ3DD07TJK7W0XJ9T4"
  }
 ]
