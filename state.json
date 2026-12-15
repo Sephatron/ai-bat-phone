@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-15T09:00:00+00:00",
+ "heartbeat": "2026-12-15T10:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -7099,6 +7099,12 @@
    "last_seen_at": "2026-12-15T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-15T01:43:59+00:00"
+  },
+  "openai:01M9WHGEF3X6GW7EP189WBZ7A3": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-15T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-15T09:49:00+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",

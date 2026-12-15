@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is having a wobble",
+  "id": "openai:01M9WHGEF3X6GW7EP189WBZ7A3:opened:investigating:minor:2026-12-15T09:49:00+00:00",
+  "impact": "minor",
+  "incident_id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-15T10:00:26.489669+00:00",
+  "started_at": "2026-12-15T09:46:00+00:00",
+  "status": "investigating",
+  "title": "Elevated errors with Responses API background mode",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice)",
   "components": [
    "对话服务(Chatservice)"
@@ -7651,23 +7669,5 @@
   "title": "Kimi Code K2.7 Code Highspeed TTFT 响应延迟严重升高",
   "transition": "opened",
   "url": "https://stspg.io/088mb9dqz4g7"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "1h 25m",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M7D4DXFWX3K1H75X12AZNT1M:resolved:resolved:minor:2026-11-14T15:02:48+00:00",
-  "impact": "minor",
-  "incident_id": "01M7D4DXFWX3K1H75X12AZNT1M",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-14T15:15:55.558989+00:00",
-  "started_at": "2026-11-14T13:37:26+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7D4DXFWX3K1H75X12AZNT1M"
  }
 ]
