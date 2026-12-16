@@ -1,5 +1,25 @@
 [
  {
+  "body": "We identified elevated latency and error rates for traffic in the Singapore (sin1) region during 10:12 - 11:09 UTC. The service is now operating normally and we are continuing to monitor.",
+  "components": [
+   "SIN1 - Singapore"
+  ],
+  "duration": "",
+  "headline": "👀 Vercel is on the mend. Don't get comfortable yet.",
+  "id": "vercel:wgsf23nz6xl1:opened:monitoring:none:2026-12-16T11:29:38.172000+00:00",
+  "impact": "none",
+  "incident_id": "wgsf23nz6xl1",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-16T11:30:31.004913+00:00",
+  "started_at": "2026-12-16T11:29:38.086000+00:00",
+  "status": "monitoring",
+  "title": "Increased Latency and Errors In Singapore (sin1) Region",
+  "transition": "opened",
+  "url": "https://stspg.io/7qcrmfv2ctk3"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "10h 32m",
@@ -7637,23 +7657,5 @@
   "title": "Incident with Pull Requests",
   "transition": "progress",
   "url": "https://stspg.io/ljtn69jlt087"
- },
- {
-  "body": "This incident has been resolved",
-  "components": [],
-  "duration": "17 min",
-  "headline": "🟢 Lovable sorted itself out after 17 min",
-  "id": "lovable:01M7JF819B7X0Q00TFAK4RJ0YC:resolved:resolved:minor:2026-11-16T15:40:04+00:00",
-  "impact": "minor",
-  "incident_id": "01M7JF819B7X0Q00TFAK4RJ0YC",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-16T15:45:20.314180+00:00",
-  "started_at": "2026-11-16T15:22:39+00:00",
-  "status": "resolved",
-  "title": "Some users may see errors or delays when the Lovable agent works",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M7JF819B7X0Q00TFAK4RJ0YC"
  }
 ]

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Vercel is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/7qcrmfv2ctk3</link>
+<guid isPermaLink='false'>vercel:wgsf23nz6xl1:opened:monitoring:none:2026-12-16T11:29:38.172000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 11:30:31 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Increased Latency and Errors In Singapore (sin1) Region</strong></p><p>Impact: unclassified · Status: monitoring · Affects: SIN1 - Singapore · Opened: Wed, 16 Dec 2026 11:29:38 +0000</p><p>We identified elevated latency and error rates for traffic in the Singapore (sin1) region during 10:12 - 11:09 UTC. The service is now operating normally and we are continuing to monitor.</p><p><a href="https://stspg.io/7qcrmfv2ctk3">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
 <link>https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC</link>
 <guid isPermaLink='false'>openai:01M9XP3AVEKE64AMNNWTR9T4TC:resolved:resolved:minor:2026-12-16T06:57:32+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 15:30:15 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations and Codex thread creation and resumption</strong></p><p>Impact: minor · Status: resolved · Duration: 34 min · Opened: Tue, 01 Dec 2026 14:43:33 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
-<link>https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z</link>
-<guid isPermaLink='false'>openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z:progress:monitoring:minor:2026-12-01T15:07:05+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 15:15:13 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations and Codex thread creation and resumption</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 01 Dec 2026 14:43:33 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
