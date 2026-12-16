@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 GitHub is fine again]]></title>
+<link>https://stspg.io/hg6l0hwynzn8</link>
+<guid isPermaLink='false'>github:d3qyz0m9fr1n:resolved:resolved:minor:2026-12-16T21:48:33.920000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 22:00:32 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services due to Docker outage</strong></p><p>Impact: minor · Status: resolved · Duration: 42 min · Opened: Wed, 16 Dec 2026 21:05:45 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/hg6l0hwynzn8">GitHub status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
 <link>https://stspg.io/hg6l0hwynzn8</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 18:00:15 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Issues with domain purchases and DNS management</strong></p><p>Impact: unclassified · Status: investigating · Opened: Tue, 01 Dec 2026 17:52:06 +0000</p><p>Buying domains, searching for available domains and making DNS changes for purchased domains are currently failing for some users. Our team is investigating.</p><p><a href="https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub sorted itself out after 41 min]]></title>
-<link>https://stspg.io/g5s9k33j80fq</link>
-<guid isPermaLink='false'>github:q0dkk20h8d4g:resolved:resolved:minor:2026-12-01T16:59:04.804000+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 17:00:14 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Temporary degradation of Copilot Connectors (Preview)</strong></p><p>Impact: minor · Status: resolved · Duration: 41 min · Opened: Tue, 01 Dec 2026 16:18:02 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/g5s9k33j80fq">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

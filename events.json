@@ -1,5 +1,23 @@
 [
  {
+  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+  "components": [],
+  "duration": "42 min",
+  "headline": "🟢 GitHub is fine again",
+  "id": "github:d3qyz0m9fr1n:resolved:resolved:minor:2026-12-16T21:48:33.920000+00:00",
+  "impact": "minor",
+  "incident_id": "d3qyz0m9fr1n",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-16T22:00:32.086582+00:00",
+  "started_at": "2026-12-16T21:05:45.246000+00:00",
+  "status": "resolved",
+  "title": "Disruption with some GitHub services due to Docker outage",
+  "transition": "resolved",
+  "url": "https://stspg.io/hg6l0hwynzn8"
+ },
+ {
   "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
   "components": [],
   "duration": "",
@@ -7631,25 +7649,5 @@
   "title": "Kimi Code K2.8 Preview TTFT 响应延迟升高",
   "transition": "opened",
   "url": "https://stspg.io/qchgk0rqv36q"
- },
- {
-  "body": "Claude Meetings (beta) saw higher than expected demand today, and Claude was unable to join many calls. We have put mitigations in place and are continuing to monitor and improve join reliability. Claude Meetings is now re-enabled for all Enterprise customers, though Claude may take a little longer than usual to join. Adding Claude to new calls and Auto-join remain paused for Team customers. We will share more updates as we expand capacity and begin restoring the feature for Team customers.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🔍 Claude has found the culprit",
-  "id": "anthropic:b5cq662qf2wm:progress:identified:major:2026-11-17T02:02:57.707000+00:00",
-  "impact": "major",
-  "incident_id": "b5cq662qf2wm",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-17T02:15:19.547510+00:00",
-  "started_at": "2026-11-16T15:10:15.160000+00:00",
-  "status": "identified",
-  "title": "Claude unable to join meetings",
-  "transition": "progress",
-  "url": "https://stspg.io/01qq3kzyyqzl"
  }
 ]
