@@ -1,5 +1,23 @@
 [
  {
+  "body": "Serverless sampling has been restored. This incident is resolved.",
+  "components": [],
+  "duration": "5h 44m",
+  "headline": "🟢 Fireworks AI sorted itself out after 5h 44m",
+  "id": "fireworks:01M9XYKP73MJ0H3YDHF2TW6VVD:resolved:resolved:none:2026-12-16T04:38:59+00:00",
+  "impact": "none",
+  "incident_id": "01M9XYKP73MJ0H3YDHF2TW6VVD",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-16T04:45:25.992442+00:00",
+  "started_at": "2026-12-15T22:54:12+00:00",
+  "status": "resolved",
+  "title": "Serverless sampling availability issues",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M9XYKP73MJ0H3YDHF2TW6VVD"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "23 min",
@@ -7639,25 +7657,5 @@
   "title": "Claude unable to join meetings",
   "transition": "opened",
   "url": "https://stspg.io/01qq3kzyyqzl"
- },
- {
-  "body": "We are investigating reports of degraded performance for Pull Requests",
-  "components": [
-   "Pull Requests"
-  ],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from GitHub",
-  "id": "github:2zfqmghmg3s3:opened:investigating:minor:2026-11-16T11:59:41.044000+00:00",
-  "impact": "minor",
-  "incident_id": "2zfqmghmg3s3",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-16T12:00:25.053282+00:00",
-  "started_at": "2026-11-16T11:59:40.892000+00:00",
-  "status": "investigating",
-  "title": "Incident with Pull Requests",
-  "transition": "opened",
-  "url": "https://stspg.io/ljtn69jlt087"
  }
 ]
