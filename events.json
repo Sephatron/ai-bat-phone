@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "1d 6h",
+  "headline": "🟢 OpenAI sorted itself out after 1d 6h",
+  "id": "openai:01M9VE1PE09RNXST33PT0ZTXPT:resolved:resolved:minor:2026-12-16T05:50:03+00:00",
+  "impact": "minor",
+  "incident_id": "01M9VE1PE09RNXST33PT0ZTXPT",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-16T06:00:35.015570+00:00",
+  "started_at": "2026-12-14T23:26:17+00:00",
+  "status": "resolved",
+  "title": "Delays opening and sharing files in ChatGPT",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
+ },
+ {
   "body": "Serverless sampling has been restored. This incident is resolved.",
   "components": [],
   "duration": "5h 44m",
@@ -7637,25 +7655,5 @@
   "title": "Some users may see errors or delays when the Lovable agent works",
   "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M7JF819B7X0Q00TFAK4RJ0YC"
- },
- {
-  "body": "We are investigating reports of degraded performance affecting claude.ai. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🔴 Claude is having a proper one. This is not your code.",
-  "id": "anthropic:b5cq662qf2wm:opened:investigating:major:2026-11-16T15:12:56.270000+00:00",
-  "impact": "major",
-  "incident_id": "b5cq662qf2wm",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-16T15:15:24.939075+00:00",
-  "started_at": "2026-11-16T15:10:15.160000+00:00",
-  "status": "investigating",
-  "title": "Claude unable to join meetings",
-  "transition": "opened",
-  "url": "https://stspg.io/01qq3kzyyqzl"
  }
 ]
