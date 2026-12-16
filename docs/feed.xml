@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Baseten has stopped wobbling]]></title>
+<link>https://stspg.io/867153m5v8w7</link>
+<guid isPermaLink='false'>baseten:fqsm0vv0sqg5:resolved:resolved:minor:2026-12-16T23:36:44.636000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 23:45:25 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors and latency on Kimi K3 on Model APIs</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 46 min · Opened: Wed, 16 Dec 2026 22:50:36 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/867153m5v8w7">Baseten status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
+<link>https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB</link>
+<guid isPermaLink='false'>fireworks:01MA0KMEDW3XGFAVJKT4FG5HKB:opened:investigating:minor:2026-12-16T23:40:06+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 23:45:25 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Ember-1</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 16 Dec 2026 23:40:06 +0000</p><p>We are seeing impacted performance for Ember-1. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Baseten thinks it's fixed and is watching nervously]]></title>
 <link>https://stspg.io/867153m5v8w7</link>
 <guid isPermaLink='false'>baseten:fqsm0vv0sqg5:progress:monitoring:minor:2026-12-16T23:11:09.832000+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 19:00:15 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Issues with domain purchases and DNS management</strong></p><p>Impact: unclassified · Status: resolved · Duration: 1h 05m · Opened: Tue, 01 Dec 2026 17:52:06 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is having a wobble]]></title>
-<link>https://stspg.io/f3bpwqxlk6tb</link>
-<guid isPermaLink='false'>github:6j7gctcffjyj:opened:investigating:minor:2026-12-01T18:47:59.249000+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 19:00:15 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Intermittent Issues with Release Downloads</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 18:47:17 +0000</p><p>Customers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.</p><p><a href="https://stspg.io/f3bpwqxlk6tb">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
-<link>https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q</link>
-<guid isPermaLink='false'>openai:01M8SCPQM8AA90GBT7FDYV7M0Q:progress:monitoring:minor:2026-12-01T18:22:49+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 18:30:15 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Degarded performance with Dots and Chat</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

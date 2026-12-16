@@ -1,5 +1,43 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "46 min",
+  "headline": "🟢 Baseten has stopped wobbling",
+  "id": "baseten:fqsm0vv0sqg5:resolved:resolved:minor:2026-12-16T23:36:44.636000+00:00",
+  "impact": "minor",
+  "incident_id": "fqsm0vv0sqg5",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-16T23:45:25.579155+00:00",
+  "started_at": "2026-12-16T22:50:36.648000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors and latency on Kimi K3 on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/867153m5v8w7"
+ },
+ {
+  "body": "We are seeing impacted performance for Ember-1. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01MA0KMEDW3XGFAVJKT4FG5HKB:opened:investigating:minor:2026-12-16T23:40:06+00:00",
+  "impact": "minor",
+  "incident_id": "01MA0KMEDW3XGFAVJKT4FG5HKB",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-16T23:45:25.579155+00:00",
+  "started_at": "2026-12-16T23:40:06+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Ember-1",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring the results.",
   "components": [
    "Model APIs"
@@ -7609,45 +7647,5 @@
   "title": "Kimi Code K3 TTFT 响应延迟升高",
   "transition": "resolved",
   "url": "https://stspg.io/35g3z539m0mv"
- },
- {
-  "body": "K3 部分请求的 TTFT 延迟可能升高",
-  "components": [
-   "K3"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.",
-  "id": "moonshot:wmnf9qygw4r0:opened:investigating:critical:2026-11-17T09:38:44.027000+00:00",
-  "impact": "critical",
-  "incident_id": "wmnf9qygw4r0",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-17T09:45:27.467503+00:00",
-  "started_at": "2026-11-17T09:38:43.949000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3 TTFT 响应延迟升高",
-  "transition": "opened",
-  "url": "https://stspg.io/6r5vjt477n16"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K2.8 Preview"
-  ],
-  "duration": "55 min",
-  "headline": "🟢 Moonshot AI (Kimi) is upright again. That took 55 min.",
-  "id": "moonshot:4mtxb1cyfjkx:resolved:resolved:critical:2026-11-17T09:26:45.279000+00:00",
-  "impact": "critical",
-  "incident_id": "4mtxb1cyfjkx",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-17T09:30:24.616310+00:00",
-  "started_at": "2026-11-17T08:31:44.886000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K2.8 Preview TTFT 响应延迟升高",
-  "transition": "resolved",
-  "url": "https://stspg.io/qchgk0rqv36q"
  }
 ]
