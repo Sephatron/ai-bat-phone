@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/hg6l0hwynzn8</link>
+<guid isPermaLink='false'>github:d3qyz0m9fr1n:progress:monitoring:minor:2026-12-16T21:41:35.729000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 21:45:50 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services due to Docker outage</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 16 Dec 2026 21:05:45 +0000</p><p>The degradation has been mitigated. We are monitoring to ensure stability.</p><p><a href="https://stspg.io/hg6l0hwynzn8">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
 <link>https://stspg.io/hg6l0hwynzn8</link>
 <guid isPermaLink='false'>github:d3qyz0m9fr1n:opened:investigating:minor:2026-12-16T21:10:50.813000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 17:00:14 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Temporary degradation of Copilot Connectors (Preview)</strong></p><p>Impact: minor · Status: resolved · Duration: 41 min · Opened: Tue, 01 Dec 2026 16:18:02 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/g5s9k33j80fq">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is having a wobble]]></title>
-<link>https://stspg.io/g5s9k33j80fq</link>
-<guid isPermaLink='false'>github:q0dkk20h8d4g:opened:investigating:minor:2026-12-01T16:18:02.356000+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 16:30:14 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Temporary degradation of Copilot Connectors (Preview)</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 16:18:02 +0000</p><p>We are investigating reports of impacted performance for some GitHub services.</p><p><a href="https://stspg.io/g5s9k33j80fq">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

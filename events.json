@@ -1,5 +1,23 @@
 [
  {
+  "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
+  "id": "github:d3qyz0m9fr1n:progress:monitoring:minor:2026-12-16T21:41:35.729000+00:00",
+  "impact": "minor",
+  "incident_id": "d3qyz0m9fr1n",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-16T21:45:50.994635+00:00",
+  "started_at": "2026-12-16T21:05:45.246000+00:00",
+  "status": "monitoring",
+  "title": "Disruption with some GitHub services due to Docker outage",
+  "transition": "progress",
+  "url": "https://stspg.io/hg6l0hwynzn8"
+ },
+ {
   "body": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners.",
   "components": [],
   "duration": "",
@@ -7633,25 +7651,5 @@
   "title": "Claude unable to join meetings",
   "transition": "progress",
   "url": "https://stspg.io/01qq3kzyyqzl"
- },
- {
-  "body": "The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 16:29 PT on November 13 / 00:29 UTC on November 14 to 10:31 PT / 18:31 UTC on November 16.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "2d 12h",
-  "headline": "🟢 Claude is back. Grass sufficiently touched.",
-  "id": "anthropic:ct4c2pwf2xpj:resolved:resolved:major:2026-11-16T19:52:36.619000+00:00",
-  "impact": "major",
-  "incident_id": "ct4c2pwf2xpj",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-16T20:00:23.485747+00:00",
-  "started_at": "2026-11-14T07:11:36.111000+00:00",
-  "status": "resolved",
-  "title": "Some users unable to sign up with Apple on the Claude iOS app",
-  "transition": "resolved",
-  "url": "https://stspg.io/4858wf40dx89"
  }
 ]

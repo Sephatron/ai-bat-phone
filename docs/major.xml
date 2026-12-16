@@ -921,13 +921,5 @@
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: identified · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>Claude Meetings (beta) saw higher than expected demand today, and Claude was unable to join many calls. We have put mitigations in place and are continuing to monitor and improve join reliability. Claude Meetings is now re-enabled for all Enterprise customers, though Claude may take a little longer than usual to join. Adding Claude to new calls and Auto-join remain paused for Team customers. We will share more updates as we expand capacity and begin restoring the feature for Team customers.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
-<link>https://stspg.io/4858wf40dx89</link>
-<guid isPermaLink='false'>anthropic:ct4c2pwf2xpj:resolved:resolved:major:2026-11-16T19:52:36.619000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 20:00:23 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to sign up with Apple on the Claude iOS app</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai · Duration: 2d 12h · Opened: Sat, 14 Nov 2026 07:11:36 +0000</p><p>The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 16:29 PT on November 13 / 00:29 UTC on November 14 to 10:31 PT / 18:31 UTC on November 16.</p><p><a href="https://stspg.io/4858wf40dx89">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
