@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 GitHub is sulking, mildly",
+  "id": "github:d3qyz0m9fr1n:opened:investigating:minor:2026-12-16T21:10:50.813000+00:00",
+  "impact": "minor",
+  "incident_id": "d3qyz0m9fr1n",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-16T21:15:28.143840+00:00",
+  "started_at": "2026-12-16T21:05:45.246000+00:00",
+  "status": "investigating",
+  "title": "Disruption with some GitHub services due to Docker outage",
+  "transition": "opened",
+  "url": "https://stspg.io/hg6l0hwynzn8"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "SIN1 - Singapore"
@@ -7635,26 +7653,5 @@
   "title": "Some users unable to sign up with Apple on the Claude iOS app",
   "transition": "resolved",
   "url": "https://stspg.io/4858wf40dx89"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "4h 26m",
-  "headline": "🟢 GitHub is fine again",
-  "id": "github:2zfqmghmg3s3:resolved:resolved:minor:2026-11-16T16:26:26.809000+00:00",
-  "impact": "minor",
-  "incident_id": "2zfqmghmg3s3",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-16T16:45:20.774319+00:00",
-  "started_at": "2026-11-16T11:59:40.892000+00:00",
-  "status": "resolved",
-  "title": "Incident with Pull Requests",
-  "transition": "resolved",
-  "url": "https://stspg.io/ljtn69jlt087"
  }
 ]

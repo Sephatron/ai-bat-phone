@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
+<link>https://stspg.io/hg6l0hwynzn8</link>
+<guid isPermaLink='false'>github:d3qyz0m9fr1n:opened:investigating:minor:2026-12-16T21:10:50.813000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 21:15:28 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Disruption with some GitHub services due to Docker outage</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 16 Dec 2026 21:05:45 +0000</p><p>We are investigating reports of users encountering errors doing Docker downloads using Actions Runners.</p><p><a href="https://stspg.io/hg6l0hwynzn8">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Vercel sorted itself out after 37 min]]></title>
 <link>https://stspg.io/7qcrmfv2ctk3</link>
 <guid isPermaLink='false'>vercel:wgsf23nz6xl1:resolved:resolved:none:2026-12-16T12:07:30.674000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 16:30:14 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Temporary degradation of Copilot Connectors (Preview)</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 16:18:02 +0000</p><p>We are investigating reports of impacted performance for some GitHub services.</p><p><a href="https://stspg.io/g5s9k33j80fq">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
-<link>https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae</link>
-<guid isPermaLink='false'>cursor:ps_5cb862f6c27e93ae:resolved:resolved:minor:2026-12-01T16:29:05+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 16:30:14 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Origin Webhooks and PR Page Impacted</strong></p><p>Impact: minor · Status: resolved · Affects: Origin · Duration: 1d 1h · Opened: Mon, 30 Nov 2026 15:12:35 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=origin%2Fps_5cb862f6c27e93ae">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
