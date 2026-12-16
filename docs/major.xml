@@ -937,13 +937,5 @@
 <category>Claude</category>
 <description><![CDATA[<p><strong>Claude unable to join meetings</strong></p><p>Impact: major · Status: investigating · Affects: claude.ai · Opened: Mon, 16 Nov 2026 15:10:15 +0000</p><p>We are investigating reports of degraded performance affecting claude.ai. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/01qq3kzyyqzl">Claude status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[🟢 All clear from Claude after 1h 14m]]></title>
-<link>https://stspg.io/n18qjkd7dt4q</link>
-<guid isPermaLink='false'>anthropic:r1b4f9bbnsx1:resolved:resolved:major:2026-11-16T09:04:39.805000+00:00</guid>
-<pubDate>Mon, 16 Nov 2026 09:15:20 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Duration: 1h 14m · Opened: Mon, 16 Nov 2026 07:49:55 +0000</p><p>The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:32 PT on November 15 / 07:32 UTC on November 16 to 00:45 PT / 08:45 UTC on November 16.</p><p><a href="https://stspg.io/n18qjkd7dt4q">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>

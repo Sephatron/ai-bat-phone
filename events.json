@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "23 min",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01M9YC2CWPARYQZ9YPHAZR49JP:resolved:resolved:minor:2026-12-16T03:12:27+00:00",
+  "impact": "minor",
+  "incident_id": "01M9YC2CWPARYQZ9YPHAZR49JP",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-16T03:15:25.519898+00:00",
+  "started_at": "2026-12-16T02:49:26+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Qwen 3.8 Max",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01M9YC2CWPARYQZ9YPHAZR49JP"
+ },
+ {
   "body": "We are seeing impacted performance for Qwen 3.8 Max. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7641,28 +7659,5 @@
   "title": "Incident with Pull Requests",
   "transition": "opened",
   "url": "https://stspg.io/ljtn69jlt087"
- },
- {
-  "body": "The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:32 PT on November 15 / 07:32 UTC on November 16 to 00:45 PT / 08:45 UTC on November 16.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "1h 14m",
-  "headline": "🟢 All clear from Claude after 1h 14m",
-  "id": "anthropic:r1b4f9bbnsx1:resolved:resolved:major:2026-11-16T09:04:39.805000+00:00",
-  "impact": "major",
-  "incident_id": "r1b4f9bbnsx1",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-16T09:15:20.649615+00:00",
-  "started_at": "2026-11-16T07:49:55.052000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
-  "transition": "resolved",
-  "url": "https://stspg.io/n18qjkd7dt4q"
  }
 ]
