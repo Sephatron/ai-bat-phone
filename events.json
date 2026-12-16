@@ -2,6 +2,24 @@
  {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
+  "duration": "10h 32m",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01M9XP3AVEKE64AMNNWTR9T4TC:resolved:resolved:minor:2026-12-16T06:57:32+00:00",
+  "impact": "minor",
+  "incident_id": "01M9XP3AVEKE64AMNNWTR9T4TC",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-16T07:00:29.821708+00:00",
+  "started_at": "2026-12-15T20:25:28+00:00",
+  "status": "resolved",
+  "title": "Some private plugin skills may not load in ChatGPT",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
+ },
+ {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
   "duration": "1d 6h",
   "headline": "🟢 OpenAI sorted itself out after 1d 6h",
   "id": "openai:01M9VE1PE09RNXST33PT0ZTXPT:resolved:resolved:minor:2026-12-16T05:50:03+00:00",
@@ -7636,24 +7654,6 @@
   "status": "resolved",
   "title": "Some users may see errors or delays when the Lovable agent works",
   "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M7JF819B7X0Q00TFAK4RJ0YC"
- },
- {
-  "body": "Some users may see errors or delays when the Lovable agent works on their projects. Our team is working on a fix.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Lovable has a limp, not a break",
-  "id": "lovable:01M7JF819B7X0Q00TFAK4RJ0YC:opened:investigating:minor:2026-11-16T15:22:39+00:00",
-  "impact": "minor",
-  "incident_id": "01M7JF819B7X0Q00TFAK4RJ0YC",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-16T15:30:19.831752+00:00",
-  "started_at": "2026-11-16T15:22:39+00:00",
-  "status": "investigating",
-  "title": "Some users may see errors or delays when the Lovable agent works",
-  "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M7JF819B7X0Q00TFAK4RJ0YC"
  }
 ]
