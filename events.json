@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "SIN1 - Singapore"
+  ],
+  "duration": "37 min",
+  "headline": "🟢 Vercel sorted itself out after 37 min",
+  "id": "vercel:wgsf23nz6xl1:resolved:resolved:none:2026-12-16T12:07:30.674000+00:00",
+  "impact": "none",
+  "incident_id": "wgsf23nz6xl1",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-16T12:15:27.481634+00:00",
+  "started_at": "2026-12-16T11:29:38.086000+00:00",
+  "status": "resolved",
+  "title": "Increased Latency and Errors In Singapore (sin1) Region",
+  "transition": "resolved",
+  "url": "https://stspg.io/7qcrmfv2ctk3"
+ },
+ {
   "body": "We identified elevated latency and error rates for traffic in the Singapore (sin1) region during 10:12 - 11:09 UTC. The service is now operating normally and we are continuing to monitor.",
   "components": [
    "SIN1 - Singapore"
@@ -7635,27 +7655,6 @@
   "status": "resolved",
   "title": "Incident with Pull Requests",
   "transition": "resolved",
-  "url": "https://stspg.io/ljtn69jlt087"
- },
- {
-  "body": "The degradation affecting Actions and Pull Requests has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Pull Requests",
-   "Actions"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
-  "id": "github:2zfqmghmg3s3:progress:monitoring:minor:2026-11-16T16:07:32.399000+00:00",
-  "impact": "minor",
-  "incident_id": "2zfqmghmg3s3",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-16T16:15:20.576774+00:00",
-  "started_at": "2026-11-16T11:59:40.892000+00:00",
-  "status": "monitoring",
-  "title": "Incident with Pull Requests",
-  "transition": "progress",
   "url": "https://stspg.io/ljtn69jlt087"
  }
 ]

@@ -8183,8 +8183,8 @@
   "vercel:wgsf23nz6xl1": {
    "impact": "none",
    "last_seen_at": "2026-12-16T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-16T11:29:38.172000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-16T12:07:30.674000+00:00"
   },
   "vercel:x4ngbgzymq4h": {
    "impact": "major",
