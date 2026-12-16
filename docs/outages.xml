@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Baseten thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/867153m5v8w7</link>
+<guid isPermaLink='false'>baseten:fqsm0vv0sqg5:progress:monitoring:minor:2026-12-16T23:11:09.832000+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 23:15:27 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors and latency on Kimi K3 on Model APIs</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 16 Dec 2026 22:50:36 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/867153m5v8w7">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Baseten]]></title>
 <link>https://stspg.io/867153m5v8w7</link>
 <guid isPermaLink='false'>baseten:fqsm0vv0sqg5:opened:investigating:minor:2026-12-16T22:50:36.852000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 18:30:15 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Degarded performance with Dots and Chat</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>We’ve applied a mitigation and are monitoring the affected services to confirm recovery.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 OpenAI is having a wobble]]></title>
-<link>https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q</link>
-<guid isPermaLink='false'>openai:01M8SCPQM8AA90GBT7FDYV7M0Q:opened:investigating:minor:2026-12-01T18:08:38+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 18:15:11 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Degarded performance with Dots and Chat</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>We’re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
