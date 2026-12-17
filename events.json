@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "38 min",
+  "headline": "🟢 Baseten has stopped wobbling",
+  "id": "baseten:dvjcg883tkl3:resolved:resolved:minor:2026-12-17T06:41:18.326000+00:00",
+  "impact": "minor",
+  "incident_id": "dvjcg883tkl3",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-17T06:45:28.943215+00:00",
+  "started_at": "2026-12-17T06:02:58.167000+00:00",
+  "status": "resolved",
+  "title": "Elevated latency on GLM 5.3 Flash on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/5s368jwvrbhy"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring the results.",
   "components": [
    "Model APIs"
@@ -7632,24 +7652,6 @@
   "status": "identified",
   "title": "Apple auth issues",
   "transition": "reopened",
-  "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
- },
- {
-  "body": "Signing it with Apple should now be back to normal service. Thank you for your patience.",
-  "components": [],
-  "duration": "2h 38m",
-  "headline": "🟢 Lovable is fine again",
-  "id": "lovable:01M7NBKPZFNF56NDM7CD94G7TX:resolved:resolved:minor:2026-11-17T20:55:39+00:00",
-  "impact": "minor",
-  "incident_id": "01M7NBKPZFNF56NDM7CD94G7TX",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-17T21:00:16.082045+00:00",
-  "started_at": "2026-11-17T18:16:51+00:00",
-  "status": "resolved",
-  "title": "Apple auth issues",
-  "transition": "resolved",
   "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
  }
 ]
