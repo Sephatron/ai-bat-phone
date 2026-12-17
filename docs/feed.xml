@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC</link>
+<guid isPermaLink='false'>openai:01MA2FKGW2GF5JCKBP5WPB5PNC:opened:monitoring:minor:2026-12-17T17:08:10+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 17:15:27 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 17 Dec 2026 17:08:10 +0000</p><p>Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.</p><p><a href="https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor lives. Pick your tools back up.]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f</link>
 <guid isPermaLink='false'>cursor:ps_fa55151fa9a8ac4f:resolved:resolved:major:2026-12-17T16:57:14+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 07:30:45 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors for Kimi-K3 in US</strong></p><p>Impact: minor · Status: monitoring · Affects: Model APIs · Opened: Wed, 02 Dec 2026 07:03:21 +0000</p><p>A fix affecting video inputs has been implemented and is being rolling out</p><p><a href="https://stspg.io/2dm6wbgp3ypc">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Replit thinks it's fixed and is watching nervously]]></title>
-<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
-<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:progress:monitoring:minor:2026-12-02T07:15:43.873447+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 07:15:43 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 07:15:41 +0000</p><p>[Monitoring] We have applied a mitigation for the issue causing production deployments to fail. Deployments are now completing normally, and we are continuing to monitor recovery. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

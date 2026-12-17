@@ -1,5 +1,23 @@
 [
  {
+  "body": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
+  "id": "openai:01MA2FKGW2GF5JCKBP5WPB5PNC:opened:monitoring:minor:2026-12-17T17:08:10+00:00",
+  "impact": "minor",
+  "incident_id": "01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-17T17:15:27.805133+00:00",
+  "started_at": "2026-12-17T17:08:10+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+ },
+ {
   "body": "Thank you for your patience. This incident has been resolved.",
   "components": [
    "Grok Bot"
@@ -7624,26 +7642,6 @@
   "status": "resolved",
   "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
   "transition": "resolved",
-  "url": "https://stspg.io/3sbmvyy2ctyx"
- },
- {
-  "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
-  "id": "github:891rm8181xdf:opened:monitoring:minor:2026-11-18T09:13:22.435000+00:00",
-  "impact": "minor",
-  "incident_id": "891rm8181xdf",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-18T09:15:15.098750+00:00",
-  "started_at": "2026-11-18T09:00:12.799000+00:00",
-  "status": "monitoring",
-  "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
-  "transition": "opened",
   "url": "https://stspg.io/3sbmvyy2ctyx"
  }
 ]

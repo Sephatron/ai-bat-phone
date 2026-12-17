@@ -4346,6 +4346,12 @@
    "status": "completed",
    "updated_at": "2020-10-28T19:00:29.781000+00:00"
   },
+  "github:0vblkkm11jp4": {
+   "impact": "none",
+   "last_seen_at": "2026-12-17T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-17T17:10:45.111000+00:00"
+  },
   "github:121bhnw0ptrb": {
    "impact": "critical",
    "last_seen_at": "2026-12-17T00:00:00+00:00",
@@ -7117,6 +7123,12 @@
    "last_seen_at": "2026-12-17T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-16T06:57:32+00:00"
+  },
+  "openai:01MA2FKGW2GF5JCKBP5WPB5PNC": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-17T00:00:00+00:00",
+   "status": "monitoring",
+   "updated_at": "2026-12-17T17:08:10+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",
