@@ -1,5 +1,41 @@
 [
  {
+  "body": "We are seeing impacted performance for Ember-1. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH:opened:investigating:minor:2026-12-17T09:57:06+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1PY6TPCPXBZM3DK3F7SHPH",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T10:00:27.802751+00:00",
+  "started_at": "2026-12-17T09:57:06+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Ember-1",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH"
+ },
+ {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1214. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01MA1PWD0968JJF2B7QAP8YSC6:opened:investigating:minor:2026-12-17T09:56:07+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1PWD0968JJF2B7QAP8YSC6",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T10:00:27.802751+00:00",
+  "started_at": "2026-12-17T09:56:07+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1214",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6"
+ },
+ {
   "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7615,43 +7651,5 @@
   "title": "Elevated errors affecting the Google Docs connector",
   "transition": "opened",
   "url": "https://stspg.io/qz7tfhb7sl68"
- },
- {
-  "body": "The issue with Apple auth should now be resolved. We will continue to monitor the situation. Thank you for your patience.",
-  "components": [],
-  "duration": "4h 14m",
-  "headline": "🟢 Lovable is fine again",
-  "id": "lovable:01M7NBKPZFNF56NDM7CD94G7TX:resolved:resolved:minor:2026-11-17T22:31:03+00:00",
-  "impact": "minor",
-  "incident_id": "01M7NBKPZFNF56NDM7CD94G7TX",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-17T22:45:15.759740+00:00",
-  "started_at": "2026-11-17T18:16:51+00:00",
-  "status": "resolved",
-  "title": "Apple auth issues",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
- },
- {
-  "body": "The issue affecting Sign in with Apple on claude.ai and the Claude iOS app has been resolved. Impact occurred from 08:40 PT / 16:40 UTC to 12:20 PT / 20:20 UTC.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "2h 55m",
-  "headline": "🟢 Claude is fixed. You may resume being productive.",
-  "id": "anthropic:1lglzf469c0z:resolved:resolved:major:2026-11-17T21:51:09.296000+00:00",
-  "impact": "major",
-  "incident_id": "1lglzf469c0z",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-17T22:00:15.447739+00:00",
-  "started_at": "2026-11-17T18:55:53.493000+00:00",
-  "status": "resolved",
-  "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
-  "transition": "resolved",
-  "url": "https://stspg.io/3tl6h35nnzwm"
  }
 ]

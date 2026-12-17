@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-17T09:00:00+00:00",
+ "heartbeat": "2026-12-17T10:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -4303,6 +4303,18 @@
    "last_seen_at": "2026-12-17T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-17T09:28:52+00:00"
+  },
+  "fireworks:01MA1PWD0968JJF2B7QAP8YSC6": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-17T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-17T09:56:07+00:00"
+  },
+  "fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-17T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-17T09:57:06+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",

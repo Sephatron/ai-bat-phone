@@ -6,9 +6,25 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
+<link>https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH</link>
+<guid isPermaLink='false'>fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH:opened:investigating:minor:2026-12-17T09:57:06+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:27 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Ember-1</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 17 Dec 2026 09:57:06 +0000</p><p>We are seeing impacted performance for Ember-1. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
+<link>https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6</link>
+<guid isPermaLink='false'>fireworks:01MA1PWD0968JJF2B7QAP8YSC6:opened:investigating:minor:2026-12-17T09:56:07+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:27 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1214</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 17 Dec 2026 09:56:07 +0000</p><p>We are seeing impacted performance for DeepSeek V4.1 Flash 1214. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
 <link>https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A</link>
@@ -1592,22 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 04:30:44 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 04:19:48 +0000</p><p>[Identified] We have identified the root cause and are pushing a fix. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from Claude]]></title>
-<link>https://stspg.io/k6j638b4nthq</link>
-<guid isPermaLink='false'>anthropic:fm226sc92blq:opened:investigating:minor:2026-12-02T03:56:57.187000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 04:00:45 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Degraded performance on claude.ai and platform.claude.com</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai, Claude Console (platform.claude.com) · Opened: Wed, 02 Dec 2026 03:56:57 +0000</p><p>We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/k6j638b4nthq">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
-<link>https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X</link>
-<guid isPermaLink='false'>openai:01M8T24AK7PJH9Z9TBXH58SY6X:resolved:resolved:minor:2026-12-02T01:38:43+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 01:45:44 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 15m · Opened: Wed, 02 Dec 2026 00:23:04 +0000</p><p>All affected services are operating normally again.</p><p><a href="https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
