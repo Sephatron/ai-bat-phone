@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Cursor has a limp, not a break]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57</link>
+<guid isPermaLink='false'>cursor:ps_38cb27a78a1c1d57:opened:investigating:none:2026-12-17T22:30:09+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 22:30:26 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Some Grok Bot messages failing or slow</strong></p><p>Impact: unclassified · Status: investigating · Affects: Grok Bot · Opened: Thu, 17 Dec 2026 22:30:09 +0000</p><p>We're investigating an issue causing some Grok Bot messages to fail or respond slowly. Our team is actively working on a fix, and we'll share an update as soon as we have more information.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
 <link>https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC</link>
 <guid isPermaLink='false'>openai:01MA2FKGW2GF5JCKBP5WPB5PNC:resolved:resolved:minor:2026-12-17T18:25:41+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 08:45:45 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 08:42:50 +0000</p><p>[Resolved] This issue has been resolved. Production deployments and publishing are operating normally. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten sorted itself out after 40 min]]></title>
-<link>https://stspg.io/2dm6wbgp3ypc</link>
-<guid isPermaLink='false'>baseten:rc0h5qj7lqnl:resolved:resolved:minor:2026-12-02T07:43:38.693000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 07:45:44 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors for Kimi-K3 in US</strong></p><p>Impact: minor · Status: resolved · Affects: Model APIs · Duration: 40 min · Opened: Wed, 02 Dec 2026 07:03:21 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/2dm6wbgp3ypc">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
