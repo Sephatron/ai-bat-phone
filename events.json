@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01MA1KM0Y0819CCEM0K5WNTD5A:opened:investigating:minor:2026-12-17T08:59:07+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1KM0Y0819CCEM0K5WNTD5A",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T09:00:32.780749+00:00",
+  "started_at": "2026-12-17T08:59:07+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3 US",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Model APIs"
@@ -7635,23 +7653,5 @@
   "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
   "transition": "resolved",
   "url": "https://stspg.io/3tl6h35nnzwm"
- },
- {
-  "body": "Some users may still have trouble signing in with Apple, on Lovable and in apps built with Lovable. We are working on resolving the issue. Thank you for your patience.",
-  "components": [],
-  "duration": "",
-  "headline": "🔁 Put the tools back down: Lovable has relapsed",
-  "id": "lovable:01M7NBKPZFNF56NDM7CD94G7TX:reopened:identified:minor:2026-11-17T21:23:50+00:00",
-  "impact": "minor",
-  "incident_id": "01M7NBKPZFNF56NDM7CD94G7TX",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-17T21:30:13.711714+00:00",
-  "started_at": "2026-11-17T18:16:51+00:00",
-  "status": "identified",
-  "title": "Apple auth issues",
-  "transition": "reopened",
-  "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
  }
 ]
