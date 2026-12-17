@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again.",
+  "components": [],
+  "duration": "1h 17m",
+  "headline": "🟢 OpenAI has stopped wobbling",
+  "id": "openai:01MA2FKGW2GF5JCKBP5WPB5PNC:resolved:resolved:minor:2026-12-17T18:25:41+00:00",
+  "impact": "minor",
+  "incident_id": "01MA2FKGW2GF5JCKBP5WPB5PNC",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-17T18:30:48.505040+00:00",
+  "started_at": "2026-12-17T17:08:10+00:00",
+  "status": "resolved",
+  "title": "Elevated errors with ChatGPT conversations",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+ },
+ {
   "body": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
   "components": [],
   "duration": "",
@@ -7623,25 +7641,5 @@
   "title": "Service Degradation for GLM 5.3",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "34 min",
-  "headline": "🟢 GitHub is fine again",
-  "id": "github:891rm8181xdf:resolved:resolved:minor:2026-11-18T09:34:15.907000+00:00",
-  "impact": "minor",
-  "incident_id": "891rm8181xdf",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-18T09:45:16.970814+00:00",
-  "started_at": "2026-11-18T09:00:12.799000+00:00",
-  "status": "resolved",
-  "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
-  "transition": "resolved",
-  "url": "https://stspg.io/3sbmvyy2ctyx"
  }
 ]
