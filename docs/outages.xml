@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Baseten is having a wobble]]></title>
+<link>https://stspg.io/5s368jwvrbhy</link>
+<guid isPermaLink='false'>baseten:dvjcg883tkl3:opened:investigating:minor:2026-12-17T06:05:28.141000+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 06:15:26 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated latency on GLM 5.3 Flash on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Thu, 17 Dec 2026 06:02:58 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/5s368jwvrbhy">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Baseten has stopped wobbling]]></title>
 <link>https://stspg.io/5qtbs1tnx0mj</link>
 <guid isPermaLink='false'>baseten:cc985cj4ngwm:resolved:resolved:minor:2026-12-17T04:23:12.300000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 23:15:52 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Increased latency for GitHub notifications</strong></p><p>Impact: major · Status: resolved · Duration: 1h 45m · Opened: Tue, 01 Dec 2026 21:27:08 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/y5qt5d0rtsxh">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 GitHub is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/y5qt5d0rtsxh</link>
-<guid isPermaLink='false'>github:r2ffm5ty5sfc:opened:investigating:major:2026-12-01T21:30:12.891000+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 21:30:51 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Increased latency for GitHub notifications</strong></p><p>Impact: major · Status: investigating · Opened: Tue, 01 Dec 2026 21:27:08 +0000</p><p>We’re investigating increased latency affecting GitHub notifications. We’ll share updates as we learn more.</p><p><a href="https://stspg.io/y5qt5d0rtsxh">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
