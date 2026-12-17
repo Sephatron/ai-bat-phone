@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "31 min",
+  "headline": "🟢 Baseten has stopped wobbling",
+  "id": "baseten:cc985cj4ngwm:resolved:resolved:minor:2026-12-17T04:23:12.300000+00:00",
+  "impact": "minor",
+  "incident_id": "cc985cj4ngwm",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-17T04:30:34.011783+00:00",
+  "started_at": "2026-12-17T03:52:01.277000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors on GLM 5.3 Flash on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/5qtbs1tnx0mj"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring the results.",
   "components": [
    "Model APIs"
@@ -7629,23 +7649,5 @@
   "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
   "transition": "opened",
   "url": "https://stspg.io/3tl6h35nnzwm"
- },
- {
-  "body": "Signing in with Apple is currently slow or failing for some users. This affects signing in to Lovable and signing in to apps built with Lovable. Our team is investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Lovable is a bit under the weather",
-  "id": "lovable:01M7NBKPZFNF56NDM7CD94G7TX:opened:investigating:minor:2026-11-17T18:19:17+00:00",
-  "impact": "minor",
-  "incident_id": "01M7NBKPZFNF56NDM7CD94G7TX",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-17T18:30:23.714006+00:00",
-  "started_at": "2026-11-17T18:16:51+00:00",
-  "status": "investigating",
-  "title": "Apple auth issues",
-  "transition": "opened",
-  "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
  }
 ]
