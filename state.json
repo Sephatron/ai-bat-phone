@@ -2211,7 +2211,7 @@
    "updated_at": "2026-10-30T01:20:15+00:00"
   },
   "cursor:ps_fa55151fa9a8ac4f": {
-   "impact": "major",
+   "impact": "critical",
    "last_seen_at": "2026-12-17T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-17T16:57:14+00:00"
