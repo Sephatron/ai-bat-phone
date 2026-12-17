@@ -1,5 +1,25 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring the results.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "👀 Baseten has applied a fix and is holding its breath",
+  "id": "baseten:cc985cj4ngwm:progress:monitoring:minor:2026-12-17T04:02:28.927000+00:00",
+  "impact": "minor",
+  "incident_id": "cc985cj4ngwm",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-17T04:15:36.266453+00:00",
+  "started_at": "2026-12-17T03:52:01.277000+00:00",
+  "status": "monitoring",
+  "title": "Elevated errors on GLM 5.3 Flash on Model APIs",
+  "transition": "progress",
+  "url": "https://stspg.io/5qtbs1tnx0mj"
+ },
+ {
   "body": "We are currently investigating this issue.",
   "components": [
    "Model APIs"
@@ -7627,23 +7647,5 @@
   "title": "Apple auth issues",
   "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M7NBKPZFNF56NDM7CD94G7TX"
- },
- {
-  "body": "We have identified a delay in our Costs API. We are working to resolve the issue.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 OpenAI is having a wobble",
-  "id": "openai:01M7N9VNR6X5SEC90M1YCDB36D:opened:investigating:minor:2026-11-17T17:46:15+00:00",
-  "impact": "minor",
-  "incident_id": "01M7N9VNR6X5SEC90M1YCDB36D",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-17T18:00:29.514059+00:00",
-  "started_at": "2026-11-17T17:46:15+00:00",
-  "status": "investigating",
-  "title": "Costs API data is delayed",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M7N9VNR6X5SEC90M1YCDB36D"
  }
 ]
