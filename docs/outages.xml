@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
+<link>https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB</link>
+<guid isPermaLink='false'>fireworks:01MA0KMEDW3XGFAVJKT4FG5HKB:resolved:resolved:minor:2026-12-16T23:48:14+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:34 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Ember-1</strong></p><p>Impact: minor · Status: resolved · Duration: 8 min · Opened: Wed, 16 Dec 2026 23:40:06 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Baseten has stopped wobbling]]></title>
 <link>https://stspg.io/867153m5v8w7</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 01 Dec 2026 19:15:11 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Degraded performance with Dots and Chat</strong></p><p>Impact: minor · Status: resolved · Duration: 55 min · Opened: Tue, 01 Dec 2026 18:08:38 +0000</p><p>A fix has been deployed and all affected services are operating normally again.</p><p><a href="https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable is fine again]]></title>
-<link>https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S</link>
-<guid isPermaLink='false'>lovable:01M8SBRF7F32GH8S9KSK30NT6S:resolved:resolved:none:2026-12-01T18:57:36+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 19:00:15 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Issues with domain purchases and DNS management</strong></p><p>Impact: unclassified · Status: resolved · Duration: 1h 05m · Opened: Tue, 01 Dec 2026 17:52:06 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.lovable.dev/incidents/01M8SBRF7F32GH8S9KSK30NT6S">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

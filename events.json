@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "8 min",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MA0KMEDW3XGFAVJKT4FG5HKB:resolved:resolved:minor:2026-12-16T23:48:14+00:00",
+  "impact": "minor",
+  "incident_id": "01MA0KMEDW3XGFAVJKT4FG5HKB",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T00:00:34.973777+00:00",
+  "started_at": "2026-12-16T23:40:06+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Ember-1",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA0KMEDW3XGFAVJKT4FG5HKB"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Model APIs"
@@ -7627,25 +7645,5 @@
   "title": "Kimi Code K3 TTFT 响应延迟升高",
   "transition": "resolved",
   "url": "https://stspg.io/6r5vjt477n16"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K3"
-  ],
-  "duration": "1h 34m",
-  "headline": "🟢 Moonshot AI (Kimi) is upright again. That took 1h 34m.",
-  "id": "moonshot:3x8v7k30zn64:resolved:resolved:critical:2026-11-17T10:12:43.502000+00:00",
-  "impact": "critical",
-  "incident_id": "3x8v7k30zn64",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-17T10:15:25.473724+00:00",
-  "started_at": "2026-11-17T08:37:44.597000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K3 TTFT 响应延迟升高",
-  "transition": "resolved",
-  "url": "https://stspg.io/35g3z539m0mv"
  }
 ]
