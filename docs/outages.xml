@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57</link>
+<guid isPermaLink='false'>cursor:ps_38cb27a78a1c1d57:progress:monitoring:none:2026-12-17T22:36:59+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 22:45:45 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Some Grok Bot messages failing or slow</strong></p><p>Impact: unclassified · Status: monitoring · Affects: Grok Bot · Opened: Thu, 17 Dec 2026 22:30:09 +0000</p><p>Grok Bot replies are recovering, and we're monitoring to confirm everything is back to normal. We'll share an update once it's fully resolved.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Cursor has a limp, not a break]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57</link>
 <guid isPermaLink='false'>cursor:ps_38cb27a78a1c1d57:opened:investigating:none:2026-12-17T22:30:09+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 12:45:43 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 12:37:44 +0000</p><p>We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability. Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available.</p><p><a href="https://stspg.io/pf9wn8kj0jh1">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Replit is fine again]]></title>
-<link>https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc</link>
-<guid isPermaLink='false'>replit:b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc:resolved:resolved:minor:2026-12-02T08:45:45.258580+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 08:45:45 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 08:42:50 +0000</p><p>[Resolved] This issue has been resolved. Production deployments and publishing are operating normally. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

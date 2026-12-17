@@ -1,5 +1,25 @@
 [
  {
+  "body": "Grok Bot replies are recovering, and we're monitoring to confirm everything is back to normal. We'll share an update once it's fully resolved.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_38cb27a78a1c1d57:progress:monitoring:none:2026-12-17T22:36:59+00:00",
+  "impact": "none",
+  "incident_id": "ps_38cb27a78a1c1d57",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-17T22:45:45.019601+00:00",
+  "started_at": "2026-12-17T22:30:09+00:00",
+  "status": "monitoring",
+  "title": "Some Grok Bot messages failing or slow",
+  "transition": "progress",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57"
+ },
+ {
   "body": "We're investigating an issue causing some Grok Bot messages to fail or respond slowly. Our team is actively working on a fix, and we'll share an update as soon as we have more information.",
   "components": [
    "Grok Bot"
@@ -7625,23 +7645,5 @@
   "title": "Service Degradation for GLM 5.3",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M7Q93C61EAHQE5WSZAP1N053"
- },
- {
-  "body": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI knows what it did",
-  "id": "openai:01M7Q99XRGP8T4DWJN8DSZXA1X:opened:identified:minor:2026-11-18T12:15:02+00:00",
-  "impact": "minor",
-  "incident_id": "01M7Q99XRGP8T4DWJN8DSZXA1X",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-18T12:15:12.555216+00:00",
-  "started_at": "2026-11-18T12:15:02+00:00",
-  "status": "identified",
-  "title": "Elevated conversation errors for Free and Go users",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X"
  }
 ]
