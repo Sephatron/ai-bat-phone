@@ -2,6 +2,24 @@
  {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
+  "duration": "55 min",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MA1PWD0968JJF2B7QAP8YSC6:resolved:resolved:minor:2026-12-17T10:51:11+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1PWD0968JJF2B7QAP8YSC6",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T11:00:26.916918+00:00",
+  "started_at": "2026-12-17T09:56:07+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1214",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6"
+ },
+ {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
   "duration": "1h 08m",
   "headline": "🟢 Fireworks AI has stopped wobbling",
   "id": "fireworks:01MA1KM0Y0819CCEM0K5WNTD5A:resolved:resolved:minor:2026-12-17T10:07:55+00:00",
@@ -7626,26 +7644,6 @@
   "status": "monitoring",
   "title": "Elevated TTFT on Kimi K3 on MAPIs",
   "transition": "progress",
-  "url": "https://stspg.io/jxl9hg90yg08"
- },
- {
-  "body": "We are currently investigating this issue.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "🟠 Baseten has a limp, not a break",
-  "id": "baseten:g2fm66c8w70d:opened:investigating:minor:2026-11-18T01:54:10.814000+00:00",
-  "impact": "minor",
-  "incident_id": "g2fm66c8w70d",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T02:00:21.007548+00:00",
-  "started_at": "2026-11-18T01:54:10.716000+00:00",
-  "status": "investigating",
-  "title": "Elevated TTFT on Kimi K3 on MAPIs",
-  "transition": "opened",
   "url": "https://stspg.io/jxl9hg90yg08"
  }
 ]

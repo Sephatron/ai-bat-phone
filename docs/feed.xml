@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
+<link>https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6</link>
+<guid isPermaLink='false'>fireworks:01MA1PWD0968JJF2B7QAP8YSC6:resolved:resolved:minor:2026-12-17T10:51:11+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 11:00:26 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1214</strong></p><p>Impact: minor · Status: resolved · Duration: 55 min · Opened: Thu, 17 Dec 2026 09:56:07 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MA1PWD0968JJF2B7QAP8YSC6">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
 <link>https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 07:00:45 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>New deployments and publishing are currently failing</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 06:48:32 +0000</p><p>[Identified] We are currently experiencing an issue causing new deployments and updates to published apps to fail. We have identified the root cause and are actively working on a fix. We will share another update as soon as deployments begin recovering. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/b32e6ebf-ecbd-4031-bf53-fb91bb9a93fc">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Replit is fine again]]></title>
-<link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
-<guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:resolved:resolved:minor:2026-12-02T05:45:51.040588+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 05:45:51 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Resolved: Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 05:33:13 +0000</p><p>[Resolved] We have resolved the issue. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
