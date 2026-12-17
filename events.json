@@ -1,5 +1,41 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "1h 08m",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MA1KM0Y0819CCEM0K5WNTD5A:resolved:resolved:minor:2026-12-17T10:07:55+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1KM0Y0819CCEM0K5WNTD5A",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T10:15:27.935841+00:00",
+  "started_at": "2026-12-17T08:59:07+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Kimi K3 US",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A"
+ },
+ {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "4 min",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH:resolved:resolved:minor:2026-12-17T10:01:21+00:00",
+  "impact": "minor",
+  "incident_id": "01MA1PY6TPCPXBZM3DK3F7SHPH",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-17T10:15:27.935841+00:00",
+  "started_at": "2026-12-17T09:57:06+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Ember-1",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH"
+ },
+ {
   "body": "We are seeing impacted performance for Ember-1. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7611,45 +7647,5 @@
   "title": "Elevated TTFT on Kimi K3 on MAPIs",
   "transition": "opened",
   "url": "https://stspg.io/jxl9hg90yg08"
- },
- {
-  "body": "The issue affecting editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork has been resolved. Impact occurred from 16:19 PT on November 17 / 00:19 UTC on November 18 to 17:33 PT on November 17 / 01:33 UTC on November 18.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "31 min",
-  "headline": "🟢 Claude has stopped wobbling",
-  "id": "anthropic:6prv10gjdpz1:resolved:resolved:minor:2026-11-18T01:44:40.807000+00:00",
-  "impact": "minor",
-  "incident_id": "6prv10gjdpz1",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-18T01:45:11.531389+00:00",
-  "started_at": "2026-11-18T01:13:15.164000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors affecting the Google Docs connector",
-  "transition": "resolved",
-  "url": "https://stspg.io/qz7tfhb7sl68"
- },
- {
-  "body": "We are investigating elevated errors when editing documents with the Google Docs connector on claude.ai, Claude Code, and Claude Cowork. Reading documents is not affected. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Claude",
-  "id": "anthropic:6prv10gjdpz1:opened:investigating:minor:2026-11-18T01:13:15.238000+00:00",
-  "impact": "minor",
-  "incident_id": "6prv10gjdpz1",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-18T01:15:15.745043+00:00",
-  "started_at": "2026-11-18T01:13:15.164000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors affecting the Google Docs connector",
-  "transition": "opened",
-  "url": "https://stspg.io/qz7tfhb7sl68"
  }
 ]

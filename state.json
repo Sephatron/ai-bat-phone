@@ -4295,8 +4295,8 @@
   "fireworks:01MA1KM0Y0819CCEM0K5WNTD5A": {
    "impact": "minor",
    "last_seen_at": "2026-12-17T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-17T08:59:07+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-17T10:07:55+00:00"
   },
   "fireworks:01MA1MY49WF00BF72X1AJEQECC": {
    "impact": "minor",
@@ -4313,8 +4313,8 @@
   "fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH": {
    "impact": "minor",
    "last_seen_at": "2026-12-17T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-17T09:57:06+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-17T10:01:21+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",

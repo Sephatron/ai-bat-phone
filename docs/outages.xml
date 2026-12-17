@@ -10,6 +10,22 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
+<link>https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A</link>
+<guid isPermaLink='false'>fireworks:01MA1KM0Y0819CCEM0K5WNTD5A:resolved:resolved:minor:2026-12-17T10:07:55+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 10:15:27 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Kimi K3 US</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 08m · Opened: Thu, 17 Dec 2026 08:59:07 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MA1KM0Y0819CCEM0K5WNTD5A">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH</link>
+<guid isPermaLink='false'>fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH:resolved:resolved:minor:2026-12-17T10:01:21+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 10:15:27 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Ember-1</strong></p><p>Impact: minor · Status: resolved · Duration: 4 min · Opened: Thu, 17 Dec 2026 09:57:06 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
 <link>https://status.fireworks.ai/incidents/01MA1PY6TPCPXBZM3DK3F7SHPH</link>
 <guid isPermaLink='false'>fireworks:01MA1PY6TPCPXBZM3DK3F7SHPH:opened:investigating:minor:2026-12-17T09:57:06+00:00</guid>
@@ -1592,22 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 05:45:51 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>Resolved: Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 05:33:13 +0000</p><p>[Resolved] We have resolved the issue. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude sorted itself out after 1h 13m]]></title>
-<link>https://stspg.io/k6j638b4nthq</link>
-<guid isPermaLink='false'>anthropic:fm226sc92blq:resolved:resolved:minor:2026-12-02T05:10:19.330000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 05:15:49 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Delays in the arrival of purchased Claude credits</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai, Claude Console (platform.claude.com) · Duration: 1h 13m · Opened: Wed, 02 Dec 2026 03:56:57 +0000</p><p>The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2.</p><p><a href="https://stspg.io/k6j638b4nthq">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Replit has found the culprit]]></title>
-<link>https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9</link>
-<guid isPermaLink='false'>replit:68337a67-e009-44ba-9dd0-757ae88b5ad9:opened:identified:minor:2026-12-02T04:30:44.630176+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 04:30:44 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Anthropic Models Facing Issues</strong></p><p>Impact: minor · Status: identified · Opened: Wed, 02 Dec 2026 04:19:48 +0000</p><p>[Identified] We have identified the root cause and are pushing a fix. Impacted: Replit Agent</p><p><a href="https://status.replit.com/incidents/68337a67-e009-44ba-9dd0-757ae88b5ad9">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
