@@ -1,5 +1,25 @@
 [
  {
+  "body": "Thank you for your patience. This incident has been resolved.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "22 min",
+  "headline": "🟢 Cursor lives. Pick your tools back up.",
+  "id": "cursor:ps_fa55151fa9a8ac4f:resolved:resolved:major:2026-12-17T16:57:14+00:00",
+  "impact": "major",
+  "incident_id": "ps_fa55151fa9a8ac4f",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-17T17:00:29.712079+00:00",
+  "started_at": "2026-12-17T16:34:40+00:00",
+  "status": "resolved",
+  "title": "Bot not loading",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring for service restoration.",
   "components": [
    "Grok Bot"
@@ -7625,25 +7645,5 @@
   "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
   "transition": "opened",
   "url": "https://stspg.io/3sbmvyy2ctyx"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "38 min",
-  "headline": "🟢 Baseten is fine again",
-  "id": "baseten:g2fm66c8w70d:resolved:resolved:minor:2026-11-18T02:32:34.048000+00:00",
-  "impact": "minor",
-  "incident_id": "g2fm66c8w70d",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T02:45:18.203369+00:00",
-  "started_at": "2026-11-18T01:54:10.716000+00:00",
-  "status": "resolved",
-  "title": "Elevated TTFT on Kimi K3 on MAPIs",
-  "transition": "resolved",
-  "url": "https://stspg.io/jxl9hg90yg08"
  }
 ]

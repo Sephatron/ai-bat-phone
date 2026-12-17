@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 17:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Cursor lives. Pick your tools back up.]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f</link>
+<guid isPermaLink='false'>cursor:ps_fa55151fa9a8ac4f:resolved:resolved:major:2026-12-17T16:57:14+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:29 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Bot not loading</strong></p><p>Impact: major · Status: resolved · Affects: Grok Bot · Duration: 22 min · Opened: Thu, 17 Dec 2026 16:34:40 +0000</p><p>Thank you for your patience. This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f</link>
