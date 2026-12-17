@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f</link>
+<guid isPermaLink='false'>cursor:ps_fa55151fa9a8ac4f:opened:monitoring:major:2026-12-17T16:44:20+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 16:45:27 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Bot not loading</strong></p><p>Impact: major · Status: monitoring · Affects: Grok Bot · Opened: Thu, 17 Dec 2026 16:34:40 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Vercel is back. Grass sufficiently touched.]]></title>
 <link>https://stspg.io/zmk08z76blrl</link>
 <guid isPermaLink='false'>vercel:k7gbhq72cbbr:resolved:resolved:major:2026-12-15T19:30:15.582000+00:00</guid>

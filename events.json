@@ -1,5 +1,25 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring for service restoration.",
+  "components": [
+   "Grok Bot"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_fa55151fa9a8ac4f:opened:monitoring:major:2026-12-17T16:44:20+00:00",
+  "impact": "major",
+  "incident_id": "ps_fa55151fa9a8ac4f",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-17T16:45:27.396314+00:00",
+  "started_at": "2026-12-17T16:34:40+00:00",
+  "status": "monitoring",
+  "title": "Bot not loading",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=grok-bot%2Fps_fa55151fa9a8ac4f"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "55 min",
@@ -7624,26 +7644,6 @@
   "status": "resolved",
   "title": "Elevated TTFT on Kimi K3 on MAPIs",
   "transition": "resolved",
-  "url": "https://stspg.io/jxl9hg90yg08"
- },
- {
-  "body": "A fix has been implemented and we are monitoring the results.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "👀 Baseten is on the mend. Don't get comfortable yet.",
-  "id": "baseten:g2fm66c8w70d:progress:monitoring:minor:2026-11-18T02:19:16.224000+00:00",
-  "impact": "minor",
-  "incident_id": "g2fm66c8w70d",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T02:30:19.627908+00:00",
-  "started_at": "2026-11-18T01:54:10.716000+00:00",
-  "status": "monitoring",
-  "title": "Elevated TTFT on Kimi K3 on MAPIs",
-  "transition": "progress",
   "url": "https://stspg.io/jxl9hg90yg08"
  }
 ]
