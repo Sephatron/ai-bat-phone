@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Replit is having a wobble]]></title>
+<link>https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949</link>
+<guid isPermaLink='false'>replit:001bf649-a386-4e9b-8631-95b3825a8949:opened:investigating:minor:2026-12-18T22:00:32.170370+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 22:00:32 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Publishing success rate dropped</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 18 Dec 2026 21:53:28 +0000</p><p>[Investigating] Some apps publishing are failing, we are actively investigating this. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949">Replit status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 OpenAI sorted itself out after 50 min]]></title>
 <link>https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 03 Dec 2026 15:00:28 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Lovable and published apps unavailable for many users</strong></p><p>Impact: minor · Status: resolved · Duration: 16 min · Opened: Thu, 03 Dec 2026 14:29:09 +0000</p><p>This incident has been resolved. Access to Lovable, login, and published apps are working normally again. All systems are operating normally.</p><p><a href="https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Lovable is a bit under the weather]]></title>
-<link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
-<guid isPermaLink='false'>lovable:01M8Y4Y8SV25WVQWK5CE8H5FH6:opened:investigating:minor:2026-12-03T14:29:09+00:00</guid>
-<pubDate>Thu, 03 Dec 2026 14:30:25 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Lovable and published apps unavailable for many users</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 03 Dec 2026 14:29:09 +0000</p><p>Many requests to Lovable are failing. You may not be able to sign in, open your projects, or use connectors, and published apps may not load. Retrying sometimes works. We’re investigating the cause of this issue.</p><p><a href="https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

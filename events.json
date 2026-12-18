@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Investigating] Some apps publishing are failing, we are actively investigating this. Impacted: Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Replit is having a wobble",
+  "id": "replit:001bf649-a386-4e9b-8631-95b3825a8949:opened:investigating:minor:2026-12-18T22:00:32.170370+00:00",
+  "impact": "minor",
+  "incident_id": "001bf649-a386-4e9b-8631-95b3825a8949",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-18T22:00:32.170370+00:00",
+  "started_at": "2026-12-18T21:53:28+00:00",
+  "status": "investigating",
+  "title": "Publishing success rate dropped",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949"
+ },
+ {
   "body": "We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience.",
   "components": [],
   "duration": "50 min",
@@ -7625,23 +7643,5 @@
   "title": "Delays in observability data",
   "transition": "progress",
   "url": "https://stspg.io/mskmcg5p67tp"
- },
- {
-  "body": "Systems are now operational across all products. We will post a root cause analysis after an extensive review.",
-  "components": [],
-  "duration": "5h 28m",
-  "headline": "🟢 ElevenLabs has stopped wobbling",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:minor:2026-11-18T21:02:57+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-18T21:15:39.952139+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "resolved",
-  "title": "Increased latency and API errors",
-  "transition": "resolved",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]
