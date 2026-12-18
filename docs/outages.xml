@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI sorted itself out after 4h 16m]]></title>
+<link>https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9</link>
+<guid isPermaLink='false'>openai:01MA4ZBEKATQ731FN6HPE08YQ9:resolved:resolved:minor:2026-12-18T20:38:12+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 20:45:29 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)</strong></p><p>Impact: minor · Status: resolved · Duration: 4h 16m · Opened: Fri, 18 Dec 2026 16:21:52 +0000</p><p>ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
 <link>https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD</link>
 <guid isPermaLink='false'>openai:01MA5BNV2RZZF6BR4WXDGV5ECD:progress:monitoring:minor:2026-12-18T20:29:37+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 03 Dec 2026 12:00:28 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: resolved · Affects: Copilot AI Model Providers · Duration: 28 min · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Tools down: GitHub is broken]]></title>
-<link>https://stspg.io/44r0zc0cdyxh</link>
-<guid isPermaLink='false'>github:1hp0szvgfvx1:opened:investigating:critical:2026-12-03T11:29:40.767000+00:00</guid>
-<pubDate>Thu, 03 Dec 2026 11:30:22 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Affects: Copilot AI Model Providers · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>We are investigating reports of degraded availability for Copilot AI Model Providers</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

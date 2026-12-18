@@ -1,5 +1,23 @@
 [
  {
+  "body": "ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "4h 16m",
+  "headline": "🟢 OpenAI sorted itself out after 4h 16m",
+  "id": "openai:01MA4ZBEKATQ731FN6HPE08YQ9:resolved:resolved:minor:2026-12-18T20:38:12+00:00",
+  "impact": "minor",
+  "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T20:45:29.554120+00:00",
+  "started_at": "2026-12-18T16:21:52+00:00",
+  "status": "resolved",
+  "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+ },
+ {
   "body": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
   "components": [],
   "duration": "",
@@ -7629,28 +7647,6 @@
   "status": "identified",
   "title": "Delays in observability data",
   "transition": "progress",
-  "url": "https://stspg.io/mskmcg5p67tp"
- },
- {
-  "body": "We are investigating an issue where observability and billing data is delayed. Run status on the Workflows dashboard on Vercel may be reported as “pending” even though the run may have already started or finished. Observability data on the AI Gateway dashboard is delayed and users may see low traffic. We will provide additional updates as we have them.",
-  "components": [
-   "AI Gateway",
-   "Observability",
-   "Workflow"
-  ],
-  "duration": "",
-  "headline": "🔴 Vercel is on the floor. Kettle on, grass outside.",
-  "id": "vercel:c83fx5n8008f:opened:investigating:major:2026-11-18T20:44:33.727000+00:00",
-  "impact": "major",
-  "incident_id": "c83fx5n8008f",
-  "kind": "incident",
-  "provider_key": "vercel",
-  "provider_name": "Vercel",
-  "published_at": "2026-11-18T20:45:40.310165+00:00",
-  "started_at": "2026-11-18T20:44:33.556000+00:00",
-  "status": "investigating",
-  "title": "Delays in observability data",
-  "transition": "opened",
   "url": "https://stspg.io/mskmcg5p67tp"
  }
 ]
