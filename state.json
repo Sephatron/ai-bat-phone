@@ -7100,6 +7100,12 @@
    "status": "resolved",
    "updated_at": "2026-12-17T18:25:41+00:00"
   },
+  "openai:01MA37A2APHTRAC9CNQQN6MNJP": {
+   "impact": "none",
+   "last_seen_at": "2026-12-18T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-18T00:02:26+00:00"
+  },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",
    "last_seen_at": "2026-11-10T00:00:00+00:00",

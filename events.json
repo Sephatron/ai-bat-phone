@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating an issue that is preventing new support cases from being created. In the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is sulking, mildly",
+  "id": "openai:01MA37A2APHTRAC9CNQQN6MNJP:opened:investigating:none:2026-12-18T00:02:26+00:00",
+  "impact": "none",
+  "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T00:15:48.490987+00:00",
+  "started_at": "2026-12-18T00:02:26+00:00",
+  "status": "investigating",
+  "title": "Issue creating new support requests",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+ },
+ {
   "body": "This incident has been resolved as of 22:33 UTC. Grok Bot messages are getting replies normally again.",
   "components": [
    "Grok Bot"
@@ -7629,23 +7647,5 @@
   "title": "Increased latency and API errors",
   "transition": "opened",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "1h 58m",
-  "headline": "🟢 OpenAI has stopped wobbling",
-  "id": "openai:01M7Q99XRGP8T4DWJN8DSZXA1X:resolved:resolved:minor:2026-11-18T14:13:46+00:00",
-  "impact": "minor",
-  "incident_id": "01M7Q99XRGP8T4DWJN8DSZXA1X",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-18T14:15:12.618719+00:00",
-  "started_at": "2026-11-18T12:15:02+00:00",
-  "status": "resolved",
-  "title": "Elevated conversation errors for Free and Go users",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X"
  }
 ]

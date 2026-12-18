@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 OpenAI is sulking, mildly]]></title>
+<link>https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP</link>
+<guid isPermaLink='false'>openai:01MA37A2APHTRAC9CNQQN6MNJP:opened:investigating:none:2026-12-18T00:02:26+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 00:15:48 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Issue creating new support requests</strong></p><p>Impact: unclassified · Status: investigating · Opened: Fri, 18 Dec 2026 00:02:26 +0000</p><p>We’re investigating an issue that is preventing new support cases from being created. In the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.</p><p><a href="https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
 <link>https://status.x.ai/history?incident=grok-bot%2Fps_38cb27a78a1c1d57</link>
 <guid isPermaLink='false'>cursor:ps_38cb27a78a1c1d57:resolved:resolved:none:2026-12-17T22:47:02+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 16:30:43 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Webhooks, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>We are investigating delays with Webhooks and Actions workflows.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub sorted itself out after 15 min]]></title>
-<link>https://stspg.io/pf9wn8kj0jh1</link>
-<guid isPermaLink='false'>github:4vb3myg6142y:resolved:resolved:minor:2026-12-02T12:53:24.404000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:43 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Affects: Copilot AI Model Providers · Duration: 15 min · Opened: Wed, 02 Dec 2026 12:37:44 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/pf9wn8kj0jh1">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
