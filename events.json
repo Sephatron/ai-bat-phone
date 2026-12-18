@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "2h 07m",
+  "headline": "🟢 OpenAI sorted itself out after 2h 07m",
+  "id": "openai:01MA4ZBEKATQ731FN6HPE08YQ9:resolved:resolved:minor:2026-12-18T18:29:14+00:00",
+  "impact": "minor",
+  "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T18:30:30.543807+00:00",
+  "started_at": "2026-12-18T16:21:52+00:00",
+  "status": "resolved",
+  "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+ },
+ {
   "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
   "components": [],
   "duration": "",
@@ -7634,23 +7652,5 @@
   "title": "Issues with image and video generation",
   "transition": "resolved",
   "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
- },
- {
-  "body": "[Resolved] This is resolved. Voice input has been working normally since about 9:15 AM PT.",
-  "components": [],
-  "duration": "",
-  "headline": "🟢 Replit sorted itself out after a while",
-  "id": "replit:e88d92af-2c74-4b59-b252-6cfcc723e4b2:resolved:resolved:minor:2026-11-18T18:45:40.349229+00:00",
-  "impact": "minor",
-  "incident_id": "e88d92af-2c74-4b59-b252-6cfcc723e4b2",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-18T18:45:40.349229+00:00",
-  "started_at": "2026-11-18T18:30:58+00:00",
-  "status": "resolved",
-  "title": "Voice input degraded",
-  "transition": "resolved",
-  "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
  }
 ]

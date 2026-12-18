@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI sorted itself out after 2h 07m]]></title>
+<link>https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9</link>
+<guid isPermaLink='false'>openai:01MA4ZBEKATQ731FN6HPE08YQ9:resolved:resolved:minor:2026-12-18T18:29:14+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 18:30:30 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)</strong></p><p>Impact: minor · Status: resolved · Duration: 2h 07m · Opened: Fri, 18 Dec 2026 16:21:52 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 OpenAI is a bit under the weather]]></title>
 <link>https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9</link>
 <guid isPermaLink='false'>openai:01MA4ZBEKATQ731FN6HPE08YQ9:opened:investigating:minor:2026-12-18T16:21:52+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 03 Dec 2026 01:00:48 +0000</pubDate>
 <category>Perplexity</category>
 <description><![CDATA[<p><strong>AI Bat Phone cannot read Perplexity's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.perplexity.com/history.rss: 2 of 4 entries in an unrecognised format</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub sorted itself out after 42 min]]></title>
-<link>https://stspg.io/y9p49lzj0f3f</link>
-<guid isPermaLink='false'>github:fz3np48rbd0h:resolved:resolved:minor:2026-12-02T23:06:36.535000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 23:15:43 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Duration: 42 min · Opened: Wed, 02 Dec 2026 22:24:24 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/y9p49lzj0f3f">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
