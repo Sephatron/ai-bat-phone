@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Investigating] Some users are experiencing issues with development environments, checkpoints, merges, and deployments. We're investigating and working to restore normal functionality. Next update in 30 minutes. Impacted: Development Sandboxes, Replit Agent, Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Replit is sulking, mildly",
+  "id": "replit:599682e6-bfd5-444c-81ca-f7cc5981ff1c:opened:investigating:minor:2026-12-18T04:45:31.962358+00:00",
+  "impact": "minor",
+  "incident_id": "599682e6-bfd5-444c-81ca-f7cc5981ff1c",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-18T04:45:31.962358+00:00",
+  "started_at": "2026-12-18T04:44:58+00:00",
+  "status": "investigating",
+  "title": "Issues affecting development environments and checkpoints",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c"
+ },
+ {
   "body": "We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident. Response times may be longer than usual while we address the backlog.",
   "components": [],
   "duration": "",
@@ -7625,25 +7643,5 @@
   "title": "Voice input degraded",
   "transition": "opened",
   "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "27 min",
-  "headline": "🟢 Baseten is fine again",
-  "id": "baseten:hmyts6546vzf:resolved:resolved:minor:2026-11-18T16:05:40.905000+00:00",
-  "impact": "minor",
-  "incident_id": "hmyts6546vzf",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T16:15:13.014579+00:00",
-  "started_at": "2026-11-18T15:38:17.753000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors on GLM-5.3-Flash on Model APIs",
-  "transition": "resolved",
-  "url": "https://stspg.io/1schy3g4w0wf"
  }
 ]
