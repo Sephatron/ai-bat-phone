@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 OpenAI has found the culprit",
+  "id": "openai:01MA37A2APHTRAC9CNQQN6MNJP:progress:identified:none:2026-12-18T00:31:50+00:00",
+  "impact": "none",
+  "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T00:45:31.887859+00:00",
+  "started_at": "2026-12-18T00:02:26+00:00",
+  "status": "identified",
+  "title": "Issue creating new support requests",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+ },
+ {
   "body": "We’re investigating an issue that is preventing new support cases from being created. In the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
   "components": [],
   "duration": "",
@@ -7629,23 +7647,5 @@
   "title": "Elevated errors on GLM-5.3-Flash on Model APIs",
   "transition": "opened",
   "url": "https://stspg.io/1schy3g4w0wf"
- },
- {
-  "body": "We’re now seeing that some agent conversations are impacted by this issue. We’re still investigating this and will continue to post updates as they become available.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 ElevenLabs is a bit under the weather",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:opened:investigating:minor:2026-11-18T15:41:47+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-18T15:45:19.813529+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "investigating",
-  "title": "Increased latency and API errors",
-  "transition": "opened",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]
