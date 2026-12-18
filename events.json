@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3.1 Pro. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01MA5QGVFX64HWDFZ6R0D91HFG:opened:investigating:minor:2026-12-18T23:24:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MA5QGVFX64HWDFZ6R0D91HFG",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-18T23:30:34.449270+00:00",
+  "started_at": "2026-12-18T23:24:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3.1 Pro",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA5QGVFX64HWDFZ6R0D91HFG"
+ },
+ {
   "body": "[Resolved] Some apps publishing are failing, we are actively investigating this. Impacted: Publishing",
   "components": [],
   "duration": "",
@@ -7615,28 +7633,5 @@
   "title": "Service Outage for Kimi K3.1 Pro",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "AI Gateway",
-   "Observability",
-   "Queues",
-   "Workflow"
-  ],
-  "duration": "3h 09m",
-  "headline": "🟢 Vercel lives. Pick your tools back up.",
-  "id": "vercel:c83fx5n8008f:resolved:resolved:major:2026-11-18T23:53:54.366000+00:00",
-  "impact": "major",
-  "incident_id": "c83fx5n8008f",
-  "kind": "incident",
-  "provider_key": "vercel",
-  "provider_name": "Vercel",
-  "published_at": "2026-11-19T00:00:39.914833+00:00",
-  "started_at": "2026-11-18T20:44:33.556000+00:00",
-  "status": "resolved",
-  "title": "Delays in observability data",
-  "transition": "resolved",
-  "url": "https://stspg.io/mskmcg5p67tp"
  }
 ]
