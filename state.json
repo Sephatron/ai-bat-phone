@@ -41,9 +41,7 @@
    "consecutive_failures": 0
   },
   "moonshot": {
-   "consecutive_failures": 1,
-   "failing_since": "2026-12-18T17:00:00+00:00",
-   "last_error": "https://status.moonshot.cn/api/v2/incidents.json: The read operation timed out"
+   "consecutive_failures": 0
   },
   "openai": {
    "consecutive_failures": 0
@@ -4317,6 +4315,12 @@
    "last_seen_at": "2026-12-18T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-17T10:01:21+00:00"
+  },
+  "fireworks:01MA53WTKDNNCR3ABKM4TV01P6": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-18T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-18T17:44:11+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",
