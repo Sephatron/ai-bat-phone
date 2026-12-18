@@ -1,5 +1,23 @@
 [
  {
+  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
+  "components": [],
+  "duration": "",
+  "headline": "📡 Still watching. Nothing to report.",
+  "id": "meta:all:alive:2026-12-18",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "batphone",
+  "provider_name": "AI Bat Phone",
+  "published_at": "2026-12-18T15:15:32.318202+00:00",
+  "started_at": "2026-12-18T15:15:32.318202+00:00",
+  "status": "alive",
+  "title": "Still watching 21 provider status pages",
+  "transition": "alive",
+  "url": "https://sephatron.github.io/ai-bat-phone"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "11h 05m",
@@ -7625,23 +7643,5 @@
   "title": "Issues with image and video generation and file storage",
   "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
- },
- {
-  "body": "[Monitoring] Voice input is working again for most users. We’re watching it while our provider finishes their fix. Next update by 10:00 AM PT.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 Replit has applied a fix and is holding its breath",
-  "id": "replit:e88d92af-2c74-4b59-b252-6cfcc723e4b2:progress:monitoring:minor:2026-11-18T17:30:40.853534+00:00",
-  "impact": "minor",
-  "incident_id": "e88d92af-2c74-4b59-b252-6cfcc723e4b2",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-18T17:30:40.853534+00:00",
-  "started_at": "2026-11-18T17:29:35+00:00",
-  "status": "monitoring",
-  "title": "Voice input degraded",
-  "transition": "progress",
-  "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
  }
 ]
