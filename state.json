@@ -140,6 +140,12 @@
    "status": "resolved",
    "updated_at": "2026-09-03T12:56:26.648000+00:00"
   },
+  "anthropic:2bh29nlrjdcv": {
+   "impact": "major",
+   "last_seen_at": "2026-12-18T00:00:00+00:00",
+   "status": "identified",
+   "updated_at": "2026-12-18T15:27:46.343000+00:00"
+  },
   "anthropic:2pt83vlkk7x7": {
    "impact": "minor",
    "last_seen_at": "2026-12-18T00:00:00+00:00",

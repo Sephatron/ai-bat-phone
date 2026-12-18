@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Claude knows what it did]]></title>
+<link>https://stspg.io/k6r9sjm5jcsg</link>
+<guid isPermaLink='false'>anthropic:2bh29nlrjdcv:opened:identified:major:2026-12-18T15:27:46.343000+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 15:30:31 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</strong></p><p>Impact: major · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Fri, 18 Dec 2026 15:27:46 +0000</p><p>We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/k6r9sjm5jcsg">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[📡 Still watching. Nothing to report.]]></title>
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <guid isPermaLink='false'>meta:all:alive:2026-12-18</guid>

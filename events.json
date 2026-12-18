@@ -1,5 +1,28 @@
 [
  {
+  "body": "We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "",
+  "headline": "🔍 Claude knows what it did",
+  "id": "anthropic:2bh29nlrjdcv:opened:identified:major:2026-12-18T15:27:46.343000+00:00",
+  "impact": "major",
+  "incident_id": "2bh29nlrjdcv",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-18T15:30:31.765206+00:00",
+  "started_at": "2026-12-18T15:27:46.138000+00:00",
+  "status": "identified",
+  "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+  "transition": "opened",
+  "url": "https://stspg.io/k6r9sjm5jcsg"
+ },
+ {
   "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
   "components": [],
   "duration": "",
@@ -7625,23 +7648,5 @@
   "title": "Outage on app.baseten.co. Inference is not affected",
   "transition": "opened",
   "url": "https://stspg.io/fk7rmpffjd1z"
- },
- {
-  "body": "Some users are currently having problems with generating images and videos as well as file and document storage in their projects. The agent may fail generating these assets or work without access to uploaded documents. Our team is investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Lovable is having a wobble",
-  "id": "lovable:01M7QX08RHE6NTPPEPPAHA714J:opened:investigating:minor:2026-11-18T17:59:17+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QX08RHE6NTPPEPPAHA714J",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-18T18:00:49.230180+00:00",
-  "started_at": "2026-11-18T17:59:17+00:00",
-  "status": "investigating",
-  "title": "Issues with image and video generation and file storage",
-  "transition": "opened",
-  "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
  }
 ]
