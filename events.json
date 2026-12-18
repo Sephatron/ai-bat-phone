@@ -1,5 +1,23 @@
 [
  {
+  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+  "components": [],
+  "duration": "11h 05m",
+  "headline": "🟢 OpenAI sorted itself out after 11h 05m",
+  "id": "openai:01MA37A2APHTRAC9CNQQN6MNJP:resolved:resolved:none:2026-12-18T11:08:05+00:00",
+  "impact": "none",
+  "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T11:15:30.605622+00:00",
+  "started_at": "2026-12-18T00:02:26+00:00",
+  "status": "resolved",
+  "title": "Issue creating new support requests",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+ },
+ {
   "body": "[Monitoring] We've rolled back the change affecting some development environments. Recovery is underway, and a small number of users may experience a brief disconnection. We'll provide another update by 10:30 PM PT. Impacted: Development Sandboxes, Replit Agent, Publishing",
   "components": [],
   "duration": "",
@@ -7625,23 +7643,5 @@
   "title": "Voice input degraded",
   "transition": "progress",
   "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "23h 29m",
-  "headline": "🟢 OpenAI has stopped wobbling",
-  "id": "openai:01M7N9VNR6X5SEC90M1YCDB36D:resolved:resolved:minor:2026-11-18T17:15:46+00:00",
-  "impact": "minor",
-  "incident_id": "01M7N9VNR6X5SEC90M1YCDB36D",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-18T17:30:40.853534+00:00",
-  "started_at": "2026-11-17T17:46:15+00:00",
-  "status": "resolved",
-  "title": "Costs API data is delayed",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7N9VNR6X5SEC90M1YCDB36D"
  }
 ]

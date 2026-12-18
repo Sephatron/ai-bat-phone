@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 OpenAI sorted itself out after 11h 05m]]></title>
+<link>https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP</link>
+<guid isPermaLink='false'>openai:01MA37A2APHTRAC9CNQQN6MNJP:resolved:resolved:none:2026-12-18T11:08:05+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 11:15:30 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Issue creating new support requests</strong></p><p>Impact: unclassified · Status: resolved · Duration: 11h 05m · Opened: Fri, 18 Dec 2026 00:02:26 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Replit has applied a fix and is holding its breath]]></title>
 <link>https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c</link>
 <guid isPermaLink='false'>replit:599682e6-bfd5-444c-81ca-f7cc5981ff1c:progress:monitoring:minor:2026-12-18T06:15:31.128222+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 18:15:44 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>Replit Agent is having errors with publishing</strong></p><p>Impact: minor · Status: resolved · Opened: Wed, 02 Dec 2026 18:10:46 +0000</p><p>[Resolved] Publishing flow should be working as normal now. Impacted: Publishing, Published Apps</p><p><a href="https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Replit has applied a fix and is holding its breath]]></title>
-<link>https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83</link>
-<guid isPermaLink='false'>replit:53ef17c8-9888-439b-9dcb-43296c5eed83:progress:monitoring:minor:2026-12-02T18:00:46.735747+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 18:00:46 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Replit Agent is having errors with publishing</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 17:59:42 +0000</p><p>[Monitoring] We have rolled out a fix. Publishing should not be recovering. Impacted: Publishing, Published Apps</p><p><a href="https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

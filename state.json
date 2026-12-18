@@ -7109,8 +7109,8 @@
   "openai:01MA37A2APHTRAC9CNQQN6MNJP": {
    "impact": "none",
    "last_seen_at": "2026-12-18T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-18T04:06:59+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-18T11:08:05+00:00"
   },
   "openai:01MA3JF2R6SXKN7GE5E1319J6Q": {
    "impact": "none",
