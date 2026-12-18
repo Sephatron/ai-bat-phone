@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Replit sorted itself out after a while]]></title>
+<link>https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949</link>
+<guid isPermaLink='false'>replit:001bf649-a386-4e9b-8631-95b3825a8949:resolved:resolved:minor:2026-12-18T22:30:28.838631+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 22:30:28 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Publishing success rate dropped</strong></p><p>Impact: minor · Status: resolved · Opened: Fri, 18 Dec 2026 22:24:28 +0000</p><p>[Resolved] Some apps publishing are failing, we are actively investigating this. Impacted: Publishing</p><p><a href="https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Replit is having a wobble]]></title>
 <link>https://status.replit.com/incidents/001bf649-a386-4e9b-8631-95b3825a8949</link>
 <guid isPermaLink='false'>replit:001bf649-a386-4e9b-8631-95b3825a8949:opened:investigating:minor:2026-12-18T22:00:32.170370+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 03 Dec 2026 20:15:24 +0000</pubDate>
 <category>ElevenLabs</category>
 <description><![CDATA[<p><strong>Intermittent Elevated Tail Latency and Connection Timeouts</strong></p><p>Impact: minor · Status: monitoring · Opened: Thu, 03 Dec 2026 20:07:25 +0000</p><p>Between 1:30PM UTC and 4:30PM UTC, we observed intermittently elevated tail latencies for TTS requests. Brief bursts of timeouts also occurred between 4:13PM UTC and 4:27PM UTC, affecting less than 1% of requests. We have applied mitigations and performance has stabilized, with no widespread active impact at this time. Our engineering team is rolling out additional stability improvements and actively monitoring to ensure full resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB">ElevenLabs status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Lovable is fine again]]></title>
-<link>https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6</link>
-<guid isPermaLink='false'>lovable:01M8Y4Y8SV25WVQWK5CE8H5FH6:resolved:resolved:minor:2026-12-03T14:45:54+00:00</guid>
-<pubDate>Thu, 03 Dec 2026 15:00:28 +0000</pubDate>
-<category>Lovable</category>
-<description><![CDATA[<p><strong>Lovable and published apps unavailable for many users</strong></p><p>Impact: minor · Status: resolved · Duration: 16 min · Opened: Thu, 03 Dec 2026 14:29:09 +0000</p><p>This incident has been resolved. Access to Lovable, login, and published apps are working normally again. All systems are operating normally.</p><p><a href="https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6">Lovable status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

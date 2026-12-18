@@ -857,13 +857,5 @@
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: resolved · Affects: AI Gateway, Observability, Queues, Workflow · Duration: 3h 09m · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[👀 Vercel has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/mskmcg5p67tp</link>
-<guid isPermaLink='false'>vercel:c83fx5n8008f:progress:monitoring:major:2026-11-18T21:30:30.308000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 21:45:44 +0000</pubDate>
-<category>Vercel</category>
-<description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: monitoring · Affects: AI Gateway, Observability, Queues, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>A fix has been implemented, and recovery is in process. We are monitoring the results and will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
