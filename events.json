@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve resolved the service disruption affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, API webhooks, Dots, mobile subscription updates, and the Compliance API. Thank you for your patience.",
+  "components": [],
+  "duration": "50 min",
+  "headline": "🟢 OpenAI sorted itself out after 50 min",
+  "id": "openai:01MA5BNV2RZZF6BR4WXDGV5ECD:resolved:resolved:minor:2026-12-18T20:47:26+00:00",
+  "impact": "minor",
+  "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T21:00:32.497131+00:00",
+  "started_at": "2026-12-18T19:57:15+00:00",
+  "status": "resolved",
+  "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+  "transition": "resolved",
+  "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+ },
+ {
   "body": "ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "4h 16m",
@@ -7625,28 +7643,5 @@
   "title": "Increased latency and API errors",
   "transition": "resolved",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "The issue has been identified and a fix is being implemented.",
-  "components": [
-   "AI Gateway",
-   "Observability",
-   "Queues",
-   "Workflow"
-  ],
-  "duration": "",
-  "headline": "🔍 Vercel has identified the problem. Fix pending.",
-  "id": "vercel:c83fx5n8008f:progress:identified:major:2026-11-18T20:55:25.880000+00:00",
-  "impact": "major",
-  "incident_id": "c83fx5n8008f",
-  "kind": "incident",
-  "provider_key": "vercel",
-  "provider_name": "Vercel",
-  "published_at": "2026-11-18T21:00:49.335698+00:00",
-  "started_at": "2026-11-18T20:44:33.556000+00:00",
-  "status": "identified",
-  "title": "Delays in observability data",
-  "transition": "progress",
-  "url": "https://stspg.io/mskmcg5p67tp"
  }
 ]
