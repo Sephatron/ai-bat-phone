@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 OpenAI is a bit under the weather]]></title>
+<link>https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9</link>
+<guid isPermaLink='false'>openai:01MA4ZBEKATQ731FN6HPE08YQ9:opened:investigating:minor:2026-12-18T16:21:52+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 16:30:32 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 18 Dec 2026 16:21:52 +0000</p><p>We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.</p><p><a href="https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
 <link>https://stspg.io/k6r9sjm5jcsg</link>
 <guid isPermaLink='false'>anthropic:2bh29nlrjdcv:resolved:resolved:major:2026-12-18T15:59:24.838000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 23:15:43 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: resolved · Duration: 42 min · Opened: Wed, 02 Dec 2026 22:24:24 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/y9p49lzj0f3f">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is having a wobble]]></title>
-<link>https://stspg.io/y9p49lzj0f3f</link>
-<guid isPermaLink='false'>github:fz3np48rbd0h:opened:investigating:minor:2026-12-02T22:25:05.174000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 22:30:43 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 02 Dec 2026 22:24:24 +0000</p><p>We are investigating delays in notification delivery. Some notifications, including email, web and mobile notifications, may arrive more than an hour late. We are working to process the backlog and will provide another update within 30 minutes.</p><p><a href="https://stspg.io/y9p49lzj0f3f">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 OpenAI is a bit under the weather",
+  "id": "openai:01MA4ZBEKATQ731FN6HPE08YQ9:opened:investigating:minor:2026-12-18T16:21:52+00:00",
+  "impact": "minor",
+  "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T16:30:32.881143+00:00",
+  "started_at": "2026-12-18T16:21:52+00:00",
+  "status": "investigating",
+  "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+ },
+ {
   "body": "The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC.",
   "components": [
    "claude.ai",
@@ -7634,23 +7652,5 @@
   "title": "Voice input degraded",
   "transition": "resolved",
   "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
- },
- {
-  "body": "The issue that affected image and video generation as well as documents and files should now be resolved. We’ll continue to monitor the situation. Thank you for your patience.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 Lovable thinks it's fixed and is watching nervously",
-  "id": "lovable:01M7QX08RHE6NTPPEPPAHA714J:progress:monitoring:minor:2026-11-18T18:28:25+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QX08RHE6NTPPEPPAHA714J",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-18T18:30:44.615506+00:00",
-  "started_at": "2026-11-18T17:59:17+00:00",
-  "status": "monitoring",
-  "title": "Issues with image and video generation",
-  "transition": "progress",
-  "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
  }
 ]
