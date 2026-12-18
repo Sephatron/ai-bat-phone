@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Monitoring] We've rolled back the change affecting some development environments. Recovery is underway, and a small number of users may experience a brief disconnection. We'll provide another update by 10:30 PM PT. Impacted: Development Sandboxes, Replit Agent, Publishing",
+  "components": [],
+  "duration": "",
+  "headline": "👀 Replit has applied a fix and is holding its breath",
+  "id": "replit:599682e6-bfd5-444c-81ca-f7cc5981ff1c:progress:monitoring:minor:2026-12-18T06:15:31.128222+00:00",
+  "impact": "minor",
+  "incident_id": "599682e6-bfd5-444c-81ca-f7cc5981ff1c",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-18T06:15:31.128222+00:00",
+  "started_at": "2026-12-18T06:03:35+00:00",
+  "status": "monitoring",
+  "title": "Development environments and checkpoints are recovering",
+  "transition": "progress",
+  "url": "https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c"
+ },
+ {
   "body": "[Investigating] Some users are experiencing issues with development environments, checkpoints, merges, and deployments. We're investigating and working to restore normal functionality. Next update in 30 minutes. Impacted: Development Sandboxes, Replit Agent, Publishing",
   "components": [],
   "duration": "",
@@ -7625,23 +7643,5 @@
   "title": "Costs API data is delayed",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M7N9VNR6X5SEC90M1YCDB36D"
- },
- {
-  "body": "[Identified] Voice input (speech to text) is failing or slower than usual for some users because of an issue at our transcription provider. Typing still works normally. We’re monitoring their fix and will post an update by 9:30 AM PT.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 Replit has identified the problem. Fix pending.",
-  "id": "replit:e88d92af-2c74-4b59-b252-6cfcc723e4b2:opened:identified:minor:2026-11-18T17:00:43.279305+00:00",
-  "impact": "minor",
-  "incident_id": "e88d92af-2c74-4b59-b252-6cfcc723e4b2",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-18T17:00:43.279305+00:00",
-  "started_at": "2026-11-18T16:56:44+00:00",
-  "status": "identified",
-  "title": "Voice input degraded",
-  "transition": "opened",
-  "url": "https://status.replit.com/incidents/e88d92af-2c74-4b59-b252-6cfcc723e4b2"
  }
 ]

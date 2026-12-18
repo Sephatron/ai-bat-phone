@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Replit has applied a fix and is holding its breath]]></title>
+<link>https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c</link>
+<guid isPermaLink='false'>replit:599682e6-bfd5-444c-81ca-f7cc5981ff1c:progress:monitoring:minor:2026-12-18T06:15:31.128222+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 06:15:31 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>Development environments and checkpoints are recovering</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 18 Dec 2026 06:03:35 +0000</p><p>[Monitoring] We've rolled back the change affecting some development environments. Recovery is underway, and a small number of users may experience a brief disconnection. We'll provide another update by 10:30 PM PT. Impacted: Development Sandboxes, Replit Agent, Publishing</p><p><a href="https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c">Replit status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Replit is sulking, mildly]]></title>
 <link>https://status.replit.com/incidents/599682e6-bfd5-444c-81ca-f7cc5981ff1c</link>
 <guid isPermaLink='false'>replit:599682e6-bfd5-444c-81ca-f7cc5981ff1c:opened:investigating:minor:2026-12-18T04:45:31.962358+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 18:00:46 +0000</pubDate>
 <category>Replit</category>
 <description><![CDATA[<p><strong>Replit Agent is having errors with publishing</strong></p><p>Impact: minor · Status: monitoring · Opened: Wed, 02 Dec 2026 17:59:42 +0000</p><p>[Monitoring] We have rolled out a fix. Publishing should not be recovering. Impacted: Publishing, Published Apps</p><p><a href="https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83">Replit status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Replit is sulking, mildly]]></title>
-<link>https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83</link>
-<guid isPermaLink='false'>replit:53ef17c8-9888-439b-9dcb-43296c5eed83:opened:investigating:minor:2026-12-02T17:45:45.413783+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 17:45:45 +0000</pubDate>
-<category>Replit</category>
-<description><![CDATA[<p><strong>Replit Agent is having errors with publishing</strong></p><p>Impact: minor · Status: investigating · Opened: Wed, 02 Dec 2026 17:39:46 +0000</p><p>[Investigating] We are seeing elevated errors on view publishing logs and publishing pane. Agent may also be unable to check your published app's logs. We are working on a fix. Impacted: Publishing, Published Apps</p><p><a href="https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83">Replit status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
