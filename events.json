@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+  "components": [],
+  "duration": "",
+  "headline": "🔁 Spoke too soon — OpenAI has gone again",
+  "id": "openai:01MA4ZBEKATQ731FN6HPE08YQ9:reopened:investigating:minor:2026-12-18T20:19:01+00:00",
+  "impact": "minor",
+  "incident_id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T20:27:32.195500+00:00",
+  "started_at": "2026-12-18T16:21:52+00:00",
+  "status": "investigating",
+  "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+  "transition": "reopened",
+  "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+ },
+ {
   "body": "We’re investigating an issue affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Incoming email to Dots and some notifications may also be delayed.",
   "components": [],
   "duration": "",
@@ -7631,24 +7649,6 @@
   "published_at": "2026-11-18T20:45:40.310165+00:00",
   "started_at": "2026-11-18T15:34:42+00:00",
   "status": "monitoring",
-  "title": "Increased latency and API errors",
-  "transition": "progress",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "We’ve identified the cause of the ongoing US residency degradation and have begun stabilizing the underlying systems. Median response times have partially recovered, and some users may still experience intermittent errors and elevated latency across the following products: - TTS, STT & Music — partial elevated latency and some failing requests - Voices & API — elevated latency and intermittent errors when fetching or loading voices - Dubbing — elevated failure rate and delays (showing early signs of improvement) - Creative & Dashboard UI — slowness and issues loading pages - ElevenAgents — ou…",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 ElevenLabs knows what it did",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:identified:minor:2026-11-18T18:36:00+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-18T18:45:40.349229+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "identified",
   "title": "Increased latency and API errors",
   "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
