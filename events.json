@@ -1,5 +1,28 @@
 [
  {
+  "body": "The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC.",
+  "components": [
+   "claude.ai",
+   "Claude API (api.anthropic.com)",
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "31 min",
+  "headline": "🟢 Claude is back. Grass sufficiently touched.",
+  "id": "anthropic:2bh29nlrjdcv:resolved:resolved:major:2026-12-18T15:59:24.838000+00:00",
+  "impact": "major",
+  "incident_id": "2bh29nlrjdcv",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-18T16:00:30.099996+00:00",
+  "started_at": "2026-12-18T15:27:46.138000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+  "transition": "resolved",
+  "url": "https://stspg.io/k6r9sjm5jcsg"
+ },
+ {
   "body": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.",
   "components": [
    "claude.ai",
@@ -7629,26 +7652,5 @@
   "title": "Issues with image and video generation",
   "transition": "progress",
   "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Model Management API",
-   "Web Application"
-  ],
-  "duration": "10 min",
-  "headline": "🟢 Baseten is upright again. That took 10 min.",
-  "id": "baseten:l383p20q1zhp:resolved:resolved:major:2026-11-18T18:19:30.167000+00:00",
-  "impact": "major",
-  "incident_id": "l383p20q1zhp",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T18:30:44.615506+00:00",
-  "started_at": "2026-11-18T18:08:36.532000+00:00",
-  "status": "resolved",
-  "title": "Outage on app.baseten.co. Inference is not affected",
-  "transition": "resolved",
-  "url": "https://stspg.io/fk7rmpffjd1z"
  }
 ]

@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
+<link>https://stspg.io/k6r9sjm5jcsg</link>
+<guid isPermaLink='false'>anthropic:2bh29nlrjdcv:resolved:resolved:major:2026-12-18T15:59:24.838000+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:30 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Duration: 31 min · Opened: Fri, 18 Dec 2026 15:27:46 +0000</p><p>The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC.</p><p><a href="https://stspg.io/k6r9sjm5jcsg">Claude status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
 <link>https://stspg.io/k6r9sjm5jcsg</link>
@@ -872,14 +880,6 @@
 <pubDate>Wed, 18 Nov 2026 20:45:40 +0000</pubDate>
 <category>Vercel</category>
 <description><![CDATA[<p><strong>Delays in observability data</strong></p><p>Impact: major · Status: investigating · Affects: AI Gateway, Observability, Workflow · Opened: Wed, 18 Nov 2026 20:44:33 +0000</p><p>We are investigating an issue where observability and billing data is delayed. Run status on the Workflows dashboard on Vercel may be reported as “pending” even though the run may have already started or finished. Observability data on the AI Gateway dashboard is delayed and users may see low traffic. We will provide additional updates as we have them.</p><p><a href="https://stspg.io/mskmcg5p67tp">Vercel status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is upright again. That took 10 min.]]></title>
-<link>https://stspg.io/fk7rmpffjd1z</link>
-<guid isPermaLink='false'>baseten:l383p20q1zhp:resolved:resolved:major:2026-11-18T18:19:30.167000+00:00</guid>
-<pubDate>Wed, 18 Nov 2026 18:30:44 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Outage on app.baseten.co. Inference is not affected</strong></p><p>Impact: major · Status: resolved · Affects: Model Management API, Web Application · Duration: 10 min · Opened: Wed, 18 Nov 2026 18:08:36 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/fk7rmpffjd1z">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
