@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
+<link>https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD</link>
+<guid isPermaLink='false'>openai:01MA5BNV2RZZF6BR4WXDGV5ECD:progress:monitoring:minor:2026-12-18T20:29:37+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 20:30:30 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Issues with Codex reviews, ChatGPT Automations, and API webhooks</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 18 Dec 2026 19:57:15 +0000</p><p>We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.</p><p><a href="https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔁 Spoke too soon — OpenAI has gone again]]></title>
 <link>https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9</link>
 <guid isPermaLink='false'>openai:01MA4ZBEKATQ731FN6HPE08YQ9:reopened:investigating:minor:2026-12-18T20:19:01+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 03 Dec 2026 11:30:22 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Affects: Copilot AI Model Providers · Opened: Thu, 03 Dec 2026 11:29:40 +0000</p><p>We are investigating reports of degraded availability for Copilot AI Model Providers</p><p><a href="https://stspg.io/44r0zc0cdyxh">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
-<link>https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X</link>
-<guid isPermaLink='false'>fireworks:01M8WQZPNW9RJYVJTAZKPX498X:resolved:resolved:minor:2026-12-03T01:51:58+00:00</guid>
-<pubDate>Thu, 03 Dec 2026 02:00:44 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 28 min · Opened: Thu, 03 Dec 2026 01:23:30 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M8WQZPNW9RJYVJTAZKPX498X">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

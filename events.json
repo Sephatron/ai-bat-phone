@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01MA5BNV2RZZF6BR4WXDGV5ECD:progress:monitoring:minor:2026-12-18T20:29:37+00:00",
+  "impact": "minor",
+  "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T20:30:30.929020+00:00",
+  "started_at": "2026-12-18T19:57:15+00:00",
+  "status": "monitoring",
+  "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+ },
+ {
   "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
   "components": [],
   "duration": "",
@@ -7634,23 +7652,5 @@
   "title": "Delays in observability data",
   "transition": "opened",
   "url": "https://stspg.io/mskmcg5p67tp"
- },
- {
-  "body": "After further observation, latency is back to normal levels and we’re seeing a reduction in error rates across all products. We’re currently still monitoring to confirm resolution.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 ElevenLabs is on the mend. Don't get comfortable yet.",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:monitoring:minor:2026-11-18T20:32:07+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-18T20:45:40.310165+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "monitoring",
-  "title": "Increased latency and API errors",
-  "transition": "progress",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]

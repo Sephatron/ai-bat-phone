@@ -7139,8 +7139,8 @@
   "openai:01MA5BNV2RZZF6BR4WXDGV5ECD": {
    "impact": "minor",
    "last_seen_at": "2026-12-18T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-18T20:09:31+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-18T20:29:37+00:00"
   },
   "perplexity:01KZSFE8PTRGPH9T2SKNKX5FGT": {
    "impact": "minor",
