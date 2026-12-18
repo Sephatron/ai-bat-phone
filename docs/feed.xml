@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
+<link>https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP</link>
+<guid isPermaLink='false'>openai:01MA37A2APHTRAC9CNQQN6MNJP:progress:monitoring:none:2026-12-18T01:12:11+00:00</guid>
+<pubDate>Fri, 18 Dec 2026 01:15:25 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Issue creating new support requests</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Fri, 18 Dec 2026 00:02:26 +0000</p><p>We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident. Response times may be longer than usual while we address the backlog.</p><p><a href="https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 OpenAI has found the culprit]]></title>
 <link>https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP</link>
 <guid isPermaLink='false'>openai:01MA37A2APHTRAC9CNQQN6MNJP:progress:identified:none:2026-12-18T00:31:50+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 02 Dec 2026 17:00:45 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: critical · Status: investigating · Affects: Webhooks, Issues, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>Issues is experiencing degraded performance. We are continuing to investigate.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔺 GitHub went from annoying to actual]]></title>
-<link>https://stspg.io/1vhl5mtky7g3</link>
-<guid isPermaLink='false'>github:121bhnw0ptrb:escalated:investigating:major:2026-12-02T16:34:26.750000+00:00</guid>
-<pubDate>Wed, 02 Dec 2026 16:45:43 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Webhooks and Actions</strong></p><p>Impact: major · Status: investigating · Affects: Webhooks, Actions · Opened: Wed, 02 Dec 2026 16:26:01 +0000</p><p>Actions is experiencing degraded availability. We are continuing to investigate.</p><p><a href="https://stspg.io/1vhl5mtky7g3">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

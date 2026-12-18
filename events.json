@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident. Response times may be longer than usual while we address the backlog.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 OpenAI thinks it's fixed and is watching nervously",
+  "id": "openai:01MA37A2APHTRAC9CNQQN6MNJP:progress:monitoring:none:2026-12-18T01:12:11+00:00",
+  "impact": "none",
+  "incident_id": "01MA37A2APHTRAC9CNQQN6MNJP",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T01:15:25.744546+00:00",
+  "started_at": "2026-12-18T00:02:26+00:00",
+  "status": "monitoring",
+  "title": "Issue creating new support requests",
+  "transition": "progress",
+  "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+ },
+ {
   "body": "We’ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
   "components": [],
   "duration": "",
@@ -7626,26 +7644,6 @@
   "status": "resolved",
   "title": "Elevated errors on GLM-5.3-Flash on Model APIs",
   "transition": "resolved",
-  "url": "https://stspg.io/1schy3g4w0wf"
- },
- {
-  "body": "We are currently investigating this issue.",
-  "components": [
-   "Model APIs"
-  ],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Baseten",
-  "id": "baseten:hmyts6546vzf:opened:investigating:minor:2026-11-18T15:38:17.863000+00:00",
-  "impact": "minor",
-  "incident_id": "hmyts6546vzf",
-  "kind": "incident",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-18T15:45:19.813529+00:00",
-  "started_at": "2026-11-18T15:38:17.753000+00:00",
-  "status": "investigating",
-  "title": "Elevated errors on GLM-5.3-Flash on Model APIs",
-  "transition": "opened",
   "url": "https://stspg.io/1schy3g4w0wf"
  }
 ]
