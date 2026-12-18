@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re investigating an issue affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Incoming email to Dots and some notifications may also be delayed.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from OpenAI",
+  "id": "openai:01MA5BNV2RZZF6BR4WXDGV5ECD:opened:investigating:minor:2026-12-18T19:57:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
+  "kind": "incident",
+  "provider_key": "openai",
+  "provider_name": "OpenAI",
+  "published_at": "2026-12-18T20:00:47.837291+00:00",
+  "started_at": "2026-12-18T19:57:15+00:00",
+  "status": "investigating",
+  "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+  "transition": "opened",
+  "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "2h 07m",
@@ -7634,23 +7652,5 @@
   "title": "Increased latency and API errors",
   "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "This should now be resolved. Thank you for your patience.",
-  "components": [],
-  "duration": "37 min",
-  "headline": "🟢 Lovable has stopped wobbling",
-  "id": "lovable:01M7QX08RHE6NTPPEPPAHA714J:resolved:resolved:minor:2026-11-18T18:37:11+00:00",
-  "impact": "minor",
-  "incident_id": "01M7QX08RHE6NTPPEPPAHA714J",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-18T18:45:40.349229+00:00",
-  "started_at": "2026-11-18T17:59:17+00:00",
-  "status": "resolved",
-  "title": "Issues with image and video generation",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M7QX08RHE6NTPPEPPAHA714J"
  }
 ]
