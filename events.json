@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01MA7FFQ4P4MPSEMSKN713T2T2:opened:investigating:minor:2026-12-19T15:42:18+00:00",
+  "impact": "minor",
+  "incident_id": "01MA7FFQ4P4MPSEMSKN713T2T2",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-19T15:45:43.695100+00:00",
+  "started_at": "2026-12-19T15:42:18+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "6 min",
@@ -7613,25 +7631,5 @@
   "title": "Service Outage for Kimi K3.1 Pro",
   "transition": "progress",
   "url": "https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX"
- },
- {
-  "body": "Claude Meetings (beta) is joining calls normally. Enterprise and Team customers can add Claude to calls. Auto-join is available for all Enterprise customers and some Team customers. We'll continue rolling out auto-join to additional Team customers in the coming days.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "2d 11h",
-  "headline": "🟢 Claude sorted itself out after 2d 11h",
-  "id": "anthropic:b5cq662qf2wm:resolved:resolved:minor:2026-11-19T02:15:05.860000+00:00",
-  "impact": "minor",
-  "incident_id": "b5cq662qf2wm",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-19T02:15:39.880201+00:00",
-  "started_at": "2026-11-16T15:10:15.160000+00:00",
-  "status": "resolved",
-  "title": "Claude Meetings auto-join limited on the Team plan",
-  "transition": "resolved",
-  "url": "https://stspg.io/01qq3kzyyqzl"
  }
 ]
