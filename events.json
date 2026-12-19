@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "1h 45m",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MA7FFQ4P4MPSEMSKN713T2T2:resolved:resolved:minor:2026-12-19T17:28:14+00:00",
+  "impact": "minor",
+  "incident_id": "01MA7FFQ4P4MPSEMSKN713T2T2",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-19T17:30:28.666763+00:00",
+  "started_at": "2026-12-19T15:42:18+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for DeepSeek V4.1 Flash 1017 Flex",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2"
+ },
+ {
   "body": "We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7612,24 +7630,6 @@
   "status": "resolved",
   "title": "Service Outage for Kimi K3.1 Pro",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX"
- },
- {
-  "body": "Kimi K3.1 Pro services are restored and we are monitoring",
-  "components": [],
-  "duration": "",
-  "headline": "👀 Fireworks AI thinks it's fixed and is watching nervously",
-  "id": "fireworks:01M7RNRPWNZXWMBQBNRS4WXHTX:progress:monitoring:critical:2026-11-19T02:58:45+00:00",
-  "impact": "critical",
-  "incident_id": "01M7RNRPWNZXWMBQBNRS4WXHTX",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-19T03:00:39.840346+00:00",
-  "started_at": "2026-11-19T01:12:04+00:00",
-  "status": "monitoring",
-  "title": "Service Outage for Kimi K3.1 Pro",
-  "transition": "progress",
   "url": "https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX"
  }
 ]

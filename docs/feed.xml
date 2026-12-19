@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2</link>
+<guid isPermaLink='false'>fireworks:01MA7FFQ4P4MPSEMSKN713T2T2:resolved:resolved:minor:2026-12-19T17:28:14+00:00</guid>
+<pubDate>Sat, 19 Dec 2026 17:30:28 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 45m · Opened: Sat, 19 Dec 2026 15:42:18 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
 <link>https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2</link>
 <guid isPermaLink='false'>fireworks:01MA7FFQ4P4MPSEMSKN713T2T2:opened:investigating:minor:2026-12-19T15:42:18+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 01:45:21 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
-<link>https://stspg.io/ty2lj8g7ps5q</link>
-<guid isPermaLink='false'>github:v78mpshn6902:opened:investigating:minor:2026-12-04T01:00:28.180000+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 01:00:47 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>We are investigating reports of degraded performance for Actions</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

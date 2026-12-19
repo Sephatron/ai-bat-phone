@@ -833,13 +833,5 @@
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: resolved · Duration: 3h 04m · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>Service is restored</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[👀 Fireworks AI thinks it's fixed and is watching nervously]]></title>
-<link>https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX</link>
-<guid isPermaLink='false'>fireworks:01M7RNRPWNZXWMBQBNRS4WXHTX:progress:monitoring:critical:2026-11-19T02:58:45+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 03:00:39 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Outage for Kimi K3.1 Pro</strong></p><p>Impact: critical · Status: monitoring · Opened: Thu, 19 Nov 2026 01:12:04 +0000</p><p>Kimi K3.1 Pro services are restored and we are monitoring</p><p><a href="https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX">Fireworks AI status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
