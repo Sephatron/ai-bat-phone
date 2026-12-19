@@ -4352,6 +4352,12 @@
    "status": "resolved",
    "updated_at": "2026-12-19T17:28:14+00:00"
   },
+  "fireworks:01MA7QHY060MG7BYJ9YNZ11V3M": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-19T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-19T18:15:01+00:00"
+  },
   "github:07jlls0lbzmr": {
    "impact": "critical",
    "last_seen_at": "2026-12-19T00:00:00+00:00",
