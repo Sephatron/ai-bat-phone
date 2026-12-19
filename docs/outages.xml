@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Claude is sulking, mildly]]></title>
+<link>https://stspg.io/l42xrw8rf59h</link>
+<guid isPermaLink='false'>anthropic:km1ylh66ddcx:opened:investigating:minor:2026-12-19T17:55:43.142000+00:00</guid>
+<pubDate>Sat, 19 Dec 2026 18:00:46 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some users unable to sign in with Apple on the Claude iOS app</strong></p><p>Impact: minor · Status: investigating · Affects: claude.ai · Opened: Sat, 19 Dec 2026 17:55:43 +0000</p><p>We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/l42xrw8rf59h">Claude status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01MA7FFQ4P4MPSEMSKN713T2T2</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 02:45:20 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: resolved · Affects: Actions · Duration: 1h 29m · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub thinks it's fixed and is watching nervously]]></title>
-<link>https://stspg.io/ty2lj8g7ps5q</link>
-<guid isPermaLink='false'>github:v78mpshn6902:progress:monitoring:minor:2026-12-04T01:37:57.068000+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 01:45:21 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

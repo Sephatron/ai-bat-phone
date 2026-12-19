@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "",
+  "headline": "🟠 Claude is sulking, mildly",
+  "id": "anthropic:km1ylh66ddcx:opened:investigating:minor:2026-12-19T17:55:43.142000+00:00",
+  "impact": "minor",
+  "incident_id": "km1ylh66ddcx",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-19T18:00:46.446667+00:00",
+  "started_at": "2026-12-19T17:55:43.002000+00:00",
+  "status": "investigating",
+  "title": "Some users unable to sign in with Apple on the Claude iOS app",
+  "transition": "opened",
+  "url": "https://stspg.io/l42xrw8rf59h"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "1h 45m",
@@ -7613,23 +7633,5 @@
   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
   "transition": "opened",
   "url": "https://stspg.io/nlb5fptv28h5"
- },
- {
-  "body": "Service is restored",
-  "components": [],
-  "duration": "3h 04m",
-  "headline": "🟢 Fireworks AI is back. Grass sufficiently touched.",
-  "id": "fireworks:01M7RNRPWNZXWMBQBNRS4WXHTX:resolved:resolved:critical:2026-11-19T04:16:49+00:00",
-  "impact": "critical",
-  "incident_id": "01M7RNRPWNZXWMBQBNRS4WXHTX",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-19T04:30:41.161670+00:00",
-  "started_at": "2026-11-19T01:12:04+00:00",
-  "status": "resolved",
-  "title": "Service Outage for Kimi K3.1 Pro",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7RNRPWNZXWMBQBNRS4WXHTX"
  }
 ]
