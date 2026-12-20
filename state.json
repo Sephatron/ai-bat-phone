@@ -4340,6 +4340,12 @@
    "status": "resolved",
    "updated_at": "2026-12-20T08:02:05+00:00"
   },
+  "fireworks:01MAA1PVWKKVG451NRSNAXHRKB": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-20T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-20T15:40:10+00:00"
+  },
   "github:07jlls0lbzmr": {
    "impact": "critical",
    "last_seen_at": "2026-12-20T00:00:00+00:00",
