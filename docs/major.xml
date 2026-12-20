@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Vercel is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/hpyv3rdptmv5</link>
+<guid isPermaLink='false'>vercel:lvsvjh9pl9wm:opened:monitoring:major:2026-12-20T20:19:12.701000+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 20:30:31 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Elevated CDN request and function errors</strong></p><p>Impact: major · Status: monitoring · Affects: ARN1 - Stockholm, Sweden, BOM1 - Mumbai, India, CDG1 - Paris, France, Europe, CLE1 - Cleveland, East US, CPT1 - Cape Town, South Africa, DUB1 - Dublin, Ireland, FRA1 - Frankfurt, Germany, Europe, GRU1 - São Paulo, Brazil · Opened: Sun, 20 Dec 2026 20:19:12 +0000</p><p>CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available.</p><p><a href="https://stspg.io/hpyv3rdptmv5">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI is fixed. You may resume being productive.]]></title>
 <link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
 <guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:resolved:resolved:major:2026-12-20T03:45:50+00:00</guid>
@@ -784,14 +792,6 @@
 <pubDate>Thu, 19 Nov 2026 10:45:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: resolved · Affects: API Service · Duration: 20 min · Opened: Thu, 19 Nov 2026 10:25:14 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/x57vm1tz1q8k">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 All clear from Moonshot AI (Kimi) after 1h 20m]]></title>
-<link>https://stspg.io/cc5vt1mcx7cz</link>
-<guid isPermaLink='false'>moonshot:sz25kxdwy6rs:resolved:resolved:critical:2026-11-19T10:45:14.497000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:45:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: resolved · Affects: API Service · Duration: 1h 20m · Opened: Thu, 19 Nov 2026 09:25:13 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/cc5vt1mcx7cz">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Vercel is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/hpyv3rdptmv5</link>
+<guid isPermaLink='false'>vercel:lvsvjh9pl9wm:opened:monitoring:major:2026-12-20T20:19:12.701000+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 20:30:31 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Elevated CDN request and function errors</strong></p><p>Impact: major · Status: monitoring · Affects: ARN1 - Stockholm, Sweden, BOM1 - Mumbai, India, CDG1 - Paris, France, Europe, CLE1 - Cleveland, East US, CPT1 - Cape Town, South Africa, DUB1 - Dublin, Ireland, FRA1 - Frankfurt, Germany, Europe, GRU1 - São Paulo, Brazil · Opened: Sun, 20 Dec 2026 20:19:12 +0000</p><p>CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available.</p><p><a href="https://stspg.io/hpyv3rdptmv5">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01MA96H39XT9JFW8TNS6Y603G1</link>
 <guid isPermaLink='false'>fireworks:01MA96H39XT9JFW8TNS6Y603G1:resolved:resolved:minor:2026-12-20T08:02:05+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 16:30:25 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: resolved · Duration: 15 min · Opened: Fri, 04 Dec 2026 16:05:25 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 ElevenLabs sorted itself out after 20h 19m]]></title>
-<link>https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB</link>
-<guid isPermaLink='false'>elevenlabs:01M8YR9NN4TCBXYHJYGQG35BKB:resolved:resolved:minor:2026-12-04T16:27:05+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 16:30:25 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Intermittent Elevated Tail Latency and Connection Timeouts</strong></p><p>Impact: minor · Status: resolved · Duration: 20h 19m · Opened: Thu, 03 Dec 2026 20:07:25 +0000</p><p>After deployment of stability improvements and careful monitoring of our TTS platform, we have confirmed full resolution of the intermittent TTS tail latency spikes.</p><p><a href="https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
