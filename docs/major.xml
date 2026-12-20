@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Sun, 20 Dec 2026 03:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 04:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 OpenAI is fixed. You may resume being productive.]]></title>
+<link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
+<guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:resolved:resolved:major:2026-12-20T03:45:50+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 04:00:31 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors and latency across several APIs</strong></p><p>Impact: major · Status: resolved · Duration: 2h 42m · Opened: Sun, 20 Dec 2026 01:03:17 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ">OpenAI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
 <link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
@@ -800,14 +808,6 @@
 <pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
 <category>Moonshot AI (Kimi)</category>
 <description><![CDATA[<p><strong>google登录异常</strong></p><p>Impact: critical · Status: investigating · Affects: Sign In / Sign Up · Opened: Thu, 19 Nov 2026 10:28:16 +0000</p><p>google登录活跃度异常</p><p><a href="https://stspg.io/4zt7grpf4jc7">Moonshot AI (Kimi) status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.]]></title>
-<link>https://stspg.io/x57vm1tz1q8k</link>
-<guid isPermaLink='false'>moonshot:73z033sjrlnd:opened:investigating:critical:2026-11-19T10:25:14.528000+00:00</guid>
-<pubDate>Thu, 19 Nov 2026 10:30:40 +0000</pubDate>
-<category>Moonshot AI (Kimi)</category>
-<description><![CDATA[<p><strong>API 服务可用性低</strong></p><p>Impact: critical · Status: investigating · Affects: API Service · Opened: Thu, 19 Nov 2026 10:25:14 +0000</p><p>API 服务可用性低，可能会影响您的使用体验</p><p><a href="https://stspg.io/x57vm1tz1q8k">Moonshot AI (Kimi) status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
