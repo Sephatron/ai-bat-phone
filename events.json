@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "28 min",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MA8MVAJBTRAF0E2YH6DQFQPJ:resolved:resolved:minor:2026-12-20T03:03:18+00:00",
+  "impact": "minor",
+  "incident_id": "01MA8MVAJBTRAF0E2YH6DQFQPJ",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-20T03:15:31.208053+00:00",
+  "started_at": "2026-12-20T02:35:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM 5.3 Flash",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA8MVAJBTRAF0E2YH6DQFQPJ"
+ },
+ {
   "body": "We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7598,28 +7616,5 @@
   "title": "API 服务可用性低",
   "transition": "opened",
   "url": "https://stspg.io/x57vm1tz1q8k"
- },
- {
-  "body": "The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 00:56 PT / 08:56 UTC to 01:11 PT / 09:11 UTC.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "22 min",
-  "headline": "🟢 Claude is back. Grass sufficiently touched.",
-  "id": "anthropic:c1kmrkmv5f3d:resolved:resolved:major:2026-11-19T09:33:18.914000+00:00",
-  "impact": "major",
-  "incident_id": "c1kmrkmv5f3d",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-19T09:45:41.039065+00:00",
-  "started_at": "2026-11-19T09:10:24.807000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-  "transition": "resolved",
-  "url": "https://stspg.io/nlb5fptv28h5"
  }
 ]
