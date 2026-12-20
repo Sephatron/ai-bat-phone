@@ -1,5 +1,32 @@
 [
  {
+  "body": "Error rates for all affected regions are back to normal, and we have put in place mitigations for the issue. This incident is resolved now.",
+  "components": [
+   "ARN1 - Stockholm, Sweden",
+   "BOM1 - Mumbai, India",
+   "CDG1 - Paris, France, Europe",
+   "CLE1 - Cleveland, East US",
+   "CPT1 - Cape Town, South Africa",
+   "DUB1 - Dublin, Ireland",
+   "FRA1 - Frankfurt, Germany, Europe",
+   "GRU1 - São Paulo, Brazil"
+  ],
+  "duration": "3h 10m",
+  "headline": "🟢 Vercel is fixed. You may resume being productive.",
+  "id": "vercel:lvsvjh9pl9wm:resolved:resolved:major:2026-12-20T23:29:23.746000+00:00",
+  "impact": "major",
+  "incident_id": "lvsvjh9pl9wm",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-20T23:30:31.789041+00:00",
+  "started_at": "2026-12-20T20:19:12.073000+00:00",
+  "status": "resolved",
+  "title": "Elevated CDN request and function errors",
+  "transition": "resolved",
+  "url": "https://stspg.io/hpyv3rdptmv5"
+ },
+ {
   "body": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available.",
   "components": [
    "ARN1 - Stockholm, Sweden",
@@ -7597,25 +7624,5 @@
   "title": "Increased latency and API errors",
   "transition": "reopened",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "API Service"
-  ],
-  "duration": "20 min",
-  "headline": "🟢 Moonshot AI (Kimi) is fixed. You may resume being productive.",
-  "id": "moonshot:73z033sjrlnd:resolved:resolved:critical:2026-11-19T10:45:14.836000+00:00",
-  "impact": "critical",
-  "incident_id": "73z033sjrlnd",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-19T10:45:40.865684+00:00",
-  "started_at": "2026-11-19T10:25:14.424000+00:00",
-  "status": "resolved",
-  "title": "API 服务可用性低",
-  "transition": "resolved",
-  "url": "https://stspg.io/x57vm1tz1q8k"
  }
 ]
