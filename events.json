@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "17 min",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MA96H39XT9JFW8TNS6Y603G1:resolved:resolved:minor:2026-12-20T08:02:05+00:00",
+  "impact": "minor",
+  "incident_id": "01MA96H39XT9JFW8TNS6Y603G1",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-20T08:15:28.678948+00:00",
+  "started_at": "2026-12-20T07:44:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MA96H39XT9JFW8TNS6Y603G1"
+ },
+ {
   "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7592,25 +7610,5 @@
   "title": "API 服务可用性低",
   "transition": "resolved",
   "url": "https://stspg.io/cc5vt1mcx7cz"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "Sign In / Sign Up"
-  ],
-  "duration": "12 min",
-  "headline": "🟢 Moonshot AI (Kimi) lives. Pick your tools back up.",
-  "id": "moonshot:t46qb2qdk941:resolved:resolved:critical:2026-11-19T10:41:16.676000+00:00",
-  "impact": "critical",
-  "incident_id": "t46qb2qdk941",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-19T10:45:40.865684+00:00",
-  "started_at": "2026-11-19T10:28:16.965000+00:00",
-  "status": "resolved",
-  "title": "google登录异常",
-  "transition": "resolved",
-  "url": "https://stspg.io/4zt7grpf4jc7"
  }
 ]

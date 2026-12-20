@@ -4337,8 +4337,8 @@
   "fireworks:01MA96H39XT9JFW8TNS6Y603G1": {
    "impact": "minor",
    "last_seen_at": "2026-12-20T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-20T07:44:15+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-20T08:02:05+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",
