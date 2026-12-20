@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Minor grumbles from Fireworks AI]]></title>
+<link>https://status.fireworks.ai/incidents/01MA96H39XT9JFW8TNS6Y603G1</link>
+<guid isPermaLink='false'>fireworks:01MA96H39XT9JFW8TNS6Y603G1:opened:investigating:minor:2026-12-20T07:44:15+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 07:45:44 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Qwen4 Max</strong></p><p>Impact: minor · Status: investigating · Opened: Sun, 20 Dec 2026 07:44:15 +0000</p><p>We are seeing impacted performance for Qwen4 Max. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01MA96H39XT9JFW8TNS6Y603G1">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 OpenAI is fixed. You may resume being productive.]]></title>
 <link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
 <guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:resolved:resolved:major:2026-12-20T03:45:50+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 16:15:24 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for DeepSeek V4.1 Flash 1017 Flex</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 16:05:25 +0000</p><p>We are seeing impacted performance for DeepSeek V4.1 Flash 1017 Flex. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M90WV94T0DT7K9MZ65KNPDGG">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
-<link>https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ</link>
-<guid isPermaLink='false'>elevenlabs:01M90TBP0JKBYMTQASNSJP3ABJ:progress:monitoring:major:2026-12-04T15:39:26+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 15:45:21 +0000</pubDate>
-<category>ElevenLabs</category>
-<description><![CDATA[<p><strong>Studio Video Export Failures</strong></p><p>Impact: major · Status: monitoring · Opened: Fri, 04 Dec 2026 15:21:57 +0000</p><p>We’ve taken mitigation steps, traced Video Export error rates as they have returned to baseline, and are continuing to monitor to ensure full resolution. Currently, Video Exports should be working as expected.</p><p><a href="https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ">ElevenLabs status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

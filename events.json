@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Fireworks AI",
+  "id": "fireworks:01MA96H39XT9JFW8TNS6Y603G1:opened:investigating:minor:2026-12-20T07:44:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MA96H39XT9JFW8TNS6Y603G1",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-20T07:45:44.751846+00:00",
+  "started_at": "2026-12-20T07:44:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MA96H39XT9JFW8TNS6Y603G1"
+ },
+ {
   "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
   "components": [],
   "duration": "2h 42m",
@@ -7593,26 +7611,6 @@
   "status": "resolved",
   "title": "google登录异常",
   "transition": "resolved",
-  "url": "https://stspg.io/4zt7grpf4jc7"
- },
- {
-  "body": "google登录活跃度异常",
-  "components": [
-   "Sign In / Sign Up"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.",
-  "id": "moonshot:t46qb2qdk941:opened:investigating:critical:2026-11-19T10:28:17.079000+00:00",
-  "impact": "critical",
-  "incident_id": "t46qb2qdk941",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-19T10:30:40.193846+00:00",
-  "started_at": "2026-11-19T10:28:16.965000+00:00",
-  "status": "investigating",
-  "title": "google登录异常",
-  "transition": "opened",
   "url": "https://stspg.io/4zt7grpf4jc7"
  }
 ]
