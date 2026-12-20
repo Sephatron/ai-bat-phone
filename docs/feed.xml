@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 OpenAI has applied a fix and is holding its breath]]></title>
+<link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
+<guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:progress:monitoring:major:2026-12-20T01:18:34+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 01:30:30 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors and latency across several APIs</strong></p><p>Impact: major · Status: monitoring · Opened: Sun, 20 Dec 2026 01:03:17 +0000</p><p>We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds.</p><p><a href="https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 OpenAI is on the floor. Kettle on, grass outside.]]></title>
 <link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
 <guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:opened:investigating:major:2026-12-20T01:03:17+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 08:45:22 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Google connectors failing in Grok Bot</strong></p><p>Impact: minor · Status: resolved · Affects: Grok Bot · Duration: 1h 17m · Opened: Fri, 04 Dec 2026 07:15:33 +0000</p><p>This issue has been resolved. Google connectors in Grok Bot are working normally again. If you still see connector errors, please reconnect your Google connector. Thank you for your patience.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Cursor is sulking, mildly]]></title>
-<link>https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a</link>
-<guid isPermaLink='false'>cursor:ps_2e4f00f2688d228a:opened:investigating:minor:2026-12-04T07:15:33+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 07:30:22 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Google connectors failing in Grok Bot</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 07:15:33 +0000</p><p>We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
