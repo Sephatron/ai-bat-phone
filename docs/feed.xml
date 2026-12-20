@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔴 OpenAI is on the floor. Kettle on, grass outside.]]></title>
+<link>https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ</link>
+<guid isPermaLink='false'>openai:01MA8FJX2WRMQ34T4AB3ATABZZ:opened:investigating:major:2026-12-20T01:03:17+00:00</guid>
+<pubDate>Sun, 20 Dec 2026 01:15:30 +0000</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><strong>Elevated errors and latency across several APIs</strong></p><p>Impact: major · Status: investigating · Opened: Sun, 20 Dec 2026 01:03:17 +0000</p><p>We’re investigating elevated errors affecting Live session creation, Realtime call creation, and some Moderations API requests. Some Embeddings and Chat Completions requests are also taking longer than usual. We’ll provide another update within 30 minutes.</p><p><a href="https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ">OpenAI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Claude is sulking, mildly]]></title>
 <link>https://stspg.io/l42xrw8rf59h</link>
 <guid isPermaLink='false'>anthropic:km1ylh66ddcx:opened:investigating:minor:2026-12-19T17:55:43.142000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 07:30:22 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Google connectors failing in Grok Bot</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 07:15:33 +0000</p><p>We are investigating an issue causing Google connectors (such as Gmail, Google Calendar and Google Drive) in Grok Bot to fail. Affected users may see connector errors or be asked to reconnect. Other Grok Bot features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 GitHub is fine again]]></title>
-<link>https://stspg.io/ty2lj8g7ps5q</link>
-<guid isPermaLink='false'>github:v78mpshn6902:resolved:resolved:minor:2026-12-04T02:30:11.534000+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 02:45:20 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Incident with Actions</strong></p><p>Impact: minor · Status: resolved · Affects: Actions · Duration: 1h 29m · Opened: Fri, 04 Dec 2026 01:00:28 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/ty2lj8g7ps5q">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
