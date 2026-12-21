@@ -1,5 +1,27 @@
 [
  {
+  "body": "A fix has been implemented and we are monitoring for service restoration.",
+  "components": [
+   "Grok Build: Cloud Agents",
+   "IDE",
+   "Grok Build: iOS"
+  ],
+  "duration": "",
+  "headline": "👀 Cursor is on the mend. Don't get comfortable yet.",
+  "id": "cursor:ps_50d85c976539a3d4:progress:monitoring:none:2026-12-21T06:56:09+00:00",
+  "impact": "none",
+  "incident_id": "ps_50d85c976539a3d4",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-21T07:00:30.302218+00:00",
+  "started_at": "2026-12-21T06:42:03+00:00",
+  "status": "monitoring",
+  "title": "Degraded performance on Grok 4.7 Coding",
+  "transition": "progress",
+  "url": "https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4"
+ },
+ {
   "body": "We are investigating degraded performance and elevated errors on Grok 4.7 Coding. Our team is actively working to restore normal service. Other models and features remain available.",
   "components": [
    "Grok Build: Cloud Agents",
@@ -7608,23 +7630,5 @@
   "title": "Degraded Gemini 4 Carbon",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
- },
- {
-  "body": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
-  "components": [],
-  "duration": "",
-  "headline": "🔴 OpenAI has downed tools — and so, probably, have you",
-  "id": "openai:01M7T8MRF9SDBDNQ62Z6V156ZZ:opened:investigating:major:2026-11-19T16:01:12+00:00",
-  "impact": "major",
-  "incident_id": "01M7T8MRF9SDBDNQ62Z6V156ZZ",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-19T16:15:40.020500+00:00",
-  "started_at": "2026-11-19T16:01:12+00:00",
-  "status": "investigating",
-  "title": "Elevated error rates for gpt-6 Luna API requests",
-  "transition": "opened",
-  "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ"
  }
 ]

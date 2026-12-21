@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Mon, 21 Dec 2026 06:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4</link>
+<guid isPermaLink='false'>cursor:ps_50d85c976539a3d4:progress:monitoring:none:2026-12-21T06:56:09+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 07:00:30 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Degraded performance on Grok 4.7 Coding</strong></p><p>Impact: unclassified · Status: monitoring · Affects: Grok Build: Cloud Agents, IDE, Grok Build: iOS · Opened: Mon, 21 Dec 2026 06:42:03 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Cursor is a bit under the weather]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 19:15:24 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: investigating · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>We’re investigating intermittent errors when starting or resuming Codex Cloud tasks.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Perplexity is a bit under the weather]]></title>
-<link>https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE</link>
-<guid isPermaLink='false'>perplexity:01M915PACNW98P5015NZ4NTQHE:opened:investigating:minor:2026-12-04T18:45:21.625631+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 18:45:21 +0000</pubDate>
-<category>Perplexity</category>
-<description><![CDATA[<p><strong>Third-party Computer connectors unavailable</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 18:40:00 +0000</p><p>Status: Investigating Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service. User data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available. Last night we detected malicious activity from static API keys stored on Pipedream’s platform and promptly notified Pipedream.…</p><p><a href="https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE">Perplexity status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
