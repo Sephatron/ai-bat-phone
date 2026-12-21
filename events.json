@@ -1,5 +1,25 @@
 [
  {
+  "body": "On December 21, 2026, from 10:00 to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Washington (iad1). Error rates have recovered, and we are monitoring the situation.",
+  "components": [
+   "Blob"
+  ],
+  "duration": "",
+  "headline": "👀 Vercel thinks it's fixed and is watching nervously",
+  "id": "vercel:zg1kbyd1497s:opened:monitoring:minor:2026-12-21T13:38:42.668000+00:00",
+  "impact": "minor",
+  "incident_id": "zg1kbyd1497s",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-21T13:45:31.330150+00:00",
+  "started_at": "2026-12-21T13:38:05.455000+00:00",
+  "status": "monitoring",
+  "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+  "transition": "opened",
+  "url": "https://stspg.io/dgfx36qnw3x5"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Grok Build: Cloud Agents",
@@ -7614,23 +7634,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5"
- },
- {
-  "body": "We’ve applied a fix for the agent conversation initiation failures and we’re currently monitoring to confirm full resolution. These initiation errors stopped at 15:20 UTC. These failures had no impact on other products.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 ElevenLabs is on the mend. Don't get comfortable yet.",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:progress:monitoring:major:2026-11-19T16:12:42+00:00",
-  "impact": "major",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-19T16:15:40.020500+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "monitoring",
-  "title": "Increased Latency and Errors",
-  "transition": "progress",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]

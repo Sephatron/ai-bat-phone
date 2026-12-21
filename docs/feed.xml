@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Vercel thinks it's fixed and is watching nervously]]></title>
+<link>https://stspg.io/dgfx36qnw3x5</link>
+<guid isPermaLink='false'>vercel:zg1kbyd1497s:opened:monitoring:minor:2026-12-21T13:38:42.668000+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 13:45:31 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Elevated latency and errors in the Blob API in Washington (iad1)</strong></p><p>Impact: minor · Status: monitoring · Affects: Blob · Opened: Mon, 21 Dec 2026 13:38:05 +0000</p><p>On December 21, 2026, from 10:00 to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Washington (iad1). Error rates have recovered, and we are monitoring the situation.</p><p><a href="https://stspg.io/dgfx36qnw3x5">Vercel status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4</link>
 <guid isPermaLink='false'>cursor:ps_50d85c976539a3d4:resolved:resolved:none:2026-12-21T08:25:42+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 19:45:23 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[📵 Cursor is unreadable — silence here means unknown, not fine]]></title>
-<link>https://status.cursor.com</link>
-<guid isPermaLink='false'>meta:cursor:unreachable:2026-12-04T19:00:00+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 19:30:22 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>AI Bat Phone cannot read Cursor's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
