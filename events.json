@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Blob"
+  ],
+  "duration": "14 min",
+  "headline": "🟢 Vercel is fine again",
+  "id": "vercel:zg1kbyd1497s:resolved:resolved:minor:2026-12-21T13:52:16.707000+00:00",
+  "impact": "minor",
+  "incident_id": "zg1kbyd1497s",
+  "kind": "incident",
+  "provider_key": "vercel",
+  "provider_name": "Vercel",
+  "published_at": "2026-12-21T14:00:30.283301+00:00",
+  "started_at": "2026-12-21T13:38:05.455000+00:00",
+  "status": "resolved",
+  "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+  "transition": "resolved",
+  "url": "https://stspg.io/dgfx36qnw3x5"
+ },
+ {
   "body": "On December 21, 2026, from 10:00 to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Washington (iad1). Error rates have recovered, and we are monitoring the situation.",
   "components": [
    "Blob"
@@ -7616,23 +7636,5 @@
   "title": "Elevated error rates for gpt-6 Luna API requests",
   "transition": "progress",
   "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "52 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M7T7B3V8KQVZ9H423SCAWEH5:resolved:resolved:minor:2026-11-19T16:30:35+00:00",
-  "impact": "minor",
-  "incident_id": "01M7T7B3V8KQVZ9H423SCAWEH5",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-19T16:30:42.614255+00:00",
-  "started_at": "2026-11-19T15:38:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5"
  }
 ]

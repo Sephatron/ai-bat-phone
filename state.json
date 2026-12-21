@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-21T13:00:00+00:00",
+ "heartbeat": "2026-12-21T14:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -8309,8 +8309,8 @@
   "vercel:zg1kbyd1497s": {
    "impact": "minor",
    "last_seen_at": "2026-12-21T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-21T13:38:42.668000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-21T13:52:16.707000+00:00"
   },
   "vercel:zxb1gkbxnktp": {
    "impact": "critical",

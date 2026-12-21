@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 14:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Vercel is fine again]]></title>
+<link>https://stspg.io/dgfx36qnw3x5</link>
+<guid isPermaLink='false'>vercel:zg1kbyd1497s:resolved:resolved:minor:2026-12-21T13:52:16.707000+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 14:00:30 +0000</pubDate>
+<category>Vercel</category>
+<description><![CDATA[<p><strong>Elevated latency and errors in the Blob API in Washington (iad1)</strong></p><p>Impact: minor · Status: resolved · Affects: Blob · Duration: 14 min · Opened: Mon, 21 Dec 2026 13:38:05 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/dgfx36qnw3x5">Vercel status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 Vercel thinks it's fixed and is watching nervously]]></title>
 <link>https://stspg.io/dgfx36qnw3x5</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 20:00:22 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>AI Bat Phone can read Cursor's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI is on the mend. Don't get comfortable yet.]]></title>
-<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
-<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:progress:monitoring:none:2026-12-04T19:40:22+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 19:45:23 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: monitoring · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
