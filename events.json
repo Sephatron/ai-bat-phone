@@ -1,5 +1,25 @@
 [
  {
+  "body": "The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 07:17 PT / 15:17 UTC on December 18 to 07:50 PT / 15:50 UTC on December 21.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "1d 22h",
+  "headline": "🟢 Claude is fine again",
+  "id": "anthropic:km1ylh66ddcx:resolved:resolved:minor:2026-12-21T16:37:47.821000+00:00",
+  "impact": "minor",
+  "incident_id": "km1ylh66ddcx",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-21T16:45:30.530002+00:00",
+  "started_at": "2026-12-19T17:55:43.002000+00:00",
+  "status": "resolved",
+  "title": "Some users unable to sign in with Apple on the Claude iOS app",
+  "transition": "resolved",
+  "url": "https://stspg.io/l42xrw8rf59h"
+ },
+ {
   "body": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.",
   "components": [
    "claude.ai"
@@ -7617,26 +7637,6 @@
   "status": "resolved",
   "title": "Degraded availability for GPT-6 Luna in Copilot",
   "transition": "resolved",
-  "url": "https://stspg.io/vv0kzmyd9wqs"
- },
- {
-  "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "",
-  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
-  "id": "github:gp7nhc88bwv9:progress:monitoring:minor:2026-11-19T16:28:40.592000+00:00",
-  "impact": "minor",
-  "incident_id": "gp7nhc88bwv9",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-19T16:30:42.614255+00:00",
-  "started_at": "2026-11-19T15:56:02.723000+00:00",
-  "status": "monitoring",
-  "title": "Degraded availability for GPT-6 Luna in Copilot",
-  "transition": "progress",
   "url": "https://stspg.io/vv0kzmyd9wqs"
  }
 ]

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Claude is fine again]]></title>
+<link>https://stspg.io/l42xrw8rf59h</link>
+<guid isPermaLink='false'>anthropic:km1ylh66ddcx:resolved:resolved:minor:2026-12-21T16:37:47.821000+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 16:45:30 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some users unable to sign in with Apple on the Claude iOS app</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 1d 22h · Opened: Sat, 19 Dec 2026 17:55:43 +0000</p><p>The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 07:17 PT / 15:17 UTC on December 18 to 07:50 PT / 15:50 UTC on December 21.</p><p><a href="https://stspg.io/l42xrw8rf59h">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
 <link>https://stspg.io/l42xrw8rf59h</link>
 <guid isPermaLink='false'>anthropic:km1ylh66ddcx:progress:monitoring:minor:2026-12-21T16:26:19.005000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 23:00:23 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>We’re investigating elevated error rates affecting requests to the Agents API.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Cursor is on the floor. Kettle on, grass outside.]]></title>
-<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
-<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:opened:investigating:critical:2026-12-04T21:59:09+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 22:00:24 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: investigating · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>Errors with Grok models</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
