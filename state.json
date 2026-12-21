@@ -389,8 +389,8 @@
   "anthropic:km1ylh66ddcx": {
    "impact": "minor",
    "last_seen_at": "2026-12-21T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-20T04:11:30.598000+00:00"
+   "status": "monitoring",
+   "updated_at": "2026-12-21T16:26:19.005000+00:00"
   },
   "anthropic:kmbpgrsszf72": {
    "impact": "none",

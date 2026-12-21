@@ -1,5 +1,25 @@
 [
  {
+  "body": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "",
+  "headline": "👀 Claude has applied a fix and is holding its breath",
+  "id": "anthropic:km1ylh66ddcx:progress:monitoring:minor:2026-12-21T16:26:19.005000+00:00",
+  "impact": "minor",
+  "incident_id": "km1ylh66ddcx",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-21T16:30:32.269657+00:00",
+  "started_at": "2026-12-19T17:55:43.002000+00:00",
+  "status": "monitoring",
+  "title": "Some users unable to sign in with Apple on the Claude iOS app",
+  "transition": "progress",
+  "url": "https://stspg.io/l42xrw8rf59h"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Blob"
@@ -7618,23 +7638,5 @@
   "title": "Degraded availability for GPT-6 Luna in Copilot",
   "transition": "progress",
   "url": "https://stspg.io/vv0kzmyd9wqs"
- },
- {
-  "body": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 OpenAI is on the mend. Don't get comfortable yet.",
-  "id": "openai:01M7T8MRF9SDBDNQ62Z6V156ZZ:progress:monitoring:major:2026-11-19T16:21:41+00:00",
-  "impact": "major",
-  "incident_id": "01M7T8MRF9SDBDNQ62Z6V156ZZ",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-19T16:30:42.614255+00:00",
-  "started_at": "2026-11-19T16:01:12+00:00",
-  "status": "monitoring",
-  "title": "Elevated error rates for gpt-6 Luna API requests",
-  "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ"
  }
 ]

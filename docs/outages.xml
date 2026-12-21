@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
+<link>https://stspg.io/l42xrw8rf59h</link>
+<guid isPermaLink='false'>anthropic:km1ylh66ddcx:progress:monitoring:minor:2026-12-21T16:26:19.005000+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 16:30:32 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some users unable to sign in with Apple on the Claude iOS app</strong></p><p>Impact: minor · Status: monitoring · Affects: claude.ai · Opened: Sat, 19 Dec 2026 17:55:43 +0000</p><p>Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.</p><p><a href="https://stspg.io/l42xrw8rf59h">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Vercel is fine again]]></title>
 <link>https://stspg.io/dgfx36qnw3x5</link>
 <guid isPermaLink='false'>vercel:zg1kbyd1497s:resolved:resolved:minor:2026-12-21T13:52:16.707000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 22:00:24 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: investigating · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>Errors with Grok models</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[📶 Cursor is readable again, so silence here means quiet once more]]></title>
-<link>https://status.cursor.com</link>
-<guid isPermaLink='false'>meta:cursor:recovered:2026-12-04T19:00:00+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 20:00:22 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>AI Bat Phone can read Cursor's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
