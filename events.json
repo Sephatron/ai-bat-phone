@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM 5.3. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01MAB1D8QDXSA6760EP1DNA9BW:opened:investigating:minor:2026-12-21T00:53:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MAB1D8QDXSA6760EP1DNA9BW",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-21T01:00:31.789577+00:00",
+  "started_at": "2026-12-21T00:53:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM 5.3",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MAB1D8QDXSA6760EP1DNA9BW"
+ },
+ {
   "body": "Error rates for all affected regions are back to normal, and we have put in place mitigations for the issue. This incident is resolved now.",
   "components": [
    "ARN1 - Stockholm, Sweden",
@@ -7606,23 +7624,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5"
- },
- {
-  "body": "We have seen an increase in call failures due to a reoccurrence of this issue. We are investigating and will post further updates as they become available.",
-  "components": [],
-  "duration": "",
-  "headline": "🔁 Put the tools back down: ElevenLabs has relapsed",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:reopened:investigating:major:2026-11-19T15:11:36+00:00",
-  "impact": "major",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-19T15:15:41.136547+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "investigating",
-  "title": "Increased latency and API errors",
-  "transition": "reopened",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]
