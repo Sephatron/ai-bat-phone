@@ -2,16 +2,24 @@
  "heartbeat": "2026-12-21T00:00:00+00:00",
  "providers": {
   "ai21": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.ai21.com/api/v2/incidents.json returned HTTP 405"
   },
   "anthropic": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.claude.com/api/v2/incidents.json returned HTTP 405"
   },
   "baseten": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.baseten.co/api/v2/incidents.json returned HTTP 405"
   },
   "cerebras": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.cerebras.ai/api/v2/incidents.json returned HTTP 405"
   },
   "cohere": {
    "consecutive_failures": 0
@@ -29,7 +37,9 @@
    "consecutive_failures": 0
   },
   "github": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://www.githubstatus.com/api/v2/incidents.json returned HTTP 405"
   },
   "google": {
    "consecutive_failures": 0
@@ -41,7 +51,9 @@
    "consecutive_failures": 0
   },
   "moonshot": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.moonshot.cn/api/v2/incidents.json returned HTTP 405"
   },
   "openai": {
    "consecutive_failures": 0
@@ -58,13 +70,19 @@
    "consecutive_failures": 0
   },
   "sambanova": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.sambanova.ai/api/v2/incidents.json returned HTTP 405"
   },
   "vercel": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://www.vercel-status.com/api/v2/incidents.json returned HTTP 405"
   },
   "windsurf": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-21T00:00:00+00:00",
+   "last_error": "https://status.windsurf.com/api/v2/incidents.json returned HTTP 405"
   }
  },
  "seen": {
