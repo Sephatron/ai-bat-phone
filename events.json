@@ -1,5 +1,27 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Grok Build: Cloud Agents",
+   "IDE",
+   "Grok Build: iOS"
+  ],
+  "duration": "1h 43m",
+  "headline": "🟢 Cursor has stopped wobbling",
+  "id": "cursor:ps_50d85c976539a3d4:resolved:resolved:none:2026-12-21T08:25:42+00:00",
+  "impact": "none",
+  "incident_id": "ps_50d85c976539a3d4",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-21T08:30:30.226024+00:00",
+  "started_at": "2026-12-21T06:42:03+00:00",
+  "status": "resolved",
+  "title": "Degraded performance on Grok 4.7 Coding",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4"
+ },
+ {
   "body": "A fix has been implemented and we are monitoring for service restoration.",
   "components": [
    "Grok Build: Cloud Agents",
@@ -7610,25 +7632,5 @@
   "title": "Increased Latency and Errors",
   "transition": "progress",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "We are investigating a service degradation affecting the Gemini 4 Carbon model.",
-  "components": [
-   "Third-party models"
-  ],
-  "duration": "",
-  "headline": "🟠 Cursor is a bit under the weather",
-  "id": "cursor:ps_c953d2fd3da8691b:opened:investigating:none:2026-11-19T16:01:13+00:00",
-  "impact": "none",
-  "incident_id": "ps_c953d2fd3da8691b",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-19T16:15:40.020500+00:00",
-  "started_at": "2026-11-19T16:01:13+00:00",
-  "status": "investigating",
-  "title": "Degraded Gemini 4 Carbon",
-  "transition": "opened",
-  "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
  }
 ]

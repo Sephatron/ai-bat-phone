@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor has stopped wobbling]]></title>
+<link>https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4</link>
+<guid isPermaLink='false'>cursor:ps_50d85c976539a3d4:resolved:resolved:none:2026-12-21T08:25:42+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 08:30:30 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Degraded performance on Grok 4.7 Coding</strong></p><p>Impact: unclassified · Status: resolved · Affects: Grok Build: Cloud Agents, IDE, Grok Build: iOS · Duration: 1h 43m · Opened: Mon, 21 Dec 2026 06:42:03 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4</link>
 <guid isPermaLink='false'>cursor:ps_50d85c976539a3d4:progress:monitoring:none:2026-12-21T06:56:09+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 19:30:22 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>AI Bat Phone cannot read Cursor's status page</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p>https://status.cursor.com/api/v2/incidents.json returned 200 but not JSON</p><p><a href="https://status.cursor.com">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from OpenAI]]></title>
-<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
-<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:opened:investigating:none:2026-12-04T19:10:39+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 19:15:24 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: investigating · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>We’re investigating intermittent errors when starting or resuming Codex Cloud tasks.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
