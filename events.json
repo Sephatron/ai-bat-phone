@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "21 min",
+  "headline": "🟢 Fireworks AI sorted itself out after 21 min",
+  "id": "fireworks:01MAB1D8QDXSA6760EP1DNA9BW:resolved:resolved:minor:2026-12-21T01:15:06+00:00",
+  "impact": "minor",
+  "incident_id": "01MAB1D8QDXSA6760EP1DNA9BW",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-21T01:15:45.042340+00:00",
+  "started_at": "2026-12-21T00:53:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM 5.3",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MAB1D8QDXSA6760EP1DNA9BW"
+ },
+ {
   "body": "We are seeing impacted performance for GLM 5.3. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7606,23 +7624,5 @@
   "title": "Degraded availability for GPT-6 Luna in Copilot",
   "transition": "opened",
   "url": "https://stspg.io/vv0kzmyd9wqs"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Flash. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is having a wobble",
-  "id": "fireworks:01M7T7B3V8KQVZ9H423SCAWEH5:opened:investigating:minor:2026-11-19T15:38:27+00:00",
-  "impact": "minor",
-  "incident_id": "01M7T7B3V8KQVZ9H423SCAWEH5",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-19T15:45:41.161062+00:00",
-  "started_at": "2026-11-19T15:38:27+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M7T7B3V8KQVZ9H423SCAWEH5"
  }
 ]

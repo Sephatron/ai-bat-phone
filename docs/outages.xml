@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI sorted itself out after 21 min]]></title>
+<link>https://status.fireworks.ai/incidents/01MAB1D8QDXSA6760EP1DNA9BW</link>
+<guid isPermaLink='false'>fireworks:01MAB1D8QDXSA6760EP1DNA9BW:resolved:resolved:minor:2026-12-21T01:15:06+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 01:15:45 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for GLM 5.3</strong></p><p>Impact: minor · Status: resolved · Duration: 21 min · Opened: Mon, 21 Dec 2026 00:53:15 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MAB1D8QDXSA6760EP1DNA9BW">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
 <link>https://status.fireworks.ai/incidents/01MAB1D8QDXSA6760EP1DNA9BW</link>
 <guid isPermaLink='false'>fireworks:01MAB1D8QDXSA6760EP1DNA9BW:opened:investigating:minor:2026-12-21T00:53:15+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
 <category>Perplexity</category>
 <description><![CDATA[<p><strong>AI Bat Phone can read Perplexity's status page again</strong></p><p>Monitoring problem at this end, not necessarily at theirs</p><p><a href="https://status.perplexity.com">Perplexity status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Perplexity has a limp, not a break]]></title>
-<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
-<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:opened:investigating:minor:2026-12-04T17:30:22.011688+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:30:22 +0000</pubDate>
-<category>Perplexity</category>
-<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: investigating · Opened: Fri, 04 Dec 2026 17:10:25 +0000</p><p>Status: Investigating We’re investigating an issue affecting our Slack integrations. The Slack connector and Computer in Slack are currently unavailable. Computer on the web and in the Perplexity apps is not affected.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
