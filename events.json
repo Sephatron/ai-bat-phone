@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is a bit under the weather",
+  "id": "fireworks:01MADAY5R10GNGC3P2T03XAAG9:opened:investigating:minor:2026-12-21T22:18:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MADAY5R10GNGC3P2T03XAAG9",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-21T22:30:31.508600+00:00",
+  "started_at": "2026-12-21T22:18:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9"
+ },
+ {
   "body": "The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 07:17 PT / 15:17 UTC on December 18 to 07:50 PT / 15:50 UTC on December 21.",
   "components": [
    "claude.ai"
@@ -7618,25 +7636,5 @@
   "title": "Elevated error rates for gpt-6 Luna API requests",
   "transition": "resolved",
   "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "40 min",
-  "headline": "🟢 GitHub is fine again",
-  "id": "github:gp7nhc88bwv9:resolved:resolved:minor:2026-11-19T16:37:00.895000+00:00",
-  "impact": "minor",
-  "incident_id": "gp7nhc88bwv9",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-19T16:45:40.116757+00:00",
-  "started_at": "2026-11-19T15:56:02.723000+00:00",
-  "status": "resolved",
-  "title": "Degraded availability for GPT-6 Luna in Copilot",
-  "transition": "resolved",
-  "url": "https://stspg.io/vv0kzmyd9wqs"
  }
 ]
