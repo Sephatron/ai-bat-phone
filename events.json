@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing intermittent high latency for TTS requests, occurring in widows of two to three minute. This only impacts tail latencies, median latency is not impacted. We’re looking into this further and will post updates as they become available.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 ElevenLabs is sulking, mildly",
+  "id": "elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:opened:investigating:minor:2026-12-22T17:19:02+00:00",
+  "impact": "minor",
+  "incident_id": "01MAFC709288C4G1Z0A1VNNFZG",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T17:30:33.140310+00:00",
+  "started_at": "2026-12-22T17:19:02+00:00",
+  "status": "investigating",
+  "title": "Intermittent high TTS latency",
+  "transition": "opened",
+  "url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
+ },
+ {
   "body": "We’re seeing elevated errors and latencies across ElevenCreative products and Productions. We’re looking into this and will post updates as they become available.",
   "components": [],
   "duration": "",
@@ -7622,23 +7640,5 @@
   "title": "Kimi Code K3.1 Pro 请求处理严重异常",
   "transition": "opened",
   "url": "https://stspg.io/140y4386n6rj"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [],
-  "duration": "1h 11m",
-  "headline": "🟢 GitHub has stopped wobbling",
-  "id": "github:m310qbkfm3ww:resolved:resolved:minor:2026-11-19T18:17:42.609000+00:00",
-  "impact": "minor",
-  "incident_id": "m310qbkfm3ww",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-19T18:30:40.074512+00:00",
-  "started_at": "2026-11-19T17:06:26.800000+00:00",
-  "status": "resolved",
-  "title": "Disruption with some GitHub services",
-  "transition": "resolved",
-  "url": "https://stspg.io/pvjz2g01trc7"
  }
 ]
