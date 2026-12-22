@@ -1,5 +1,23 @@
 [
  {
+  "body": "[Investigating] We are investigating an issue with ChatGPT users being unable to use the Replit MCP. Impacted: Integrations",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Replit has a limp, not a break",
+  "id": "replit:44ee0163-65f0-47ce-87c2-f0dada6f468e:opened:investigating:minor:2026-12-22T19:00:31.522854+00:00",
+  "impact": "minor",
+  "incident_id": "44ee0163-65f0-47ce-87c2-f0dada6f468e",
+  "kind": "incident",
+  "provider_key": "replit",
+  "provider_name": "Replit",
+  "published_at": "2026-12-22T19:00:31.522854+00:00",
+  "started_at": "2026-12-22T18:54:57+00:00",
+  "status": "investigating",
+  "title": "ChatGPT MCP Clients cannot use core MCP tools",
+  "transition": "opened",
+  "url": "https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e"
+ },
+ {
   "body": "We have applied a fix for the intermittent high P95 TTS latency and have not seen any instances of the issue in the last 2 hours. We’re currently monitoring to confirm issue resolution.",
   "components": [],
   "duration": "",
@@ -7616,25 +7634,5 @@
   "title": "Kimi Code K2.8 Preview 请求处理严重异常",
   "transition": "opened",
   "url": "https://stspg.io/4r3xq304tx4m"
- },
- {
-  "body": "K3.1 Pro Highspeed 部分请求可能响应异常",
-  "components": [
-   "K3.1 Pro Highspeed"
-  ],
-  "duration": "",
-  "headline": "🔴 Tools down: Moonshot AI (Kimi) is broken",
-  "id": "moonshot:y0y7r1h45h2f:opened:investigating:critical:2026-11-20T13:10:48.478000+00:00",
-  "impact": "critical",
-  "incident_id": "y0y7r1h45h2f",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:15:45.899785+00:00",
-  "started_at": "2026-11-20T13:10:48.368000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3.1 Pro Highspeed 请求处理严重异常",
-  "transition": "opened",
-  "url": "https://stspg.io/4qc14v5m1nx3"
  }
 ]

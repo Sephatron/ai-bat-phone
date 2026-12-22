@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-22T18:00:00+00:00",
+ "heartbeat": "2026-12-22T19:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -3084,7 +3084,7 @@
    "impact": "minor",
    "last_seen_at": "2026-12-22T00:00:00+00:00",
    "status": "identified",
-   "updated_at": "2026-12-22T17:47:43+00:00"
+   "updated_at": "2026-12-22T18:59:36+00:00"
   },
   "elevenlabs:01MAFC709288C4G1Z0A1VNNFZG": {
    "impact": "minor",
@@ -7381,6 +7381,12 @@
    "last_seen_at": "2026-12-22T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-10-16T03:35:58+00:00"
+  },
+  "replit:44ee0163-65f0-47ce-87c2-f0dada6f468e": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-22T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-22T18:54:57+00:00"
   },
   "replit:45e8c1ca-e42e-48be-a71a-fcff57346bb0": {
    "impact": "minor",

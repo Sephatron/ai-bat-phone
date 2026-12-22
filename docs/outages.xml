@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 22 Dec 2026 18:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟠 Replit has a limp, not a break]]></title>
+<link>https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e</link>
+<guid isPermaLink='false'>replit:44ee0163-65f0-47ce-87c2-f0dada6f468e:opened:investigating:minor:2026-12-22T19:00:31.522854+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:31 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>ChatGPT MCP Clients cannot use core MCP tools</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 22 Dec 2026 18:54:57 +0000</p><p>[Investigating] We are investigating an issue with ChatGPT users being unable to use the Replit MCP. Impacted: Integrations</p><p><a href="https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e">Replit status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
 <link>https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 02:15:25 +0000</pubDate>
 <category>Perplexity</category>
 <description><![CDATA[<p><strong>Third-party Computer connectors unavailable</strong></p><p>Impact: minor · Status: monitoring · Opened: Sat, 05 Dec 2026 02:03:50 +0000</p><p>Status: Monitoring We have contacted all customers with affected credentials. Pipedream connectors remain disabled.</p><p><a href="https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE">Perplexity status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 OpenAI thinks it's fixed and is watching nervously]]></title>
-<link>https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC</link>
-<guid isPermaLink='false'>openai:01M91KSA0G2CSC3N9HSRBXSWJC:progress:monitoring:minor:2026-12-05T00:29:23+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 00:30:26 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
