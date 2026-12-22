@@ -3080,6 +3080,12 @@
    "status": "resolved",
    "updated_at": "2026-12-04T17:21:36+00:00"
   },
+  "elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-22T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-22T14:44:23+00:00"
+  },
   "fireworks:01M1J5E1XJT8QTZ20R54AQQG17": {
    "impact": "none",
    "last_seen_at": "2026-09-24T00:00:00+00:00",

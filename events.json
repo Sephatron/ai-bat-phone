@@ -1,5 +1,23 @@
 [
  {
+  "body": "We’re seeing elevated errors and latencies across ElevenCreative products and Productions. We’re looking into this and will post updates as they become available.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 ElevenLabs is a bit under the weather",
+  "id": "elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:opened:investigating:minor:2026-12-22T14:44:23+00:00",
+  "impact": "minor",
+  "incident_id": "01MAF3BTHBAATPVZXVHEEGSJ9E",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T14:45:49.378871+00:00",
+  "started_at": "2026-12-22T14:44:23+00:00",
+  "status": "investigating",
+  "title": "Elevated Latency and Error Rate for ElevenCreative",
+  "transition": "opened",
+  "url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Model APIs"
@@ -7621,24 +7639,6 @@
   "status": "resolved",
   "title": "Disruption with some GitHub services",
   "transition": "resolved",
-  "url": "https://stspg.io/pvjz2g01trc7"
- },
- {
-  "body": "Starting around 18:02 UTC on November 5, GitHub web sessions stopped being renewed based on recent activity, so users were signed out when their sessions expired due to inactivity. These sign-outs were caused by a bug in session renewal, not due to a security incident. We believe we fixed the bug at 05:23 UTC on November 19, and sessions created since then should renew as usual. We’re continuing to monitor the situation. If you had an inactive session from that period, you may still find that you’re signed out when you return to GitHub. If that happens, all you need to do is sign back in.",
-  "components": [],
-  "duration": "",
-  "headline": "👀 GitHub thinks it's fixed and is watching nervously",
-  "id": "github:m310qbkfm3ww:progress:monitoring:minor:2026-11-19T17:43:44.774000+00:00",
-  "impact": "minor",
-  "incident_id": "m310qbkfm3ww",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-19T17:45:42.359423+00:00",
-  "started_at": "2026-11-19T17:06:26.800000+00:00",
-  "status": "monitoring",
-  "title": "Disruption with some GitHub services",
-  "transition": "progress",
   "url": "https://stspg.io/pvjz2g01trc7"
  }
 ]
