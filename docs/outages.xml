@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Baseten has a limp, not a break]]></title>
+<link>https://stspg.io/281wxn9pt7zy</link>
+<guid isPermaLink='false'>baseten:p23rt9yrcm5t:opened:investigating:minor:2026-12-22T06:03:47.651000+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 06:15:42 +0000</pubDate>
+<category>Baseten</category>
+<description><![CDATA[<p><strong>Elevated errors on GLM 5.4 on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Tue, 22 Dec 2026 06:03:47 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/281wxn9pt7zy">Baseten status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9</link>
 <guid isPermaLink='false'>fireworks:01MADAY5R10GNGC3P2T03XAAG9:resolved:resolved:minor:2026-12-21T23:52:57+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: resolved · Affects: Grok Bot · Duration: 1h 21m · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from DeepSeek]]></title>
-<link>https://status.deepseek.com/incidents/7341763777072</link>
-<guid isPermaLink='false'>deepseek:urn:flashduty:change:7341763777072:opened:investigating:minor:2026-12-04T23:15:26.123162+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
-<category>DeepSeek</category>
-<description><![CDATA[<p><strong>搜索服务异常（Search Service Error）</strong></p><p>Impact: minor · Status: investigating · Affects: 搜索API服务(Search API Service) · Opened: Fri, 04 Dec 2026 23:09:03 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 搜索API服务(Search API Service)</p><p><a href="https://status.deepseek.com/incidents/7341763777072">DeepSeek status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

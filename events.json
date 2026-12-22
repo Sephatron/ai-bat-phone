@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are currently investigating this issue.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "",
+  "headline": "🟠 Baseten has a limp, not a break",
+  "id": "baseten:p23rt9yrcm5t:opened:investigating:minor:2026-12-22T06:03:47.651000+00:00",
+  "impact": "minor",
+  "incident_id": "p23rt9yrcm5t",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-22T06:15:42.753345+00:00",
+  "started_at": "2026-12-22T06:03:47.463000+00:00",
+  "status": "investigating",
+  "title": "Elevated errors on GLM 5.4 on Model APIs",
+  "transition": "opened",
+  "url": "https://stspg.io/281wxn9pt7zy"
+ },
+ {
   "body": "Performance for Qwen4 Max has recovered and is now operating normally. We will continue to monitor to ensure latency remains stable.",
   "components": [],
   "duration": "1h 34m",
@@ -7618,23 +7638,5 @@
   "title": "Increased Latency and Errors",
   "transition": "resolved",
   "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
- },
- {
-  "body": "We are investigating reports of impacted performance for some GitHub services.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 GitHub is having a wobble",
-  "id": "github:m310qbkfm3ww:opened:investigating:minor:2026-11-19T17:06:27.042000+00:00",
-  "impact": "minor",
-  "incident_id": "m310qbkfm3ww",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-19T17:15:40.726484+00:00",
-  "started_at": "2026-11-19T17:06:26.800000+00:00",
-  "status": "investigating",
-  "title": "Disruption with some GitHub services",
-  "transition": "opened",
-  "url": "https://stspg.io/pvjz2g01trc7"
  }
 ]
