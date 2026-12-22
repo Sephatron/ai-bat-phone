@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E</link>
+<guid isPermaLink='false'>elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:progress:monitoring:minor:2026-12-22T20:22:16+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 20:30:32 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Elevated Latency and Error Rate for ElevenCreative</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 22 Dec 2026 14:44:23 +0000</p><p>The fix has been rolled out and we are resuming Image and Video, Flows, and ElevenCreative MCP generations. Some generations may still be slow or fail while service recovers. We are monitoring closely and will share another update once service is stable.</p><p><a href="https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 ElevenLabs is fine again]]></title>
 <link>https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG</link>
 <guid isPermaLink='false'>elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:resolved:resolved:minor:2026-12-22T20:13:09+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 06:30:32 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Tab completion requests failing</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 24 min · Opened: Sat, 05 Dec 2026 06:05:47 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Cursor is out. Go and look at a tree.]]></title>
-<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267</link>
-<guid isPermaLink='false'>cursor:ps_cd4d9d35290c3267:opened:investigating:major:2026-12-05T06:05:47+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 06:15:26 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Tab completion requests failing</strong></p><p>Impact: major · Status: investigating · Affects: IDE · Opened: Sat, 05 Dec 2026 06:05:47 +0000</p><p>We're investigating an issue where some Tab completion requests are failing, so users may not see a Tab suggestion. We'll share another update soon.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
