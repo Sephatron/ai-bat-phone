@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Model APIs"
+  ],
+  "duration": "24 min",
+  "headline": "🟢 Baseten is fine again",
+  "id": "baseten:p23rt9yrcm5t:resolved:resolved:minor:2026-12-22T06:28:34.781000+00:00",
+  "impact": "minor",
+  "incident_id": "p23rt9yrcm5t",
+  "kind": "incident",
+  "provider_key": "baseten",
+  "provider_name": "Baseten",
+  "published_at": "2026-12-22T06:30:29.918253+00:00",
+  "started_at": "2026-12-22T06:03:47.463000+00:00",
+  "status": "resolved",
+  "title": "Elevated errors on GLM 5.4 on Model APIs",
+  "transition": "resolved",
+  "url": "https://stspg.io/281wxn9pt7zy"
+ },
+ {
   "body": "We are currently investigating this issue.",
   "components": [
    "Model APIs"
@@ -7620,23 +7640,5 @@
   "title": "Disruption with some GitHub services",
   "transition": "progress",
   "url": "https://stspg.io/pvjz2g01trc7"
- },
- {
-  "body": "After further monitoring, we can confirm that the root cause of the conversation initiation failures has been resolved. We will post a root cause analysis for the incident after further review.",
-  "components": [],
-  "duration": "1d 1h",
-  "headline": "🟢 All clear from ElevenLabs after 1d 1h",
-  "id": "elevenlabs:01M7QMQH05JXV3SKSM1H6PJZD2:resolved:resolved:major:2026-11-19T17:02:01+00:00",
-  "impact": "major",
-  "incident_id": "01M7QMQH05JXV3SKSM1H6PJZD2",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-19T17:15:40.726484+00:00",
-  "started_at": "2026-11-18T15:34:42+00:00",
-  "status": "resolved",
-  "title": "Increased Latency and Errors",
-  "transition": "resolved",
-  "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2"
  }
 ]

@@ -1055,8 +1055,8 @@
   "baseten:p23rt9yrcm5t": {
    "impact": "minor",
    "last_seen_at": "2026-12-22T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-22T06:03:47.651000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-22T06:28:34.781000+00:00"
   },
   "baseten:phnxn3p26gfx": {
    "impact": "minor",
