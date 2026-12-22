@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs has applied a fix and is holding its breath]]></title>
+<link>https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG</link>
+<guid isPermaLink='false'>elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:progress:monitoring:minor:2026-12-22T18:32:40+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 18:45:31 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Intermittent high TTS latency</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 22 Dec 2026 17:19:02 +0000</p><p>We have applied a fix for the intermittent high P95 TTS latency and have not seen any instances of the issue in the last 2 hours. We’re currently monitoring to confirm issue resolution.</p><p><a href="https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔍 ElevenLabs knows what it did]]></title>
 <link>https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E</link>
 <guid isPermaLink='false'>elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:progress:identified:minor:2026-12-22T17:47:43+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 00:30:26 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: minor · Status: monitoring · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Perplexity knows what it did]]></title>
-<link>https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF</link>
-<guid isPermaLink='false'>perplexity:01M910J9KVFNZVQ1SESSS2VFZF:progress:identified:minor:2026-12-05T00:30:26.122938+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 00:30:26 +0000</pubDate>
-<category>Perplexity</category>
-<description><![CDATA[<p><strong>Slack integrations unavailable</strong></p><p>Impact: minor · Status: identified · Opened: Fri, 04 Dec 2026 23:59:19 +0000</p><p>Status: Identified As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers’ Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here.</p><p><a href="https://status.perplexity.com//incidents/01M910J9KVFNZVQ1SESSS2VFZF">Perplexity status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

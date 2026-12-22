@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have applied a fix for the intermittent high P95 TTS latency and have not seen any instances of the issue in the last 2 hours. We’re currently monitoring to confirm issue resolution.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 ElevenLabs has applied a fix and is holding its breath",
+  "id": "elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:progress:monitoring:minor:2026-12-22T18:32:40+00:00",
+  "impact": "minor",
+  "incident_id": "01MAFC709288C4G1Z0A1VNNFZG",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T18:45:31.401228+00:00",
+  "started_at": "2026-12-22T17:19:02+00:00",
+  "status": "monitoring",
+  "title": "Intermittent high TTS latency",
+  "transition": "progress",
+  "url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
+ },
+ {
   "body": "We have identified the cause and are working to gradually restore service. Image and Video, Flows, and ElevenCreative MCP generations are still impacted. We will share another update as soon as they resume.",
   "components": [],
   "duration": "",
@@ -7618,25 +7636,5 @@
   "title": "Kimi Code K3.1 Pro Highspeed 请求处理严重异常",
   "transition": "opened",
   "url": "https://stspg.io/4qc14v5m1nx3"
- },
- {
-  "body": "K3 部分请求可能响应异常",
-  "components": [
-   "K3"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) is on the floor. Kettle on, grass outside.",
-  "id": "moonshot:vzlv2wj1qpqg:opened:investigating:critical:2026-11-20T13:10:47.207000+00:00",
-  "impact": "critical",
-  "incident_id": "vzlv2wj1qpqg",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:15:45.899785+00:00",
-  "started_at": "2026-11-20T13:10:47.070000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3 请求处理严重异常",
-  "transition": "opened",
-  "url": "https://stspg.io/wgs63blgmmhm"
  }
 ]
