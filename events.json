@@ -1,5 +1,23 @@
 [
  {
+  "body": "Performance for Qwen4 Max has recovered and is now operating normally. We will continue to monitor to ensure latency remains stable.",
+  "components": [],
+  "duration": "1h 34m",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MADAY5R10GNGC3P2T03XAAG9:resolved:resolved:minor:2026-12-21T23:52:57+00:00",
+  "impact": "minor",
+  "incident_id": "01MADAY5R10GNGC3P2T03XAAG9",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-22T00:00:37.279062+00:00",
+  "started_at": "2026-12-21T22:18:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9"
+ },
+ {
   "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7618,23 +7636,5 @@
   "title": "Disruption with some GitHub services",
   "transition": "opened",
   "url": "https://stspg.io/pvjz2g01trc7"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "56 min",
-  "headline": "🟢 OpenAI lives. Pick your tools back up.",
-  "id": "openai:01M7T8MRF9SDBDNQ62Z6V156ZZ:resolved:resolved:major:2026-11-19T16:58:04+00:00",
-  "impact": "major",
-  "incident_id": "01M7T8MRF9SDBDNQ62Z6V156ZZ",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-19T17:00:41.049385+00:00",
-  "started_at": "2026-11-19T16:01:12+00:00",
-  "status": "resolved",
-  "title": "Elevated error rates for gpt-6 Luna API requests",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ"
  }
 ]

@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9</link>
+<guid isPermaLink='false'>fireworks:01MADAY5R10GNGC3P2T03XAAG9:resolved:resolved:minor:2026-12-21T23:52:57+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:37 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Qwen4 Max</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 34m · Opened: Mon, 21 Dec 2026 22:18:15 +0000</p><p>Performance for Qwen4 Max has recovered and is now operating normally. We will continue to monitor to ensure latency remains stable.</p><p><a href="https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9">Fireworks AI status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟠 Fireworks AI is a bit under the weather]]></title>
 <link>https://status.fireworks.ai/incidents/01MADAY5R10GNGC3P2T03XAAG9</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Fri, 04 Dec 2026 23:15:26 +0000</pubDate>
 <category>DeepSeek</category>
 <description><![CDATA[<p><strong>搜索服务异常（Search Service Error）</strong></p><p>Impact: minor · Status: investigating · Affects: 搜索API服务(Search API Service) · Opened: Fri, 04 Dec 2026 23:09:03 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: 搜索API服务(Search API Service)</p><p><a href="https://status.deepseek.com/incidents/7341763777072">DeepSeek status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Cursor is on the mend. Don't get comfortable yet.]]></title>
-<link>https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c</link>
-<guid isPermaLink='false'>cursor:ps_28040341f6ffcd7c:progress:monitoring:critical:2026-12-04T22:57:58+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 23:00:23 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>API model outage</strong></p><p>Impact: critical · Status: monitoring · Affects: Grok Bot · Opened: Fri, 04 Dec 2026 21:52:22 +0000</p><p>A fix has been implemented and we are monitoring for service restoration.</p><p><a href="https://status.x.ai/history?incident=api-chat%2Fps_28040341f6ffcd7c">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
