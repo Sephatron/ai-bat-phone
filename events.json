@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified the cause and are working to gradually restore service. Image and Video, Flows, and ElevenCreative MCP generations are still impacted. We will share another update as soon as they resume.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 ElevenLabs knows what it did",
+  "id": "elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:progress:identified:minor:2026-12-22T17:47:43+00:00",
+  "impact": "minor",
+  "incident_id": "01MAF3BTHBAATPVZXVHEEGSJ9E",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T18:00:33.525235+00:00",
+  "started_at": "2026-12-22T14:44:23+00:00",
+  "status": "identified",
+  "title": "Elevated Latency and Error Rate for ElevenCreative",
+  "transition": "progress",
+  "url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+ },
+ {
   "body": "We are seeing intermittent high latency for TTS requests, occurring in widows of two to three minute. This only impacts tail latencies, median latency is not impacted. We’re looking into this further and will post updates as they become available.",
   "components": [],
   "duration": "",
@@ -7620,25 +7638,5 @@
   "title": "Kimi Code K3 请求处理严重异常",
   "transition": "opened",
   "url": "https://stspg.io/wgs63blgmmhm"
- },
- {
-  "body": "K3.1 Pro 部分请求可能响应异常",
-  "components": [
-   "K3.1 Pro"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) has gone dark. Nothing you did. Probably.",
-  "id": "moonshot:zzpk5bjhlm1r:opened:investigating:critical:2026-11-20T13:04:48.522000+00:00",
-  "impact": "critical",
-  "incident_id": "zzpk5bjhlm1r",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:15:45.899785+00:00",
-  "started_at": "2026-11-20T13:04:48.378000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K3.1 Pro 请求处理严重异常",
-  "transition": "opened",
-  "url": "https://stspg.io/140y4386n6rj"
  }
 ]

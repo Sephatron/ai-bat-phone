@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-22T17:00:00+00:00",
+ "heartbeat": "2026-12-22T18:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -3083,8 +3083,8 @@
   "elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E": {
    "impact": "minor",
    "last_seen_at": "2026-12-22T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-22T16:58:49+00:00"
+   "status": "identified",
+   "updated_at": "2026-12-22T17:47:43+00:00"
   },
   "elevenlabs:01MAFC709288C4G1Z0A1VNNFZG": {
    "impact": "minor",
