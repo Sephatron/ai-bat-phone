@@ -1,5 +1,23 @@
 [
  {
+  "body": "After further monitoring, we can confirm that the fix has resolved the issue. Service has fully recovered.",
+  "components": [],
+  "duration": "6h 53m",
+  "headline": "🟢 ElevenLabs is fine again",
+  "id": "elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:resolved:resolved:minor:2026-12-22T21:37:30+00:00",
+  "impact": "minor",
+  "incident_id": "01MAF3BTHBAATPVZXVHEEGSJ9E",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T21:45:32.954108+00:00",
+  "started_at": "2026-12-22T14:44:23+00:00",
+  "status": "resolved",
+  "title": "Elevated Latency and Error Rate for ElevenCreative",
+  "transition": "resolved",
+  "url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+ },
+ {
   "body": "The fix has been rolled out and we are resuming Image and Video, Flows, and ElevenCreative MCP generations. Some generations may still be slow or fail while service recovers. We are monitoring closely and will share another update once service is stable.",
   "components": [],
   "duration": "",
@@ -7610,25 +7628,5 @@
   "title": "Kimi Code K2.8 Preview 请求处理严重异常",
   "transition": "resolved",
   "url": "https://stspg.io/4r3xq304tx4m"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K3.1 Pro Highspeed"
-  ],
-  "duration": "12 min",
-  "headline": "🟢 Moonshot AI (Kimi) is upright again. That took 12 min.",
-  "id": "moonshot:y0y7r1h45h2f:resolved:resolved:critical:2026-11-20T13:22:48.413000+00:00",
-  "impact": "critical",
-  "incident_id": "y0y7r1h45h2f",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:30:45.107458+00:00",
-  "started_at": "2026-11-20T13:10:48.368000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K3.1 Pro Highspeed 请求处理严重异常",
-  "transition": "resolved",
-  "url": "https://stspg.io/4qc14v5m1nx3"
  }
 ]

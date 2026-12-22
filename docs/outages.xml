@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 ElevenLabs is fine again]]></title>
+<link>https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E</link>
+<guid isPermaLink='false'>elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:resolved:resolved:minor:2026-12-22T21:37:30+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 21:45:32 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Elevated Latency and Error Rate for ElevenCreative</strong></p><p>Impact: minor · Status: resolved · Duration: 6h 53m · Opened: Tue, 22 Dec 2026 14:44:23 +0000</p><p>After further monitoring, we can confirm that the fix has resolved the issue. Service has fully recovered.</p><p><a href="https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E</link>
 <guid isPermaLink='false'>elevenlabs:01MAF3BTHBAATPVZXVHEEGSJ9E:progress:monitoring:minor:2026-12-22T20:22:16+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 19:30:25 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: major · Status: resolved · Duration: 20h 34m · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
-<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267</link>
-<guid isPermaLink='false'>cursor:ps_cd4d9d35290c3267:resolved:resolved:major:2026-12-05T06:29:59+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 06:30:32 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Tab completion requests failing</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 24 min · Opened: Sat, 05 Dec 2026 06:05:47 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
