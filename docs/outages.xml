@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 ElevenLabs is fine again]]></title>
+<link>https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG</link>
+<guid isPermaLink='false'>elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:resolved:resolved:minor:2026-12-22T20:13:09+00:00</guid>
+<pubDate>Tue, 22 Dec 2026 20:15:30 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>Intermittent high TTS latency</strong></p><p>Impact: minor · Status: resolved · Duration: 2h 54m · Opened: Tue, 22 Dec 2026 17:19:02 +0000</p><p>After further monitoring, we have confirmed resolution of the intermittent high P95 latency for TTS requests. We have not seen additional instances of the issue since 15:24 UTC. TTS latency is back to the normal range.</p><p><a href="https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Replit has a limp, not a break]]></title>
 <link>https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e</link>
 <guid isPermaLink='false'>replit:44ee0163-65f0-47ce-87c2-f0dada6f468e:opened:investigating:minor:2026-12-22T19:00:31.522854+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 06:15:26 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Tab completion requests failing</strong></p><p>Impact: major · Status: investigating · Affects: IDE · Opened: Sat, 05 Dec 2026 06:05:47 +0000</p><p>We're investigating an issue where some Tab completion requests are failing, so users may not see a Tab suggestion. We'll share another update soon.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_cd4d9d35290c3267">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 Perplexity thinks it's fixed and is watching nervously]]></title>
-<link>https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE</link>
-<guid isPermaLink='false'>perplexity:01M915PACNW98P5015NZ4NTQHE:progress:monitoring:minor:2026-12-05T02:15:25.844863+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 02:15:25 +0000</pubDate>
-<category>Perplexity</category>
-<description><![CDATA[<p><strong>Third-party Computer connectors unavailable</strong></p><p>Impact: minor · Status: monitoring · Opened: Sat, 05 Dec 2026 02:03:50 +0000</p><p>Status: Monitoring We have contacted all customers with affected credentials. Pipedream connectors remain disabled.</p><p><a href="https://status.perplexity.com//incidents/01M915PACNW98P5015NZ4NTQHE">Perplexity status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

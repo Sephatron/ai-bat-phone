@@ -1,5 +1,23 @@
 [
  {
+  "body": "After further monitoring, we have confirmed resolution of the intermittent high P95 latency for TTS requests. We have not seen additional instances of the issue since 15:24 UTC. TTS latency is back to the normal range.",
+  "components": [],
+  "duration": "2h 54m",
+  "headline": "🟢 ElevenLabs is fine again",
+  "id": "elevenlabs:01MAFC709288C4G1Z0A1VNNFZG:resolved:resolved:minor:2026-12-22T20:13:09+00:00",
+  "impact": "minor",
+  "incident_id": "01MAFC709288C4G1Z0A1VNNFZG",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-22T20:15:30.371855+00:00",
+  "started_at": "2026-12-22T17:19:02+00:00",
+  "status": "resolved",
+  "title": "Intermittent high TTS latency",
+  "transition": "resolved",
+  "url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
+ },
+ {
   "body": "[Investigating] We are investigating an issue with ChatGPT users being unable to use the Replit MCP. Impacted: Integrations",
   "components": [],
   "duration": "",
@@ -7614,25 +7632,5 @@
   "title": "Kimi Code K3 请求处理严重异常",
   "transition": "resolved",
   "url": "https://stspg.io/wgs63blgmmhm"
- },
- {
-  "body": "K2.8 Preview 部分请求可能响应异常",
-  "components": [
-   "K2.8 Preview"
-  ],
-  "duration": "",
-  "headline": "🔴 Moonshot AI (Kimi) has gone dark. Nothing you did. Probably.",
-  "id": "moonshot:697tpdrtb30q:opened:investigating:critical:2026-11-20T13:11:09.878000+00:00",
-  "impact": "critical",
-  "incident_id": "697tpdrtb30q",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:15:45.899785+00:00",
-  "started_at": "2026-11-20T13:11:09.751000+00:00",
-  "status": "investigating",
-  "title": "Kimi Code K2.8 Preview 请求处理严重异常",
-  "transition": "opened",
-  "url": "https://stspg.io/4r3xq304tx4m"
  }
 ]
