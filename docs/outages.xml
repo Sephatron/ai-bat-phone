@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 22 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 Replit sorted itself out after a while]]></title>
+<link>https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e</link>
+<guid isPermaLink='false'>replit:44ee0163-65f0-47ce-87c2-f0dada6f468e:resolved:resolved:minor:2026-12-23T00:00:31.588107+00:00</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:31 +0000</pubDate>
+<category>Replit</category>
+<description><![CDATA[<p><strong>ChatGPT MCP Clients cannot use core MCP tools</strong></p><p>Impact: minor · Status: resolved · Opened: Tue, 22 Dec 2026 23:47:48 +0000</p><p>[Resolved] We are investigating an issue with ChatGPT users being unable to use the Replit MCP. Impacted: Integrations</p><p><a href="https://status.replit.com/incidents/44ee0163-65f0-47ce-87c2-f0dada6f468e">Replit status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 ElevenLabs is fine again]]></title>
 <link>https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Sat, 05 Dec 2026 22:15:27 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors in ChatGPT conversations</strong></p><p>Impact: minor · Status: investigating · Opened: Sat, 05 Dec 2026 22:08:45 +0000</p><p>We’re investigating elevated error rates affecting some ChatGPT conversations.</p><p><a href="https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI is fixed. You may resume being productive.]]></title>
-<link>https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC</link>
-<guid isPermaLink='false'>openai:01M91KSA0G2CSC3N9HSRBXSWJC:resolved:resolved:major:2026-12-05T19:20:24+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 19:30:25 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated error rates in the Agents API</strong></p><p>Impact: major · Status: resolved · Duration: 20h 34m · Opened: Fri, 04 Dec 2026 22:46:18 +0000</p><p>All affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
