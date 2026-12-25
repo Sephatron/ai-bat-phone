@@ -1,5 +1,23 @@
 [
  {
+  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
+  "components": [],
+  "duration": "",
+  "headline": "📡 Still watching. Nothing to report.",
+  "id": "meta:all:alive:2026-12-25",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "batphone",
+  "provider_name": "AI Bat Phone",
+  "published_at": "2026-12-25T15:15:45.204859+00:00",
+  "started_at": "2026-12-25T15:15:45.204859+00:00",
+  "status": "alive",
+  "title": "Still watching 21 provider status pages",
+  "transition": "alive",
+  "url": "https://sephatron.github.io/ai-bat-phone"
+ },
+ {
   "body": "[Resolved] We are investigating an issue with ChatGPT users being unable to use the Replit MCP. Impacted: Integrations",
   "components": [],
   "duration": "",
@@ -7606,25 +7624,5 @@
   "title": "Still watching 21 provider status pages",
   "transition": "alive",
   "url": "https://sephatron.github.io/ai-bat-phone"
- },
- {
-  "body": "This incident has been resolved.",
-  "components": [
-   "K3.1 Pro"
-  ],
-  "duration": "33 min",
-  "headline": "🟢 Moonshot AI (Kimi) is fixed. You may resume being productive.",
-  "id": "moonshot:zzpk5bjhlm1r:resolved:resolved:critical:2026-11-20T13:37:48.533000+00:00",
-  "impact": "critical",
-  "incident_id": "zzpk5bjhlm1r",
-  "kind": "incident",
-  "provider_key": "moonshot",
-  "provider_name": "Moonshot AI (Kimi)",
-  "published_at": "2026-11-20T13:45:46.938617+00:00",
-  "started_at": "2026-11-20T13:04:48.378000+00:00",
-  "status": "resolved",
-  "title": "Kimi Code K3.1 Pro 请求处理严重异常",
-  "transition": "resolved",
-  "url": "https://stspg.io/140y4386n6rj"
  }
 ]
