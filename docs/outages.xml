@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 Claude is having a wobble]]></title>
+<link>https://stspg.io/228ghwd6fym2</link>
+<guid isPermaLink='false'>anthropic:vvbkfxvwkx5m:opened:investigating:minor:2026-12-27T11:21:30.657000+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 11:30:30 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some Claude Code on the web and Claude Cowork sessions unresponsive</strong></p><p>Impact: minor · Status: investigating · Affects: Claude Code, Claude Cowork · Opened: Sun, 27 Dec 2026 11:21:30 +0000</p><p>We are investigating an issue causing some existing Claude Code on the web and Claude Cowork sessions to become unresponsive. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/228ghwd6fym2">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI is fine again]]></title>
 <link>https://status.fireworks.ai/incidents/01MATNR0BVQFXJCXANSCGKE55X</link>
 <guid isPermaLink='false'>fireworks:01MATNR0BVQFXJCXANSCGKE55X:resolved:resolved:minor:2026-12-27T04:40:36+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sun, 06 Dec 2026 03:00:26 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Delayed sign-in verification in ChatGPT</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 24m · Opened: Sun, 06 Dec 2026 01:34:55 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 OpenAI has identified the problem. Fix pending.]]></title>
-<link>https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES</link>
-<guid isPermaLink='false'>openai:01M94FTRJS73YW2AP7XEB4WSES:opened:identified:minor:2026-12-06T01:34:55+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 01:45:26 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Delayed sign-in verification in ChatGPT</strong></p><p>Impact: minor · Status: identified · Opened: Sun, 06 Dec 2026 01:34:55 +0000</p><p>We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.</p><p><a href="https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
