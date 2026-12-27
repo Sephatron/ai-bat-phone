@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI has a limp, not a break",
+  "id": "fireworks:01MAVW89TYBBFVJZ8WGRQRJS48:opened:investigating:minor:2026-12-27T13:50:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MAVW89TYBBFVJZ8WGRQRJS48",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-27T14:00:32.514004+00:00",
+  "started_at": "2026-12-27T13:50:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MAVW89TYBBFVJZ8WGRQRJS48"
+ },
+ {
   "body": "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session.",
   "components": [
    "Claude Code",
@@ -7614,24 +7632,6 @@
   "status": "resolved",
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD"
- },
- {
-  "body": "We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI has a limp, not a break",
-  "id": "fireworks:01M7XK4TWY6EG3FJ31Q1GP8HZD:opened:investigating:minor:2026-11-20T23:02:28+00:00",
-  "impact": "minor",
-  "incident_id": "01M7XK4TWY6EG3FJ31Q1GP8HZD",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-20T23:15:46.265461+00:00",
-  "started_at": "2026-11-20T23:02:28+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD"
  }
 ]
