@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "1h 47m",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MAVW89TYBBFVJZ8WGRQRJS48:resolved:resolved:minor:2026-12-27T15:37:57+00:00",
+  "impact": "minor",
+  "incident_id": "01MAVW89TYBBFVJZ8WGRQRJS48",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-27T15:45:32.150521+00:00",
+  "started_at": "2026-12-27T13:50:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MAVW89TYBBFVJZ8WGRQRJS48"
+ },
+ {
   "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7615,23 +7633,5 @@
   "title": "Service Degradation for Qwen 3.8 Max",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7XX1N1YYAE08SRM0K22GSG3"
- },
- {
-  "body": "Performance for GLM 5.3 Fast has recovered and is now operating normally.",
-  "components": [],
-  "duration": "58 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M7XK4TWY6EG3FJ31Q1GP8HZD:resolved:resolved:minor:2026-11-21T00:00:54+00:00",
-  "impact": "minor",
-  "incident_id": "01M7XK4TWY6EG3FJ31Q1GP8HZD",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-21T00:15:47.895589+00:00",
-  "started_at": "2026-11-20T23:02:28+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD"
  }
 ]
