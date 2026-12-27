@@ -1,5 +1,26 @@
 [
  {
+  "body": "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session.",
+  "components": [
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "1h 52m",
+  "headline": "🟢 Claude has stopped wobbling",
+  "id": "anthropic:vvbkfxvwkx5m:resolved:resolved:minor:2026-12-27T13:14:16.719000+00:00",
+  "impact": "minor",
+  "incident_id": "vvbkfxvwkx5m",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-27T13:15:30.333089+00:00",
+  "started_at": "2026-12-27T11:21:30.507000+00:00",
+  "status": "resolved",
+  "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+  "transition": "resolved",
+  "url": "https://stspg.io/228ghwd6fym2"
+ },
+ {
   "body": "The upstream cloud provider issue affecting Claude Code and Claude Cowork is recovering, and most sessions are working normally again. Some people may find that recent files in their cloud sessions are missing or damaged. We're continuing to monitor.",
   "components": [
    "Claude Code",
@@ -7612,23 +7633,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7XK4TWY6EG3FJ31Q1GP8HZD"
- },
- {
-  "body": "The issue is resolved",
-  "components": [],
-  "duration": "4h 54m",
-  "headline": "🟢 Lovable sorted itself out after 4h 54m",
-  "id": "lovable:01M7WWN25ZB1G2EBRE035KJYV1:resolved:resolved:minor:2026-11-20T21:23:44+00:00",
-  "impact": "minor",
-  "incident_id": "01M7WWN25ZB1G2EBRE035KJYV1",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-20T21:30:45.534128+00:00",
-  "started_at": "2026-11-20T16:29:22+00:00",
-  "status": "resolved",
-  "title": "Intermittent errors for some users",
-  "transition": "resolved",
-  "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
  }
 ]

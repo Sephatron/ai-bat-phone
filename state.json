@@ -581,8 +581,8 @@
   "anthropic:vvbkfxvwkx5m": {
    "impact": "minor",
    "last_seen_at": "2026-12-27T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-27T12:46:19.329000+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-27T13:14:16.719000+00:00"
   },
   "anthropic:vx06kp8wfpq2": {
    "impact": "major",
