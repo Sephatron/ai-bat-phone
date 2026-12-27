@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01MATNR0BVQFXJCXANSCGKE55X:opened:investigating:minor:2026-12-27T02:37:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MATNR0BVQFXJCXANSCGKE55X",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-27T02:45:32.299583+00:00",
+  "started_at": "2026-12-27T02:37:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MATNR0BVQFXJCXANSCGKE55X"
+ },
+ {
   "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
   "components": [],
   "duration": "",
@@ -7606,23 +7624,5 @@
   "title": "Intermittent errors for some users",
   "transition": "opened",
   "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
- },
- {
-  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
-  "components": [],
-  "duration": "",
-  "headline": "📡 Still watching. Nothing to report.",
-  "id": "meta:all:alive:2026-11-20",
-  "impact": "none",
-  "incident_id": "monitor",
-  "kind": "meta",
-  "provider_key": "batphone",
-  "provider_name": "AI Bat Phone",
-  "published_at": "2026-11-20T15:00:46.534712+00:00",
-  "started_at": "2026-11-20T15:00:46.534712+00:00",
-  "status": "alive",
-  "title": "Still watching 21 provider status pages",
-  "transition": "alive",
-  "url": "https://sephatron.github.io/ai-bat-phone"
  }
 ]
