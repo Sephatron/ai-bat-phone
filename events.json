@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "2h 03m",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MATNR0BVQFXJCXANSCGKE55X:resolved:resolved:minor:2026-12-27T04:40:36+00:00",
+  "impact": "minor",
+  "incident_id": "01MATNR0BVQFXJCXANSCGKE55X",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-27T04:45:32.050762+00:00",
+  "started_at": "2026-12-27T02:37:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MATNR0BVQFXJCXANSCGKE55X"
+ },
+ {
   "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7606,23 +7624,5 @@
   "title": "Service Degradation for Kimi K3.1 Pro",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M7X5PJYCPVF5QHBZP544HJ8N"
- },
- {
-  "body": "Some users may see occasional errors when using Lovable, including when sending messages in chat. Our team is investigating and working on a fix.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Lovable has a limp, not a break",
-  "id": "lovable:01M7WWN25ZB1G2EBRE035KJYV1:opened:investigating:minor:2026-11-20T16:29:22+00:00",
-  "impact": "minor",
-  "incident_id": "01M7WWN25ZB1G2EBRE035KJYV1",
-  "kind": "incident",
-  "provider_key": "lovable",
-  "provider_name": "Lovable",
-  "published_at": "2026-11-20T16:30:45.690069+00:00",
-  "started_at": "2026-11-20T16:29:22+00:00",
-  "status": "investigating",
-  "title": "Intermittent errors for some users",
-  "transition": "opened",
-  "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
  }
 ]
