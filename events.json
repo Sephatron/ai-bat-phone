@@ -1,5 +1,26 @@
 [
  {
+  "body": "The upstream cloud provider issue affecting Claude Code and Claude Cowork is recovering, and most sessions are working normally again. Some people may find that recent files in their cloud sessions are missing or damaged. We're continuing to monitor.",
+  "components": [
+   "Claude Code",
+   "Claude Cowork"
+  ],
+  "duration": "",
+  "headline": "👀 Claude is on the mend. Don't get comfortable yet.",
+  "id": "anthropic:vvbkfxvwkx5m:progress:monitoring:minor:2026-12-27T11:37:41.486000+00:00",
+  "impact": "minor",
+  "incident_id": "vvbkfxvwkx5m",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2026-12-27T11:45:30.769383+00:00",
+  "started_at": "2026-12-27T11:21:30.507000+00:00",
+  "status": "monitoring",
+  "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+  "transition": "progress",
+  "url": "https://stspg.io/228ghwd6fym2"
+ },
+ {
   "body": "We are investigating an issue causing some existing Claude Code on the web and Claude Cowork sessions to become unresponsive. We will provide an update as soon as possible.",
   "components": [
    "Claude Code",
@@ -7609,23 +7630,5 @@
   "title": "Intermittent errors for some users",
   "transition": "resolved",
   "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "49 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M7X5PJYCPVF5QHBZP544HJ8N:resolved:resolved:minor:2026-11-20T19:56:40+00:00",
-  "impact": "minor",
-  "incident_id": "01M7X5PJYCPVF5QHBZP544HJ8N",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-20T20:00:47.253932+00:00",
-  "started_at": "2026-11-20T19:07:29+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3.1 Pro",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M7X5PJYCPVF5QHBZP544HJ8N"
  }
 ]

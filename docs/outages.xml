@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Claude is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/228ghwd6fym2</link>
+<guid isPermaLink='false'>anthropic:vvbkfxvwkx5m:progress:monitoring:minor:2026-12-27T11:37:41.486000+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 11:45:30 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some Claude Code on the web and Claude Cowork sessions unresponsive</strong></p><p>Impact: minor · Status: monitoring · Affects: Claude Code, Claude Cowork · Opened: Sun, 27 Dec 2026 11:21:30 +0000</p><p>The upstream cloud provider issue affecting Claude Code and Claude Cowork is recovering, and most sessions are working normally again. Some people may find that recent files in their cloud sessions are missing or damaged. We're continuing to monitor.</p><p><a href="https://stspg.io/228ghwd6fym2">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Claude is having a wobble]]></title>
 <link>https://stspg.io/228ghwd6fym2</link>
 <guid isPermaLink='false'>anthropic:vvbkfxvwkx5m:opened:investigating:minor:2026-12-27T11:21:30.657000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Sun, 06 Dec 2026 17:30:26 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for GLM 5.3 Fast</strong></p><p>Impact: minor · Status: investigating · Opened: Sun, 06 Dec 2026 17:22:25 +0000</p><p>We are seeing impacted performance for GLM 5.3 Fast. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M9661PXACHG32FTA0JK9CAVM">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
-<link>https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES</link>
-<guid isPermaLink='false'>openai:01M94FTRJS73YW2AP7XEB4WSES:resolved:resolved:minor:2026-12-06T02:58:59+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 03:00:26 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Delayed sign-in verification in ChatGPT</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 24m · Opened: Sun, 06 Dec 2026 01:34:55 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
