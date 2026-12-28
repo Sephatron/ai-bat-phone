@@ -1,5 +1,30 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "Grok Build: Automations",
+   "Grok Build: Cloud Agents",
+   "Grok Build: Terminal UI",
+   "Grok Build: cursor.com",
+   "IDE",
+   "Grok Bot"
+  ],
+  "duration": "5h 12m",
+  "headline": "🟢 Cursor is back. Grass sufficiently touched.",
+  "id": "cursor:ps_c494e673ba959963:resolved:resolved:critical:2026-12-28T19:05:56+00:00",
+  "impact": "critical",
+  "incident_id": "ps_c494e673ba959963",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-28T19:15:30.281921+00:00",
+  "started_at": "2026-12-28T13:53:01+00:00",
+  "status": "resolved",
+  "title": "Degraded agent performance requests on Default and Grok models",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=automations%2Fps_c494e673ba959963"
+ },
+ {
   "body": "We found the cause and are in the process of rolling out a fix.",
   "components": [
    "Grok Build: Automations",
@@ -7628,24 +7653,6 @@
   "status": "resolved",
   "title": "Service Degradation for Muse Spark Open US",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38"
- },
- {
-  "body": "We are seeing impacted performance for Muse Spark Open US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is a bit under the weather",
-  "id": "fireworks:01M8300306Q16Q2QRBXJ3C7W38:opened:investigating:minor:2026-11-23T01:23:16+00:00",
-  "impact": "minor",
-  "incident_id": "01M8300306Q16Q2QRBXJ3C7W38",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-23T01:30:44.706879+00:00",
-  "started_at": "2026-11-23T01:23:16+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38"
  }
 ]
