@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI has a limp, not a break",
+  "id": "fireworks:01MAZ8VMMF728JBDZRVKHT66W0:opened:investigating:minor:2026-12-28T21:28:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MAZ8VMMF728JBDZRVKHT66W0",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-28T21:30:41.374005+00:00",
+  "started_at": "2026-12-28T21:28:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MAZ8VMMF728JBDZRVKHT66W0"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "Grok Build: Automations",
@@ -7636,23 +7654,5 @@
   "title": "Grok 4.5 Degraded",
   "transition": "opened",
   "url": "https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd"
- },
- {
-  "body": "We’ve resolved the incident and the affected service is now operational",
-  "components": [],
-  "duration": "1h 24m",
-  "headline": "🟢 Fireworks AI sorted itself out after 1h 24m",
-  "id": "fireworks:01M8300306Q16Q2QRBXJ3C7W38:resolved:resolved:minor:2026-11-23T02:48:13+00:00",
-  "impact": "minor",
-  "incident_id": "01M8300306Q16Q2QRBXJ3C7W38",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-23T03:00:42.789801+00:00",
-  "started_at": "2026-11-23T01:23:16+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Muse Spark Open US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M8300306Q16Q2QRBXJ3C7W38"
  }
 ]
