@@ -6,7 +6,7 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Mon, 28 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
@@ -680,14 +680,6 @@
 <pubDate>Mon, 23 Nov 2026 10:00:43 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: major · Status: identified · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 23 Nov 2026 09:49:22 +0000</p><p>We have identified the cause of elevated errors on requests to Claude Mythos 5.2, Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, and other Claude models and are working on a fix. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/q2ptbwdjx31m">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor is fixed. You may resume being productive.]]></title>
-<link>https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd</link>
-<guid isPermaLink='false'>cursor:ps_ce2b4247388345bd:resolved:resolved:major:2026-11-23T03:36:53+00:00</guid>
-<pubDate>Mon, 23 Nov 2026 03:45:44 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Grok 4.5 Degraded</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 34 min · Opened: Mon, 23 Nov 2026 03:02:19 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
