@@ -2091,10 +2091,10 @@
    "updated_at": "2026-11-05T01:49:31+00:00"
   },
   "cursor:ps_c494e673ba959963": {
-   "impact": "minor",
+   "impact": "critical",
    "last_seen_at": "2026-12-28T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-28T13:53:01+00:00"
+   "status": "identified",
+   "updated_at": "2026-12-28T15:27:01+00:00"
   },
   "cursor:ps_c6afe82ed042fc17": {
    "impact": "minor",
