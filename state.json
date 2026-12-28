@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-28T13:00:00+00:00",
+ "heartbeat": "2026-12-28T14:00:00+00:00",
  "providers": {
   "ai21": {
    "consecutive_failures": 0
@@ -2089,6 +2089,12 @@
    "last_seen_at": "2026-12-28T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-11-05T01:49:31+00:00"
+  },
+  "cursor:ps_c494e673ba959963": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-28T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-28T13:53:01+00:00"
   },
   "cursor:ps_c6afe82ed042fc17": {
    "impact": "minor",
@@ -4267,6 +4273,12 @@
    "last_seen_at": "2026-12-28T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-12-27T15:37:57+00:00"
+  },
+  "fireworks:01MAYEWB1KSAEAD43YHS6TX6PJ": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-28T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-28T13:56:10+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",
