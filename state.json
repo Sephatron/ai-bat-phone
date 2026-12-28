@@ -4283,8 +4283,8 @@
   "fireworks:01MAZ8VMMF728JBDZRVKHT66W0": {
    "impact": "minor",
    "last_seen_at": "2026-12-28T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-28T21:28:15+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-28T22:07:01+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",

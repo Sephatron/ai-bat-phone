@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "38 min",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MAZ8VMMF728JBDZRVKHT66W0:resolved:resolved:minor:2026-12-28T22:07:01+00:00",
+  "impact": "minor",
+  "incident_id": "01MAZ8VMMF728JBDZRVKHT66W0",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-28T22:15:29.582832+00:00",
+  "started_at": "2026-12-28T21:28:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Qwen4 Max",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MAZ8VMMF728JBDZRVKHT66W0"
+ },
+ {
   "body": "We are seeing impacted performance for Qwen4 Max. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7633,26 +7651,6 @@
   "status": "resolved",
   "title": "Grok 4.5 Degraded",
   "transition": "resolved",
-  "url": "https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd"
- },
- {
-  "body": "A fix has been implemented and we are monitoring for service restoration.",
-  "components": [
-   "IDE"
-  ],
-  "duration": "",
-  "headline": "👀 Cursor thinks it's fixed and is watching nervously",
-  "id": "cursor:ps_ce2b4247388345bd:opened:monitoring:major:2026-11-23T03:05:16+00:00",
-  "impact": "major",
-  "incident_id": "ps_ce2b4247388345bd",
-  "kind": "incident",
-  "provider_key": "cursor",
-  "provider_name": "Cursor",
-  "published_at": "2026-11-23T03:15:42.891959+00:00",
-  "started_at": "2026-11-23T03:02:19+00:00",
-  "status": "monitoring",
-  "title": "Grok 4.5 Degraded",
-  "transition": "opened",
   "url": "https://status.x.ai/history?incident=cursor-desktop%2Fps_ce2b4247388345bd"
  }
 ]

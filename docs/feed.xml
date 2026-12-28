@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01MAZ8VMMF728JBDZRVKHT66W0</link>
+<guid isPermaLink='false'>fireworks:01MAZ8VMMF728JBDZRVKHT66W0:resolved:resolved:minor:2026-12-28T22:07:01+00:00</guid>
+<pubDate>Mon, 28 Dec 2026 22:15:29 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Qwen4 Max</strong></p><p>Impact: minor · Status: resolved · Duration: 38 min · Opened: Mon, 28 Dec 2026 21:28:15 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MAZ8VMMF728JBDZRVKHT66W0">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI has a limp, not a break]]></title>
 <link>https://status.fireworks.ai/incidents/01MAZ8VMMF728JBDZRVKHT66W0</link>
 <guid isPermaLink='false'>fireworks:01MAZ8VMMF728JBDZRVKHT66W0:opened:investigating:minor:2026-12-28T21:28:15+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 08:15:28 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Degraded performance affecting Grok models</strong></p><p>Impact: minor · Status: monitoring · Affects: Grok Build: Automations, Grok Build: Cloud Agents, Grok Build: Terminal UI, IDE · Opened: Mon, 07 Dec 2026 08:06:56 +0000</p><p>Grok models have recovered and error rates have returned to normal. We are monitoring to confirm stability.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 Claude has gone dark. Nothing you did. Probably.]]></title>
-<link>https://stspg.io/cqvbn61lxbwh</link>
-<guid isPermaLink='false'>anthropic:ghh37vs48662:opened:investigating:critical:2026-12-07T07:30:16.265000+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 07:45:26 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for multiple models</strong></p><p>Impact: critical · Status: investigating · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Mon, 07 Dec 2026 07:30:15 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/cqvbn61lxbwh">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
