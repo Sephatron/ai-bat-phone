@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have rolled out a fix for the increased latency affecting code tools in ElevenAgents in our EU residency region, and execution times are improving. We are monitoring closely to confirm full recovery.",
+  "components": [],
+  "duration": "",
+  "headline": "👀 ElevenLabs is on the mend. Don't get comfortable yet.",
+  "id": "elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:progress:monitoring:minor:2026-12-29T11:30:31+00:00",
+  "impact": "minor",
+  "incident_id": "01MB0R70TV121C6ZWGSNP70MGJ",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-29T11:45:30.287938+00:00",
+  "started_at": "2026-12-29T11:15:51+00:00",
+  "status": "monitoring",
+  "title": "EU - ElevenAgents - Increased latency for code tools",
+  "transition": "progress",
+  "url": "https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ"
+ },
+ {
   "body": "We have identified an issue causing increased latency for code tools in ElevenAgents in our EU residency region. Since approximately 08:15 UTC, code tool executions may take significantly longer than usual to start, and some may fail to complete. Agent conversations that use code tools may experience delays as a result. Our team is working on a fix. We will share another update as soon as we have more information.",
   "components": [],
   "duration": "",
@@ -7630,26 +7648,5 @@
   "title": "Claude for Microsoft 365 add-in missing for some users",
   "transition": "opened",
   "url": "https://stspg.io/ffdq2qfv8frk"
- },
- {
-  "body": "We will be performing a database upgrade between 9:30PM and 10:30 PM PDT. During this window, you may experience a brief interruption of approximately 1 minute at some point during this hour, impacting new model deploys along with some pages in the application and REST API endpoints. Model APIs and Dedicated Inference are not impacted and will continue to operate normally.",
-  "components": [
-   "Model Management API",
-   "Web Application"
-  ],
-  "duration": "",
-  "headline": "🔧 Baseten is booking time off: DB Upgrade. Inference will not be affected",
-  "id": "baseten:415r1wg9pv7j:opened:scheduled:maintenance:2026-11-23T23:21:41.480000+00:00",
-  "impact": "maintenance",
-  "incident_id": "415r1wg9pv7j",
-  "kind": "maintenance",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-23T23:30:43.522809+00:00",
-  "started_at": "2026-11-23T23:21:41.362000+00:00",
-  "status": "scheduled",
-  "title": "DB Upgrade. Inference will not be affected",
-  "transition": "opened",
-  "url": "https://stspg.io/449gqs1wzjdw"
  }
 ]

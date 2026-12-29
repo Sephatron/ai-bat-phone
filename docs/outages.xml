@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
+<link>https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ</link>
+<guid isPermaLink='false'>elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:progress:monitoring:minor:2026-12-29T11:30:31+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 11:45:30 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>EU - ElevenAgents - Increased latency for code tools</strong></p><p>Impact: minor · Status: monitoring · Opened: Tue, 29 Dec 2026 11:15:51 +0000</p><p>We have rolled out a fix for the increased latency affecting code tools in ElevenAgents in our EU residency region, and execution times are improving. We are monitoring closely to confirm full recovery.</p><p><a href="https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 ElevenLabs is a bit under the weather]]></title>
 <link>https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ</link>
 <guid isPermaLink='false'>elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:opened:investigating:minor:2026-12-29T11:19:31+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 19:34:41 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with GitHub Actions</strong></p><p>Impact: critical · Status: investigating · Affects: Actions, Pages · Opened: Mon, 07 Dec 2026 19:29:21 +0000</p><p>Pages is experiencing degraded performance. We are continuing to investigate.</p><p><a href="https://stspg.io/cnznxb68y8n8">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI has stopped wobbling]]></title>
-<link>https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1</link>
-<guid isPermaLink='false'>openai:01M917EE0Y1DMFPWYC5PNV4KP1:resolved:resolved:none:2026-12-07T17:38:05+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: resolved · Duration: 2d 22h · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
