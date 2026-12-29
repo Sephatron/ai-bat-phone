@@ -1,5 +1,27 @@
 [
  {
+  "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)",
+  "components": [
+   "DeepSeek V4 Pro API服务(API Service)",
+   "DeepSeek V4.1 Flash API服务(API Service)",
+   "搜索服务(Search Service)"
+  ],
+  "duration": "",
+  "headline": "🟢 DeepSeek is fine again",
+  "id": "deepseek:urn:flashduty:change:7449458497169:resolved:resolved:minor:2026-12-29T08:00:44.940387+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7449458497169",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-29T08:00:44.940387+00:00",
+  "started_at": "2026-12-29T07:25:56+00:00",
+  "status": "resolved",
+  "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+  "transition": "resolved",
+  "url": "https://status.deepseek.com/incidents/7449458497169"
+ },
+ {
   "body": "Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)",
   "components": [
    "DeepSeek V4 Pro API服务(API Service)",
@@ -7621,23 +7643,5 @@
   "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
   "transition": "opened",
   "url": "https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "15 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 15 min",
-  "id": "fireworks:01M84CPGD66CWC38Y760PYE76H:resolved:resolved:minor:2026-11-23T14:40:22+00:00",
-  "impact": "minor",
-  "incident_id": "01M84CPGD66CWC38Y760PYE76H",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-23T14:45:43.064666+00:00",
-  "started_at": "2026-11-23T14:24:28+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H"
  }
 ]

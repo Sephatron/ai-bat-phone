@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Unplanned incidents only. No scheduled maintenance.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 DeepSeek is fine again]]></title>
+<link>https://status.deepseek.com/incidents/7449458497169</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7449458497169:resolved:resolved:minor:2026-12-29T08:00:44.940387+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:44 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）</strong></p><p>Impact: minor · Status: resolved · Affects: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service) · Opened: Tue, 29 Dec 2026 07:25:56 +0000</p><p>Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)</p><p><a href="https://status.deepseek.com/incidents/7449458497169">DeepSeek status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🔍 DeepSeek has found the culprit]]></title>
 <link>https://status.deepseek.com/incidents/7449458497169</link>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 16:30:36 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Bugbot reviews delayed or not completing</strong></p><p>Impact: major · Status: investigating · Affects: Grok Bot, Grok Build: Review Agents · Opened: Mon, 07 Dec 2026 15:16:05 +0000</p><p>We are investigating an issue causing delayed responses in Grok Bot and delayed or failed Bugbot reviews. Some users may experience slow responses or longer wait times before Grok Bot begins replying. We are actively working to restore normal performance.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_45bb55f3127cb516">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Cursor is a bit under the weather]]></title>
-<link>https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516</link>
-<guid isPermaLink='false'>cursor:ps_45bb55f3127cb516:opened:investigating:minor:2026-12-07T15:16:05+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 15:30:27 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Bugbot reviews delayed or not completing</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Build: Review Agents · Opened: Mon, 07 Dec 2026 15:16:05 +0000</p><p>We are investigating an issue causing Bugbot code reviews to be delayed or not complete. Affected users may not receive Bugbot review comments on their pull requests. Other features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
