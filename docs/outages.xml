@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 DeepSeek has found the culprit]]></title>
+<link>https://status.deepseek.com/incidents/7449458497169</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7449458497169:opened:identified:minor:2026-12-29T07:30:44.201997+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:44 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）</strong></p><p>Impact: minor · Status: identified · Affects: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service) · Opened: Tue, 29 Dec 2026 07:25:56 +0000</p><p>Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)</p><p><a href="https://status.deepseek.com/incidents/7449458497169">DeepSeek status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
 <link>https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738</link>
 <guid isPermaLink='false'>fireworks:01MAZN8ZSK3RFMF3S07SQQP738:resolved:resolved:minor:2026-12-29T02:09:19+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 15:30:27 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Bugbot reviews delayed or not completing</strong></p><p>Impact: minor · Status: investigating · Affects: Grok Build: Review Agents · Opened: Mon, 07 Dec 2026 15:16:05 +0000</p><p>We are investigating an issue causing Bugbot code reviews to be delayed or not complete. Affected users may not receive Bugbot review comments on their pull requests. Other features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=review-agents%2Fps_45bb55f3127cb516">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Minor grumbles from Cursor]]></title>
-<link>https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61</link>
-<guid isPermaLink='false'>cursor:ps_af5fc9e39d093d61:opened:investigating:none:2026-12-07T14:47:43+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 15:00:35 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Gmail connector errors in Grok Bot</strong></p><p>Impact: unclassified · Status: investigating · Affects: Grok Bot · Opened: Mon, 07 Dec 2026 14:47:43 +0000</p><p>We are investigating an issue causing the Gmail connector in Grok Bot to fail for some users. Affected users may see errors when using Gmail through Grok Bot. Other Grok Bot features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

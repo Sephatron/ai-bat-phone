@@ -1,5 +1,27 @@
 [
  {
+  "body": "Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)",
+  "components": [
+   "DeepSeek V4 Pro API服务(API Service)",
+   "DeepSeek V4.1 Flash API服务(API Service)",
+   "搜索服务(Search Service)"
+  ],
+  "duration": "",
+  "headline": "🔍 DeepSeek has found the culprit",
+  "id": "deepseek:urn:flashduty:change:7449458497169:opened:identified:minor:2026-12-29T07:30:44.201997+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7449458497169",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-29T07:30:44.201997+00:00",
+  "started_at": "2026-12-29T07:25:56+00:00",
+  "status": "identified",
+  "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7449458497169"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "1h 04m",
@@ -7616,24 +7638,6 @@
   "status": "resolved",
   "title": "Service Degradation for Kimi K3",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H"
- },
- {
-  "body": "We are seeing impacted performance for Kimi K3. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Minor grumbles from Fireworks AI",
-  "id": "fireworks:01M84CPGD66CWC38Y760PYE76H:opened:investigating:minor:2026-11-23T14:24:28+00:00",
-  "impact": "minor",
-  "incident_id": "01M84CPGD66CWC38Y760PYE76H",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-23T14:30:43.081558+00:00",
-  "started_at": "2026-11-23T14:24:28+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Kimi K3",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H"
  }
 ]
