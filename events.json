@@ -1,5 +1,27 @@
 [
  {
+  "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice), DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service)",
+  "components": [
+   "对话服务(Chatservice)",
+   "DeepSeek V4 Pro API服务(API Service)",
+   "DeepSeek V4.1 Flash API服务(API Service)"
+  ],
+  "duration": "",
+  "headline": "🟢 DeepSeek is fine again",
+  "id": "deepseek:urn:flashduty:change:7450284270117:resolved:resolved:minor:2026-12-29T12:45:33.018694+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7450284270117",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-29T12:45:33.018694+00:00",
+  "started_at": "2026-12-29T11:54:44+00:00",
+  "status": "resolved",
+  "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+  "transition": "resolved",
+  "url": "https://status.deepseek.com/incidents/7450284270117"
+ },
+ {
   "body": "After further monitoring, we can confirm that the issue affecting code tools in ElevenAgents in our EU residency region has been resolved. Code tool execution times have returned to normal.",
   "components": [],
   "duration": "37 min",
@@ -7626,26 +7648,5 @@
   "title": "Service Degradation for GLM 5.3 Flash",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M862A6JWHCC3HK71CWGJZ3SY"
- },
- {
-  "body": "The scheduled maintenance has been completed.",
-  "components": [
-   "Model Management API",
-   "Web Application"
-  ],
-  "duration": "3h 28m",
-  "headline": "🔧 Maintenance done at Baseten",
-  "id": "baseten:415r1wg9pv7j:resolved:completed:maintenance:2026-11-24T02:49:52.431000+00:00",
-  "impact": "maintenance",
-  "incident_id": "415r1wg9pv7j",
-  "kind": "maintenance",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-24T03:00:44.186634+00:00",
-  "started_at": "2026-11-23T23:21:41.362000+00:00",
-  "status": "completed",
-  "title": "DB Upgrade. Inference will not be affected",
-  "transition": "resolved",
-  "url": "https://stspg.io/449gqs1wzjdw"
  }
 ]
