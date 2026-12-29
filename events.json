@@ -1,5 +1,27 @@
 [
  {
+  "body": "Status: Identified 已定位原因，正在实施修复。 The cause has been identified and a fix is being implemented. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 对话服务(Chatservice)",
+  "components": [
+   "DeepSeek V4 Pro API服务(API Service)",
+   "DeepSeek V4.1 Flash API服务(API Service)",
+   "对话服务(Chatservice)"
+  ],
+  "duration": "",
+  "headline": "🔍 DeepSeek knows what it did",
+  "id": "deepseek:urn:flashduty:change:7449690973320:opened:identified:minor:2026-12-29T08:45:28.579169+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7449690973320",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-29T08:45:28.579169+00:00",
+  "started_at": "2026-12-29T08:41:36+00:00",
+  "status": "identified",
+  "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7449690973320"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 搜索服务(Search Service)",
   "components": [
    "DeepSeek V4 Pro API服务(API Service)",
@@ -7624,24 +7646,6 @@
   "status": "monitoring",
   "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
   "transition": "progress",
-  "url": "https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP"
- },
- {
-  "body": "We’ve identified the issue causing intermittent errors in GPT-6 conversations on paid ChatGPT plans. We are working on implementing a mitigation.",
-  "components": [],
-  "duration": "",
-  "headline": "🔍 OpenAI has found the culprit",
-  "id": "openai:01M84HKHX73RF7HTVZQ2A9GFXP:opened:identified:minor:2026-11-23T15:58:23+00:00",
-  "impact": "minor",
-  "incident_id": "01M84HKHX73RF7HTVZQ2A9GFXP",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-23T16:00:43.103194+00:00",
-  "started_at": "2026-11-23T15:50:14+00:00",
-  "status": "identified",
-  "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
-  "transition": "opened",
   "url": "https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP"
  }
 ]
