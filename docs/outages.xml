@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 ElevenLabs is a bit under the weather]]></title>
+<link>https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ</link>
+<guid isPermaLink='false'>elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:opened:investigating:minor:2026-12-29T11:19:31+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 11:30:29 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>EU - ElevenAgents - Increased latency for code tools</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 29 Dec 2026 11:15:51 +0000</p><p>We have identified an issue causing increased latency for code tools in ElevenAgents in our EU residency region. Since approximately 08:15 UTC, code tool executions may take significantly longer than usual to start, and some may fail to complete. Agent conversations that use code tools may experience delays as a result. Our team is working on a fix. We will share another update as soon as we have more information.</p><p><a href="https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 DeepSeek has stopped wobbling]]></title>
 <link>https://status.deepseek.com/incidents/7449690973320</link>
 <guid isPermaLink='false'>deepseek:urn:flashduty:change:7449690973320:resolved:resolved:minor:2026-12-29T09:15:31.278160+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Intermittent errors starting and resuming Codex Cloud tasks</strong></p><p>Impact: unclassified · Status: resolved · Duration: 2d 22h · Opened: Fri, 04 Dec 2026 19:10:39 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI sorted itself out after 14h 34m]]></title>
-<link>https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6</link>
-<guid isPermaLink='false'>openai:01M9771AXPCZWVY3RR7NRE11N6:resolved:resolved:minor:2026-12-07T17:33:53+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 17:45:25 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with ChatGPT conversations</strong></p><p>Impact: minor · Status: resolved · Duration: 14h 34m · Opened: Mon, 07 Dec 2026 02:58:56 +0000</p><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.</p><p><a href="https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

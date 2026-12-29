@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified an issue causing increased latency for code tools in ElevenAgents in our EU residency region. Since approximately 08:15 UTC, code tool executions may take significantly longer than usual to start, and some may fail to complete. Agent conversations that use code tools may experience delays as a result. Our team is working on a fix. We will share another update as soon as we have more information.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 ElevenLabs is a bit under the weather",
+  "id": "elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:opened:investigating:minor:2026-12-29T11:19:31+00:00",
+  "impact": "minor",
+  "incident_id": "01MB0R70TV121C6ZWGSNP70MGJ",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-29T11:30:29.008141+00:00",
+  "started_at": "2026-12-29T11:15:51+00:00",
+  "status": "investigating",
+  "title": "EU - ElevenAgents - Increased latency for code tools",
+  "transition": "opened",
+  "url": "https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ"
+ },
+ {
   "body": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service), DeepSeek V4.1 Flash API服务(API Service), 对话服务(Chatservice)",
   "components": [
    "DeepSeek V4 Pro API服务(API Service)",
@@ -7633,23 +7651,5 @@
   "title": "DB Upgrade. Inference will not be affected",
   "transition": "opened",
   "url": "https://stspg.io/449gqs1wzjdw"
- },
- {
-  "body": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-  "components": [],
-  "duration": "48 min",
-  "headline": "🟢 OpenAI sorted itself out after 48 min",
-  "id": "openai:01M84HKHX73RF7HTVZQ2A9GFXP:resolved:resolved:minor:2026-11-23T16:38:46+00:00",
-  "impact": "minor",
-  "incident_id": "01M84HKHX73RF7HTVZQ2A9GFXP",
-  "kind": "incident",
-  "provider_key": "openai",
-  "provider_name": "OpenAI",
-  "published_at": "2026-11-23T16:45:51.363004+00:00",
-  "started_at": "2026-11-23T15:50:14+00:00",
-  "status": "resolved",
-  "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
-  "transition": "resolved",
-  "url": "https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP"
  }
 ]
