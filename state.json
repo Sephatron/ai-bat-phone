@@ -1,14 +1,18 @@
 {
- "heartbeat": "2026-12-29T17:00:00+00:00",
+ "heartbeat": "2026-12-29T18:00:00+00:00",
  "providers": {
   "ai21": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-29T18:00:00+00:00",
+   "last_error": "https://status.ai21.com/api/v2/incidents.json: The read operation timed out"
   },
   "anthropic": {
    "consecutive_failures": 0
   },
   "baseten": {
-   "consecutive_failures": 0
+   "consecutive_failures": 1,
+   "failing_since": "2026-12-29T18:00:00+00:00",
+   "last_error": "https://status.baseten.co/api/v2/incidents.json: The read operation timed out"
   },
   "cerebras": {
    "consecutive_failures": 0
@@ -7975,6 +7979,12 @@
    "last_seen_at": "2026-12-29T00:00:00+00:00",
    "status": "resolved",
    "updated_at": "2026-07-10T17:44:16.935000+00:00"
+  },
+  "vercel:h6hy3ccgzzr8": {
+   "impact": "none",
+   "last_seen_at": "2026-12-29T00:00:00+00:00",
+   "status": "resolved",
+   "updated_at": "2026-12-29T17:49:44.262000+00:00"
   },
   "vercel:j0ll7yc1jscj": {
    "impact": "minor",
