@@ -1,5 +1,45 @@
 [
  {
+  "body": "After further monitoring, we can confirm that the issue affecting code tools in ElevenAgents in our EU residency region has been resolved. Code tool execution times have returned to normal.",
+  "components": [],
+  "duration": "37 min",
+  "headline": "🟢 ElevenLabs sorted itself out after 37 min",
+  "id": "elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:resolved:resolved:minor:2026-12-29T11:53:38+00:00",
+  "impact": "minor",
+  "incident_id": "01MB0R70TV121C6ZWGSNP70MGJ",
+  "kind": "incident",
+  "provider_key": "elevenlabs",
+  "provider_name": "ElevenLabs",
+  "published_at": "2026-12-29T12:00:35.727432+00:00",
+  "started_at": "2026-12-29T11:15:51+00:00",
+  "status": "resolved",
+  "title": "EU - ElevenAgents - Increased latency for code tools",
+  "transition": "resolved",
+  "url": "https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ"
+ },
+ {
+  "body": "Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: DeepSeek V4.1 Flash API服务(API Service), 对话服务(Chatservice), DeepSeek V4 Pro API服务(API Service)",
+  "components": [
+   "DeepSeek V4.1 Flash API服务(API Service)",
+   "对话服务(Chatservice)",
+   "DeepSeek V4 Pro API服务(API Service)"
+  ],
+  "duration": "",
+  "headline": "🟠 DeepSeek is having a wobble",
+  "id": "deepseek:urn:flashduty:change:7450284270117:opened:investigating:minor:2026-12-29T12:00:35.727432+00:00",
+  "impact": "minor",
+  "incident_id": "urn:flashduty:change:7450284270117",
+  "kind": "incident",
+  "provider_key": "deepseek",
+  "provider_name": "DeepSeek",
+  "published_at": "2026-12-29T12:00:35.727432+00:00",
+  "started_at": "2026-12-29T11:54:44+00:00",
+  "status": "investigating",
+  "title": "DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）",
+  "transition": "opened",
+  "url": "https://status.deepseek.com/incidents/7450284270117"
+ },
+ {
   "body": "We have rolled out a fix for the increased latency affecting code tools in ElevenAgents in our EU residency region, and execution times are improving. We are monitoring closely to confirm full recovery.",
   "components": [],
   "duration": "",
@@ -7607,46 +7647,5 @@
   "title": "DB Upgrade. Inference will not be affected",
   "transition": "resolved",
   "url": "https://stspg.io/449gqs1wzjdw"
- },
- {
-  "body": "Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-  "components": [
-   "Model Management API",
-   "Web Application"
-  ],
-  "duration": "",
-  "headline": "🔧 Maintenance underway at Baseten",
-  "id": "baseten:415r1wg9pv7j:progress:in_progress:maintenance:2026-11-24T02:30:16.004000+00:00",
-  "impact": "maintenance",
-  "incident_id": "415r1wg9pv7j",
-  "kind": "maintenance",
-  "provider_key": "baseten",
-  "provider_name": "Baseten",
-  "published_at": "2026-11-24T02:30:43.918526+00:00",
-  "started_at": "2026-11-23T23:21:41.362000+00:00",
-  "status": "in_progress",
-  "title": "DB Upgrade. Inference will not be affected",
-  "transition": "progress",
-  "url": "https://stspg.io/449gqs1wzjdw"
- },
- {
-  "body": "We are investigating an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint for users signed in to Microsoft Office with a personal Microsoft account. Work and school accounts do not appear affected and core Claude functionality is unaffected. We will provide an update as soon as possible.",
-  "components": [
-   "claude.ai"
-  ],
-  "duration": "",
-  "headline": "🟠 Claude is having a wobble",
-  "id": "anthropic:3vbyqgnswwxq:opened:investigating:minor:2026-11-24T00:10:40.113000+00:00",
-  "impact": "minor",
-  "incident_id": "3vbyqgnswwxq",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-24T00:15:45.338386+00:00",
-  "started_at": "2026-11-24T00:10:40.012000+00:00",
-  "status": "investigating",
-  "title": "Claude for Microsoft 365 add-in missing for some users",
-  "transition": "opened",
-  "url": "https://stspg.io/ffdq2qfv8frk"
  }
 ]

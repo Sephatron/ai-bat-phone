@@ -6,9 +6,25 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Outages and scheduled maintenance across the major AI providers.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 29 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🟢 ElevenLabs sorted itself out after 37 min]]></title>
+<link>https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ</link>
+<guid isPermaLink='false'>elevenlabs:01MB0R70TV121C6ZWGSNP70MGJ:resolved:resolved:minor:2026-12-29T11:53:38+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:35 +0000</pubDate>
+<category>ElevenLabs</category>
+<description><![CDATA[<p><strong>EU - ElevenAgents - Increased latency for code tools</strong></p><p>Impact: minor · Status: resolved · Duration: 37 min · Opened: Tue, 29 Dec 2026 11:15:51 +0000</p><p>After further monitoring, we can confirm that the issue affecting code tools in ElevenAgents in our EU residency region has been resolved. Code tool execution times have returned to normal.</p><p><a href="https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ">ElevenLabs status page</a></p>]]></description>
+</item>
+<item>
+<title><![CDATA[🟠 DeepSeek is having a wobble]]></title>
+<link>https://status.deepseek.com/incidents/7450284270117</link>
+<guid isPermaLink='false'>deepseek:urn:flashduty:change:7450284270117:opened:investigating:minor:2026-12-29T12:00:35.727432+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:35 +0000</pubDate>
+<category>DeepSeek</category>
+<description><![CDATA[<p><strong>DeepSeek 网页/API 性能下降（DeepSeek Web/API Degraded Performance）</strong></p><p>Impact: minor · Status: investigating · Affects: DeepSeek V4.1 Flash API服务(API Service), 对话服务(Chatservice), DeepSeek V4 Pro API服务(API Service) · Opened: Tue, 29 Dec 2026 11:54:44 +0000</p><p>Status: Investigating 正在排查问题，以定位原因。 The issue is being investigated to identify the cause. Affected components: DeepSeek V4.1 Flash API服务(API Service), 对话服务(Chatservice), DeepSeek V4 Pro API服务(API Service)</p><p><a href="https://status.deepseek.com/incidents/7450284270117">DeepSeek status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[👀 ElevenLabs is on the mend. Don't get comfortable yet.]]></title>
 <link>https://status.elevenlabs.io/incidents/01MB0R70TV121C6ZWGSNP70MGJ</link>
@@ -1592,22 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 20:00:32 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Gmail connector errors in Grok Bot</strong></p><p>Impact: unclassified · Status: resolved · Affects: Grok Bot · Duration: 4h 59m · Opened: Mon, 07 Dec 2026 14:47:43 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
-<link>https://stspg.io/cnznxb68y8n8</link>
-<guid isPermaLink='false'>github:53t083fsgv4t:progress:monitoring:critical:2026-12-07T19:58:12.346000+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 20:00:32 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with GitHub Actions</strong></p><p>Impact: critical · Status: monitoring · Affects: Actions, Pages · Opened: Mon, 07 Dec 2026 19:29:21 +0000</p><p>The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident.</p><p><a href="https://stspg.io/cnznxb68y8n8">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔴 GitHub has downed tools — and so, probably, have you]]></title>
-<link>https://stspg.io/cnznxb68y8n8</link>
-<guid isPermaLink='false'>github:53t083fsgv4t:opened:investigating:critical:2026-12-07T19:33:27.824000+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 19:34:41 +0000</pubDate>
-<category>GitHub</category>
-<description><![CDATA[<p><strong>Disruption with GitHub Actions</strong></p><p>Impact: critical · Status: investigating · Affects: Actions, Pages · Opened: Mon, 07 Dec 2026 19:29:21 +0000</p><p>Pages is experiencing degraded performance. We are continuing to investigate.</p><p><a href="https://stspg.io/cnznxb68y8n8">GitHub status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
