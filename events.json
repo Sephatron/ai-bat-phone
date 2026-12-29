@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "1h 04m",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MAZN8ZSK3RFMF3S07SQQP738:resolved:resolved:minor:2026-12-29T02:09:19+00:00",
+  "impact": "minor",
+  "incident_id": "01MAZN8ZSK3RFMF3S07SQQP738",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-29T02:15:31.226053+00:00",
+  "started_at": "2026-12-29T01:05:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738"
+ },
+ {
   "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7617,28 +7635,5 @@
   "title": "Service Degradation for Kimi K3",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M84CPGD66CWC38Y760PYE76H"
- },
- {
-  "body": "The issue affecting Claude services has been resolved. Impact occurred from 01:39 PT / 09:39 UTC to 01:56 PT / 09:56 UTC.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "1h 18m",
-  "headline": "🟢 All clear from Claude after 1h 18m",
-  "id": "anthropic:yzs0s90d8fm8:resolved:resolved:major:2026-11-23T11:07:41.080000+00:00",
-  "impact": "major",
-  "incident_id": "yzs0s90d8fm8",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-23T11:11:40.937843+00:00",
-  "started_at": "2026-11-23T09:49:22.296000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for multiple models",
-  "transition": "resolved",
-  "url": "https://stspg.io/q2ptbwdjx31m"
  }
 ]

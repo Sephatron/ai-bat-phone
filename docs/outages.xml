@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
+<link>https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738</link>
+<guid isPermaLink='false'>fireworks:01MAZN8ZSK3RFMF3S07SQQP738:resolved:resolved:minor:2026-12-29T02:09:19+00:00</guid>
+<pubDate>Tue, 29 Dec 2026 02:15:31 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for GLM-5.4</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 04m · Opened: Tue, 29 Dec 2026 01:05:15 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Fireworks AI]]></title>
 <link>https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738</link>
 <guid isPermaLink='false'>fireworks:01MAZN8ZSK3RFMF3S07SQQP738:opened:investigating:minor:2026-12-29T01:05:15+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Mon, 07 Dec 2026 15:00:35 +0000</pubDate>
 <category>Cursor</category>
 <description><![CDATA[<p><strong>Gmail connector errors in Grok Bot</strong></p><p>Impact: unclassified · Status: investigating · Affects: Grok Bot · Opened: Mon, 07 Dec 2026 14:47:43 +0000</p><p>We are investigating an issue causing the Gmail connector in Grok Bot to fail for some users. Affected users may see errors when using Gmail through Grok Bot. Other Grok Bot features remain available. Our team is actively working on a fix.</p><p><a href="https://status.x.ai/history?incident=grok-bot%2Fps_af5fc9e39d093d61">Cursor status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Cursor is fine again]]></title>
-<link>https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee</link>
-<guid isPermaLink='false'>cursor:ps_b8d31b3ae0d081ee:resolved:resolved:minor:2026-12-07T08:38:18+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 08:45:27 +0000</pubDate>
-<category>Cursor</category>
-<description><![CDATA[<p><strong>Degraded performance affecting Grok models</strong></p><p>Impact: minor · Status: resolved · Affects: Grok Build: Automations, Grok Build: Cloud Agents, Grok Build: Terminal UI, IDE · Duration: 31 min · Opened: Mon, 07 Dec 2026 08:06:56 +0000</p><p>This incident has been resolved. Grok models are operating normally.</p><p><a href="https://status.x.ai/history?incident=automations%2Fps_b8d31b3ae0d081ee">Cursor status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
