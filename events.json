@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for GLM-5.4. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Fireworks AI",
+  "id": "fireworks:01MAZN8ZSK3RFMF3S07SQQP738:opened:investigating:minor:2026-12-29T01:05:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MAZN8ZSK3RFMF3S07SQQP738",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-29T01:15:31.026955+00:00",
+  "started_at": "2026-12-29T01:05:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for GLM-5.4",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MAZN8ZSK3RFMF3S07SQQP738"
+ },
+ {
   "body": "We've resolved the incident and the affected service is now operational.",
   "components": [],
   "duration": "30 min",
@@ -7621,29 +7639,6 @@
   "status": "resolved",
   "title": "Elevated errors for multiple models",
   "transition": "resolved",
-  "url": "https://stspg.io/q2ptbwdjx31m"
- },
- {
-  "body": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "",
-  "headline": "👀 Claude has applied a fix and is holding its breath",
-  "id": "anthropic:yzs0s90d8fm8:progress:monitoring:major:2026-11-23T10:07:23.487000+00:00",
-  "impact": "major",
-  "incident_id": "yzs0s90d8fm8",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-23T10:15:42.455967+00:00",
-  "started_at": "2026-11-23T09:49:22.296000+00:00",
-  "status": "monitoring",
-  "title": "Elevated errors for multiple models",
-  "transition": "progress",
   "url": "https://stspg.io/q2ptbwdjx31m"
  }
 ]
