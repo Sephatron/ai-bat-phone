@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 GitHub is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/hzv1n1cjyqfg</link>
+<guid isPermaLink='false'>github:2cybvqg9d47d:progress:monitoring:minor:2026-12-30T16:09:41.396000+00:00</guid>
+<pubDate>Wed, 30 Dec 2026 16:15:36 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Delays in Actions runner group updates</strong></p><p>Impact: minor · Status: monitoring · Affects: Actions · Opened: Wed, 30 Dec 2026 12:13:09 +0000</p><p>Backfill of runner group setting updates are complete.</p><p><a href="https://stspg.io/hzv1n1cjyqfg">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub has a limp, not a break]]></title>
 <link>https://stspg.io/hzv1n1cjyqfg</link>
 <guid isPermaLink='false'>github:2cybvqg9d47d:opened:investigating:minor:2026-12-30T12:13:20.538000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 08 Dec 2026 08:30:32 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Qwen 3.8 Max</strong></p><p>Impact: minor · Status: resolved · Duration: 10 min · Opened: Tue, 08 Dec 2026 08:10:26 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M9AB8DKS3SESQ3CQWDNSDXJQ">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI has a limp, not a break]]></title>
-<link>https://status.fireworks.ai/incidents/01M9AB8DKS3SESQ3CQWDNSDXJQ</link>
-<guid isPermaLink='false'>fireworks:01M9AB8DKS3SESQ3CQWDNSDXJQ:opened:investigating:minor:2026-12-08T08:10:26+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 08:15:27 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Qwen 3.8 Max</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 08 Dec 2026 08:10:26 +0000</p><p>We are seeing impacted performance for Qwen 3.8 Max. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M9AB8DKS3SESQ3CQWDNSDXJQ">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

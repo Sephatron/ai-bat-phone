@@ -1,5 +1,25 @@
 [
  {
+  "body": "Backfill of runner group setting updates are complete.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "👀 GitHub is on the mend. Don't get comfortable yet.",
+  "id": "github:2cybvqg9d47d:progress:monitoring:minor:2026-12-30T16:09:41.396000+00:00",
+  "impact": "minor",
+  "incident_id": "2cybvqg9d47d",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-30T16:15:36.334724+00:00",
+  "started_at": "2026-12-30T12:13:09.570000+00:00",
+  "status": "monitoring",
+  "title": "Delays in Actions runner group updates",
+  "transition": "progress",
+  "url": "https://stspg.io/hzv1n1cjyqfg"
+ },
+ {
   "body": "We are investigating reports of delays to Actions runner group updates.",
   "components": [
    "Actions"
@@ -7632,23 +7652,5 @@
   "title": "Service Degradation for Kimi K3.1 Pro US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "23 min",
-  "headline": "🟢 Fireworks AI sorted itself out after 23 min",
-  "id": "fireworks:01M8688M7HE0RJPSFMN7VA48QM:resolved:resolved:minor:2026-11-24T08:08:49+00:00",
-  "impact": "minor",
-  "incident_id": "01M8688M7HE0RJPSFMN7VA48QM",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T08:15:43.251849+00:00",
-  "started_at": "2026-11-24T07:45:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Fast",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M8688M7HE0RJPSFMN7VA48QM"
  }
 ]
