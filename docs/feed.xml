@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
+<link>https://stspg.io/8nth7qgx66br</link>
+<guid isPermaLink='false'>github:7tc25rmr251l:opened:investigating:minor:2026-12-30T20:10:16.584000+00:00</guid>
+<pubDate>Wed, 30 Dec 2026 20:15:31 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Run start delays for self-hosted and larger runners</strong></p><p>Impact: minor · Status: investigating · Affects: Actions · Opened: Wed, 30 Dec 2026 20:05:27 +0000</p><p>We are investigating reports of run start delays for self-hosted and larger runners for Actions. We have applied a mitigation and are investigating opportunities to accelerate recovery.</p><p><a href="https://stspg.io/8nth7qgx66br">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor lives. Pick your tools back up.]]></title>
 <link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
 <guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:resolved:resolved:major:2026-12-30T19:19:02+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 01:00:28 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Qwen 3.8 Max</strong></p><p>Impact: minor · Status: resolved · Duration: 15h 41m · Opened: Tue, 08 Dec 2026 09:04:26 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
-<link>https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ</link>
-<guid isPermaLink='false'>fireworks:01M9BVEBKHP77Y0F9QV0NG65SQ:resolved:resolved:minor:2026-12-08T22:17:28+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 22:30:27 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Kimi K3.1 Pro</strong></p><p>Impact: minor · Status: resolved · Duration: 4 min · Opened: Tue, 08 Dec 2026 22:12:32 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

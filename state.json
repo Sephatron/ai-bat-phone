@@ -4604,6 +4604,12 @@
    "status": "resolved",
    "updated_at": "2026-08-12T15:00:05.157000+00:00"
   },
+  "github:7tc25rmr251l": {
+   "impact": "minor",
+   "last_seen_at": "2026-12-30T00:00:00+00:00",
+   "status": "investigating",
+   "updated_at": "2026-12-30T20:10:16.584000+00:00"
+  },
   "github:891rm8181xdf": {
    "impact": "minor",
    "last_seen_at": "2026-12-30T00:00:00+00:00",

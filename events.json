@@ -1,5 +1,25 @@
 [
  {
+  "body": "We are investigating reports of run start delays for self-hosted and larger runners for Actions. We have applied a mitigation and are investigating opportunities to accelerate recovery.",
+  "components": [
+   "Actions"
+  ],
+  "duration": "",
+  "headline": "🟠 GitHub is sulking, mildly",
+  "id": "github:7tc25rmr251l:opened:investigating:minor:2026-12-30T20:10:16.584000+00:00",
+  "impact": "minor",
+  "incident_id": "7tc25rmr251l",
+  "kind": "incident",
+  "provider_key": "github",
+  "provider_name": "GitHub",
+  "published_at": "2026-12-30T20:15:31.566550+00:00",
+  "started_at": "2026-12-30T20:05:27.803000+00:00",
+  "status": "investigating",
+  "title": "Run start delays for self-hosted and larger runners",
+  "transition": "opened",
+  "url": "https://stspg.io/8nth7qgx66br"
+ },
+ {
   "body": "This incident has been resolved.",
   "components": [
    "IDE"
@@ -7638,25 +7658,5 @@
   "title": "Website - General UI Slowness",
   "transition": "resolved",
   "url": "https://status.elevenlabs.io/incidents/01M86T9GHAXWG60J4FHKVMVHWJ"
- },
- {
-  "body": "We are experiencing degraded availability for the MAI Code 2 model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting ‘Copilot Fusion’ to continue using Copilot.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "",
-  "headline": "🟠 GitHub has a limp, not a break",
-  "id": "github:d56dzxzzlw0b:opened:investigating:minor:2026-11-24T13:44:27.132000+00:00",
-  "impact": "minor",
-  "incident_id": "d56dzxzzlw0b",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-24T13:45:43.228849+00:00",
-  "started_at": "2026-11-24T13:44:07.205000+00:00",
-  "status": "investigating",
-  "title": "Degraded Availability for MAI Code 2 in Copilot",
-  "transition": "opened",
-  "url": "https://stspg.io/d5wbprv122kh"
  }
 ]
