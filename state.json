@@ -1937,8 +1937,8 @@
   "cursor:ps_200b237c69c32d0c": {
    "impact": "major",
    "last_seen_at": "2026-12-30T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-30T17:53:21+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-30T19:19:02+00:00"
   },
   "cursor:ps_28040341f6ffcd7c": {
    "impact": "critical",

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor lives. Pick your tools back up.]]></title>
+<link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
+<guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:resolved:resolved:major:2026-12-30T19:19:02+00:00</guid>
+<pubDate>Wed, 30 Dec 2026 19:30:31 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated errors for Voice and Grok Build</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 1h 25m · Opened: Wed, 30 Dec 2026 17:53:21 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Cursor is having a proper one. This is not your code.]]></title>
 <link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
 <guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:opened:investigating:major:2026-12-30T17:53:21+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Tue, 08 Dec 2026 22:30:27 +0000</pubDate>
 <category>Fireworks AI</category>
 <description><![CDATA[<p><strong>Service Degradation for Kimi K3.1 Pro</strong></p><p>Impact: minor · Status: resolved · Duration: 4 min · Opened: Tue, 08 Dec 2026 22:12:32 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ">Fireworks AI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟠 Fireworks AI is sulking, mildly]]></title>
-<link>https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ</link>
-<guid isPermaLink='false'>fireworks:01M9BVEBKHP77Y0F9QV0NG65SQ:opened:investigating:minor:2026-12-08T22:12:32+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 22:15:37 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Kimi K3.1 Pro</strong></p><p>Impact: minor · Status: investigating · Opened: Tue, 08 Dec 2026 22:12:32 +0000</p><p>We are seeing impacted performance for Kimi K3.1 Pro. We are actively investigating.</p><p><a href="https://status.fireworks.ai/incidents/01M9BVEBKHP77Y0F9QV0NG65SQ">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor lives. Pick your tools back up.]]></title>
+<link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
+<guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:resolved:resolved:major:2026-12-30T19:19:02+00:00</guid>
+<pubDate>Wed, 30 Dec 2026 19:30:31 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated errors for Voice and Grok Build</strong></p><p>Impact: major · Status: resolved · Affects: IDE · Duration: 1h 25m · Opened: Wed, 30 Dec 2026 17:53:21 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🔴 Cursor is having a proper one. This is not your code.]]></title>
 <link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
 <guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:opened:investigating:major:2026-12-30T17:53:21+00:00</guid>

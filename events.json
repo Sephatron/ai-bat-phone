@@ -1,5 +1,25 @@
 [
  {
+  "body": "This incident has been resolved.",
+  "components": [
+   "IDE"
+  ],
+  "duration": "1h 25m",
+  "headline": "🟢 Cursor lives. Pick your tools back up.",
+  "id": "cursor:ps_200b237c69c32d0c:resolved:resolved:major:2026-12-30T19:19:02+00:00",
+  "impact": "major",
+  "incident_id": "ps_200b237c69c32d0c",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-30T19:30:31.104190+00:00",
+  "started_at": "2026-12-30T17:53:21+00:00",
+  "status": "resolved",
+  "title": "Elevated errors for Voice and Grok Build",
+  "transition": "resolved",
+  "url": "https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c"
+ },
+ {
   "body": "We're investigating an issue affecting Cursor Tab and Grok Build Voice and Dictation.",
   "components": [
    "IDE"
@@ -7638,23 +7658,5 @@
   "title": "Degraded Availability for MAI Code 2 in Copilot",
   "transition": "opened",
   "url": "https://stspg.io/d5wbprv122kh"
- },
- {
-  "body": "We are currently investigating a possible slowness affecting some website pages in our UI. This does not affect any requests made via the API.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 ElevenLabs is having a wobble",
-  "id": "elevenlabs:01M86T9GHAXWG60J4FHKVMVHWJ:opened:investigating:minor:2026-11-24T13:00:31+00:00",
-  "impact": "minor",
-  "incident_id": "01M86T9GHAXWG60J4FHKVMVHWJ",
-  "kind": "incident",
-  "provider_key": "elevenlabs",
-  "provider_name": "ElevenLabs",
-  "published_at": "2026-11-24T13:00:50.168786+00:00",
-  "started_at": "2026-11-24T13:00:31+00:00",
-  "status": "investigating",
-  "title": "Website - General UI Slowness",
-  "transition": "opened",
-  "url": "https://status.elevenlabs.io/incidents/01M86T9GHAXWG60J4FHKVMVHWJ"
  }
 ]
