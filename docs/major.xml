@@ -6,9 +6,17 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
+<item>
+<title><![CDATA[🔴 Cursor is having a proper one. This is not your code.]]></title>
+<link>https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c</link>
+<guid isPermaLink='false'>cursor:ps_200b237c69c32d0c:opened:investigating:major:2026-12-30T17:53:21+00:00</guid>
+<pubDate>Wed, 30 Dec 2026 18:00:33 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Elevated errors for Voice and Grok Build</strong></p><p>Impact: major · Status: investigating · Affects: IDE · Opened: Wed, 30 Dec 2026 17:53:21 +0000</p><p>We're investigating an issue affecting Cursor Tab and Grok Build Voice and Dictation.</p><p><a href="https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c">Cursor status page</a></p>]]></description>
+</item>
 <item>
 <title><![CDATA[🟢 Cursor is back. Grass sufficiently touched.]]></title>
 <link>https://status.x.ai/history?incident=automations%2Fps_c494e673ba959963</link>

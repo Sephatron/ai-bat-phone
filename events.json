@@ -1,5 +1,25 @@
 [
  {
+  "body": "We're investigating an issue affecting Cursor Tab and Grok Build Voice and Dictation.",
+  "components": [
+   "IDE"
+  ],
+  "duration": "",
+  "headline": "🔴 Cursor is having a proper one. This is not your code.",
+  "id": "cursor:ps_200b237c69c32d0c:opened:investigating:major:2026-12-30T17:53:21+00:00",
+  "impact": "major",
+  "incident_id": "ps_200b237c69c32d0c",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-30T18:00:33.979019+00:00",
+  "started_at": "2026-12-30T17:53:21+00:00",
+  "status": "investigating",
+  "title": "Elevated errors for Voice and Grok Build",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=api-voice%2Fps_200b237c69c32d0c"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Actions"
@@ -7636,23 +7656,5 @@
   "title": "Website - General UI Slowness",
   "transition": "opened",
   "url": "https://status.elevenlabs.io/incidents/01M86T9GHAXWG60J4FHKVMVHWJ"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "1h 39m",
-  "headline": "🟢 Fireworks AI is fine again",
-  "id": "fireworks:01M86ESC8TBFTFVQ9KPAWC0SM9:resolved:resolved:minor:2026-11-24T11:19:04+00:00",
-  "impact": "minor",
-  "incident_id": "01M86ESC8TBFTFVQ9KPAWC0SM9",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T11:30:50.696402+00:00",
-  "started_at": "2026-11-24T09:39:28+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3.1 Pro US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
  }
 ]
