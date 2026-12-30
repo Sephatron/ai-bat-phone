@@ -4319,8 +4319,8 @@
   "fireworks:01MB2G175F9TGRE672H0GWBBCH": {
    "impact": "minor",
    "last_seen_at": "2026-12-30T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2026-12-30T03:31:21+00:00"
+   "status": "resolved",
+   "updated_at": "2026-12-30T05:41:35+00:00"
   },
   "fireworks:01MB2KSWBWK6HHM1F19BYTRD7P": {
    "impact": "minor",

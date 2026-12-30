@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "2h 10m",
+  "headline": "🟢 Fireworks AI is fine again",
+  "id": "fireworks:01MB2G175F9TGRE672H0GWBBCH:resolved:resolved:minor:2026-12-30T05:41:35+00:00",
+  "impact": "minor",
+  "incident_id": "01MB2G175F9TGRE672H0GWBBCH",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2026-12-30T05:45:28.736309+00:00",
+  "started_at": "2026-12-30T03:31:21+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Deepseek V4.1 Flash",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MB2G175F9TGRE672H0GWBBCH"
+ },
+ {
   "body": "We are seeing impacted performance for Deepseek V4.1 Flash. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7630,23 +7648,5 @@
   "title": "Service Degradation for GLM 5.3 Fast",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M8688M7HE0RJPSFMN7VA48QM"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "39 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M862A6JWHCC3HK71CWGJZ3SY:resolved:resolved:minor:2026-11-24T06:40:45+00:00",
-  "impact": "minor",
-  "incident_id": "01M862A6JWHCC3HK71CWGJZ3SY",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T06:45:43.578572+00:00",
-  "started_at": "2026-11-24T06:01:27+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for GLM 5.3 Flash",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M862A6JWHCC3HK71CWGJZ3SY"
  }
 ]
