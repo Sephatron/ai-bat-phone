@@ -1,5 +1,25 @@
 [
  {
+  "body": "We're investigating an issue affecting grok.com, x.com, and the Grok Build CLI",
+  "components": [
+   "Grok Build: Terminal UI"
+  ],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Cursor",
+  "id": "cursor:ps_1766138a27a90285:opened:investigating:minor:2026-12-31T15:54:14+00:00",
+  "impact": "minor",
+  "incident_id": "ps_1766138a27a90285",
+  "kind": "incident",
+  "provider_key": "cursor",
+  "provider_name": "Cursor",
+  "published_at": "2026-12-31T16:00:38.537095+00:00",
+  "started_at": "2026-12-31T15:54:14+00:00",
+  "status": "investigating",
+  "title": "Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
+  "transition": "opened",
+  "url": "https://status.x.ai/history?incident=cursor-cli%2Fps_1766138a27a90285"
+ },
+ {
   "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
   "components": [
    "Actions"
@@ -7640,25 +7660,5 @@
   "title": "Claude for Microsoft 365 add-in missing for some users",
   "transition": "escalated",
   "url": "https://stspg.io/ffdq2qfv8frk"
- },
- {
-  "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
-  "components": [
-   "Copilot AI Model Providers"
-  ],
-  "duration": "29 min",
-  "headline": "🟢 GitHub is fine again",
-  "id": "github:d56dzxzzlw0b:resolved:resolved:minor:2026-11-24T14:14:05.762000+00:00",
-  "impact": "minor",
-  "incident_id": "d56dzxzzlw0b",
-  "kind": "incident",
-  "provider_key": "github",
-  "provider_name": "GitHub",
-  "published_at": "2026-11-24T14:15:44.388027+00:00",
-  "started_at": "2026-11-24T13:44:07.205000+00:00",
-  "status": "resolved",
-  "title": "Degraded Availability for MAI Code 2 in Copilot",
-  "transition": "resolved",
-  "url": "https://stspg.io/d5wbprv122kh"
  }
 ]
