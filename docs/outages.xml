@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[👀 Claude is on the mend. Don't get comfortable yet.]]></title>
+<link>https://stspg.io/zl2sv0ql20c3</link>
+<guid isPermaLink='false'>anthropic:69zc2j27fhhf:opened:monitoring:minor:2026-12-31T17:31:41.781000+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 17:45:26 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some purchases in the Claude iOS app failed or were delayed</strong></p><p>Impact: minor · Status: monitoring · Affects: claude.ai · Opened: Thu, 31 Dec 2026 17:31:41 +0000</p><p>From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings &gt; Billing &gt; Restore purchases.</p><p><a href="https://stspg.io/zl2sv0ql20c3">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Cursor is back. Grass sufficiently touched.]]></title>
 <link>https://status.x.ai/history?incident=cursor-cli%2Fps_1766138a27a90285</link>
 <guid isPermaLink='false'>cursor:ps_1766138a27a90285:resolved:resolved:major:2026-12-31T16:35:19+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 01:45:25 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Outage on US-only GLM 5.4 in Model APIs</strong></p><p>Impact: major · Status: investigating · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:35:40 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/q9qn0w7zn1sk">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔺 It got worse: Baseten is now a major outage]]></title>
-<link>https://stspg.io/83d3c1k3g0wh</link>
-<guid isPermaLink='false'>baseten:nkqryrlvq098:escalated:monitoring:major:2026-12-09T01:37:22.803000+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 01:45:25 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: major · Status: monitoring · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

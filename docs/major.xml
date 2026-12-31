@@ -665,13 +665,5 @@
 <category>Claude</category>
 <description><![CDATA[<p><strong>Elevated errors for Claude Haiku 5.5</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Duration: 31 min · Opened: Tue, 24 Nov 2026 17:19:31 +0000</p><p>The issue affecting Claude services has been resolved. Impact occurred from 09:09 PT / 17:09 UTC to 09:27 PT / 17:27 UTC.</p><p><a href="https://stspg.io/n7769lzz1dvy">Claude status page</a></p>]]></description>
 </item>
-<item>
-<title><![CDATA[👀 Claude has applied a fix and is holding its breath]]></title>
-<link>https://stspg.io/n7769lzz1dvy</link>
-<guid isPermaLink='false'>anthropic:fbvlx4wx4zx5:opened:monitoring:major:2026-11-24T17:27:14.801000+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 17:30:43 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Haiku 5.5</strong></p><p>Impact: major · Status: monitoring · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Opened: Tue, 24 Nov 2026 17:19:31 +0000</p><p>A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.</p><p><a href="https://stspg.io/n7769lzz1dvy">Claude status page</a></p>]]></description>
-</item>
 </channel>
 </rss>
