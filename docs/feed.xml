@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Cursor is back. Grass sufficiently touched.]]></title>
+<link>https://status.x.ai/history?incident=cursor-cli%2Fps_1766138a27a90285</link>
+<guid isPermaLink='false'>cursor:ps_1766138a27a90285:resolved:resolved:major:2026-12-31T16:35:19+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 16:45:28 +0000</pubDate>
+<category>Cursor</category>
+<description><![CDATA[<p><strong>Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool</strong></p><p>Impact: major · Status: resolved · Affects: Grok Build: Terminal UI · Duration: 41 min · Opened: Thu, 31 Dec 2026 15:54:14 +0000</p><p>This incident has been resolved.</p><p><a href="https://status.x.ai/history?incident=cursor-cli%2Fps_1766138a27a90285">Cursor status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Cursor]]></title>
 <link>https://status.x.ai/history?incident=cursor-cli%2Fps_1766138a27a90285</link>
 <guid isPermaLink='false'>cursor:ps_1766138a27a90285:opened:investigating:minor:2026-12-31T15:54:14+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 01:45:25 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: major · Status: monitoring · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>A fix has been implemented and we are monitoring the results.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🔍 Claude knows what it did]]></title>
-<link>https://stspg.io/w8qh6bxhn3vr</link>
-<guid isPermaLink='false'>anthropic:9hy5kp9hjyd2:opened:identified:minor:2026-12-09T01:17:10.465000+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 01:30:26 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to make purchases in the Claude iOS app</strong></p><p>Impact: minor · Status: identified · Affects: claude.ai · Opened: Wed, 09 Dec 2026 01:17:10 +0000</p><p>We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.</p><p><a href="https://stspg.io/w8qh6bxhn3vr">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
