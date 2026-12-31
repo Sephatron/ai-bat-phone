@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 GitHub has stopped wobbling]]></title>
+<link>https://stspg.io/8nth7qgx66br</link>
+<guid isPermaLink='false'>github:7tc25rmr251l:resolved:resolved:minor:2026-12-31T00:19:06.360000+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 00:30:31 +0000</pubDate>
+<category>GitHub</category>
+<description><![CDATA[<p><strong>Run start delays for Actions runners</strong></p><p>Impact: minor · Status: resolved · Affects: Actions · Duration: 4h 13m · Opened: Wed, 30 Dec 2026 20:05:27 +0000</p><p>This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.</p><p><a href="https://stspg.io/8nth7qgx66br">GitHub status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 GitHub is sulking, mildly]]></title>
 <link>https://stspg.io/8nth7qgx66br</link>
 <guid isPermaLink='false'>github:7tc25rmr251l:opened:investigating:minor:2026-12-30T20:10:16.584000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 01:30:26 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: minor · Status: investigating · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>We are currently investigating this issue.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
-<link>https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7</link>
-<guid isPermaLink='false'>fireworks:01M9AEBA07QD18M2EJZM1Y7XC7:resolved:resolved:minor:2026-12-09T00:45:30+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 01:00:28 +0000</pubDate>
-<category>Fireworks AI</category>
-<description><![CDATA[<p><strong>Service Degradation for Qwen 3.8 Max</strong></p><p>Impact: minor · Status: resolved · Duration: 15h 41m · Opened: Tue, 08 Dec 2026 09:04:26 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7">Fireworks AI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
