@@ -4349,8 +4349,8 @@
   "fireworks:01MB7BJCVQMVMRERJPAJAMEWYD": {
    "impact": "none",
    "last_seen_at": "2027-01-01T00:00:00+00:00",
-   "status": "investigating",
-   "updated_at": "2027-01-01T00:57:18+00:00"
+   "status": "identified",
+   "updated_at": "2027-01-01T06:27:53+00:00"
   },
   "github:07jlls0lbzmr": {
    "impact": "critical",

@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/feed.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🔍 Fireworks AI has identified the problem. Fix pending.]]></title>
+<link>https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD</link>
+<guid isPermaLink='false'>fireworks:01MB7BJCVQMVMRERJPAJAMEWYD:progress:identified:none:2027-01-01T06:27:53+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 06:30:26 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation: New Deployments and Trainers</strong></p><p>Impact: unclassified · Status: identified · Opened: Fri, 01 Jan 2027 00:49:33 +0000</p><p>We have identified the issue and are working on a fix. New deployments, hot-load deployments, and trainers may remain unavailable in the meantime. Existing deployments and inference traffic are unaffected. We will share another update as soon as we have more information.</p><p><a href="https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟢 Claude is fine again]]></title>
 <link>https://stspg.io/zl2sv0ql20c3</link>
 <guid isPermaLink='false'>anthropic:69zc2j27fhhf:resolved:resolved:minor:2027-01-01T03:19:08.517000+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 02:45:27 +0000</pubDate>
 <category>Baseten</category>
 <description><![CDATA[<p><strong>Outage on US-only GLM 5.4 on Model APIs</strong></p><p>Impact: major · Status: identified · Affects: Model APIs · Opened: Wed, 09 Dec 2026 01:35:40 +0000</p><p>Kimi 3.1 has recovered, US-only GLM 5.4 is still down and we expect recovery in 20 mins</p><p><a href="https://stspg.io/q9qn0w7zn1sk">Baseten status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude is fine again]]></title>
-<link>https://stspg.io/w8qh6bxhn3vr</link>
-<guid isPermaLink='false'>anthropic:9hy5kp9hjyd2:resolved:resolved:minor:2026-12-09T02:12:08.747000+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 02:15:26 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Some users unable to make purchases in the Claude iOS app</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 54 min · Opened: Wed, 09 Dec 2026 01:17:10 +0000</p><p>The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 4:18pm to 5:57pm PT on December 8 (00:18 to 01:57 UTC on December 9).</p><p><a href="https://stspg.io/w8qh6bxhn3vr">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

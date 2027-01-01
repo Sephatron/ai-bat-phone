@@ -1,5 +1,23 @@
 [
  {
+  "body": "We have identified the issue and are working on a fix. New deployments, hot-load deployments, and trainers may remain unavailable in the meantime. Existing deployments and inference traffic are unaffected. We will share another update as soon as we have more information.",
+  "components": [],
+  "duration": "",
+  "headline": "🔍 Fireworks AI has identified the problem. Fix pending.",
+  "id": "fireworks:01MB7BJCVQMVMRERJPAJAMEWYD:progress:identified:none:2027-01-01T06:27:53+00:00",
+  "impact": "none",
+  "incident_id": "01MB7BJCVQMVMRERJPAJAMEWYD",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2027-01-01T06:30:26.963429+00:00",
+  "started_at": "2027-01-01T00:49:33+00:00",
+  "status": "identified",
+  "title": "Service Degradation: New Deployments and Trainers",
+  "transition": "progress",
+  "url": "https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD"
+ },
+ {
   "body": "The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 07:10 PT / 15:10 UTC on December 31 to 13:20 PT / 21:20 UTC on December 31. If you were charged and still don't see your plan, go to Settings > Billing > Restore purchases.",
   "components": [
    "claude.ai"
@@ -7636,23 +7654,5 @@
   "title": "User messages disappearing",
   "transition": "progress",
   "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
- },
- {
-  "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI is having a wobble",
-  "id": "fireworks:01M87JKKZWM5TTJ3ZG80ZJ62FR:opened:investigating:minor:2026-11-24T20:05:28+00:00",
-  "impact": "minor",
-  "incident_id": "01M87JKKZWM5TTJ3ZG80ZJ62FR",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T20:15:25.338692+00:00",
-  "started_at": "2026-11-24T20:05:28+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Kimi K3 US",
-  "transition": "opened",
-  "url": "https://status.fireworks.ai/incidents/01M87JKKZWM5TTJ3ZG80ZJ62FR"
  }
 ]
