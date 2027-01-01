@@ -1,5 +1,23 @@
 [
  {
+  "body": "Nothing to report. This item exists so that a feed which has gone quiet because the collector died looks different from one that is quiet because the models are behaving.",
+  "components": [],
+  "duration": "",
+  "headline": "📡 Still watching. Nothing to report.",
+  "id": "meta:all:alive:2027-01-01",
+  "impact": "none",
+  "incident_id": "monitor",
+  "kind": "meta",
+  "provider_key": "batphone",
+  "provider_name": "AI Bat Phone",
+  "published_at": "2027-01-01T15:30:25.522588+00:00",
+  "started_at": "2027-01-01T15:30:25.522588+00:00",
+  "status": "alive",
+  "title": "Still watching 21 provider status pages",
+  "transition": "alive",
+  "url": "https://sephatron.github.io/ai-bat-phone"
+ },
+ {
   "body": "We have identified the issue and are working on a fix. New deployments, hot-load deployments, and trainers may remain unavailable in the meantime. Existing deployments and inference traffic are unaffected. We will share another update as soon as we have more information.",
   "components": [],
   "duration": "",
@@ -7636,23 +7654,5 @@
   "title": "Service Degradation for Kimi K3 US",
   "transition": "resolved",
   "url": "https://status.fireworks.ai/incidents/01M87JKKZWM5TTJ3ZG80ZJ62FR"
- },
- {
-  "body": "[Monitoring] The fix is in place and we are monitoring. Impacted: Replit Agent",
-  "components": [],
-  "duration": "",
-  "headline": "👀 Replit has applied a fix and is holding its breath",
-  "id": "replit:e9ea6409-2777-4f6b-818e-76f76b0d222a:progress:monitoring:minor:2026-11-24T20:45:25.114424+00:00",
-  "impact": "minor",
-  "incident_id": "e9ea6409-2777-4f6b-818e-76f76b0d222a",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-24T20:45:25.114424+00:00",
-  "started_at": "2026-11-24T20:42:40+00:00",
-  "status": "monitoring",
-  "title": "User messages disappearing",
-  "transition": "progress",
-  "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
  }
 ]
