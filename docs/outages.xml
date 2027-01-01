@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Claude is fine again]]></title>
+<link>https://stspg.io/zl2sv0ql20c3</link>
+<guid isPermaLink='false'>anthropic:69zc2j27fhhf:resolved:resolved:minor:2027-01-01T03:19:08.517000+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 03:30:25 +0000</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><strong>Some purchases in the Claude iOS app failed or were delayed</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 9h 47m · Opened: Thu, 31 Dec 2026 17:31:41 +0000</p><p>The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 07:10 PT / 15:10 UTC on December 31 to 13:20 PT / 21:20 UTC on December 31. If you were charged and still don't see your plan, go to Settings &gt; Billing &gt; Restore purchases.</p><p><a href="https://stspg.io/zl2sv0ql20c3">Claude status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI is having a wobble]]></title>
 <link>https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD</link>
 <guid isPermaLink='false'>fireworks:01MB7BJCVQMVMRERJPAJAMEWYD:opened:investigating:none:2027-01-01T00:57:18+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Wed, 09 Dec 2026 02:15:26 +0000</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><strong>Some users unable to make purchases in the Claude iOS app</strong></p><p>Impact: minor · Status: resolved · Affects: claude.ai · Duration: 54 min · Opened: Wed, 09 Dec 2026 01:17:10 +0000</p><p>The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 4:18pm to 5:57pm PT on December 8 (00:18 to 01:57 UTC on December 9).</p><p><a href="https://stspg.io/w8qh6bxhn3vr">Claude status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten lives. Pick your tools back up.]]></title>
-<link>https://stspg.io/83d3c1k3g0wh</link>
-<guid isPermaLink='false'>baseten:nkqryrlvq098:resolved:resolved:major:2026-12-09T01:47:42.022000+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 02:00:26 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Elevated errors on US-only Kimi K3 on Model APIs</strong></p><p>Impact: major · Status: resolved · Affects: Model APIs · Duration: 27 min · Opened: Wed, 09 Dec 2026 01:19:43 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/83d3c1k3g0wh">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

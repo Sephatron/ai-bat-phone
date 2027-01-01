@@ -203,8 +203,8 @@
   "anthropic:69zc2j27fhhf": {
    "impact": "minor",
    "last_seen_at": "2027-01-01T00:00:00+00:00",
-   "status": "monitoring",
-   "updated_at": "2026-12-31T19:32:16.830000+00:00"
+   "status": "resolved",
+   "updated_at": "2027-01-01T03:19:08.517000+00:00"
   },
   "anthropic:6prv10gjdpz1": {
    "impact": "minor",

@@ -1,5 +1,25 @@
 [
  {
+  "body": "The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 07:10 PT / 15:10 UTC on December 31 to 13:20 PT / 21:20 UTC on December 31. If you were charged and still don't see your plan, go to Settings > Billing > Restore purchases.",
+  "components": [
+   "claude.ai"
+  ],
+  "duration": "9h 47m",
+  "headline": "🟢 Claude is fine again",
+  "id": "anthropic:69zc2j27fhhf:resolved:resolved:minor:2027-01-01T03:19:08.517000+00:00",
+  "impact": "minor",
+  "incident_id": "69zc2j27fhhf",
+  "kind": "incident",
+  "provider_key": "anthropic",
+  "provider_name": "Claude",
+  "published_at": "2027-01-01T03:30:25.573597+00:00",
+  "started_at": "2026-12-31T17:31:41.649000+00:00",
+  "status": "resolved",
+  "title": "Some purchases in the Claude iOS app failed or were delayed",
+  "transition": "resolved",
+  "url": "https://stspg.io/zl2sv0ql20c3"
+ },
+ {
   "body": "We are currently seeing degraded performance affecting the creation of new deployments, hot-load deployments, and trainers. New creation requests may fail or be temporarily unavailable. Existing deployments and inference traffic are not affected. We are actively investigating and will share an update as soon as we have more information.",
   "components": [],
   "duration": "",
@@ -7634,23 +7654,5 @@
   "title": "Service Degradation for Kimi K3 US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M87JKKZWM5TTJ3ZG80ZJ62FR"
- },
- {
-  "body": "[Investigating] Some users may see a message they just sent to Agent briefly disappear from the chat, then reappear when Agent replies. Your message is received and Agent keeps working normally. No messages are lost. We’re working on a fix. Impacted: Replit Agent",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Replit is sulking, mildly",
-  "id": "replit:e9ea6409-2777-4f6b-818e-76f76b0d222a:opened:investigating:minor:2026-11-24T19:45:22.911411+00:00",
-  "impact": "minor",
-  "incident_id": "e9ea6409-2777-4f6b-818e-76f76b0d222a",
-  "kind": "incident",
-  "provider_key": "replit",
-  "provider_name": "Replit",
-  "published_at": "2026-11-24T19:45:22.911411+00:00",
-  "started_at": "2026-11-24T19:32:48+00:00",
-  "status": "investigating",
-  "title": "User messages disappearing",
-  "transition": "opened",
-  "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
  }
 ]
