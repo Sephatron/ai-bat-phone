@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI is fine again]]></title>
+<link>https://status.fireworks.ai/incidents/01MB99T1BRSD7WSV3N852JZYXD</link>
+<guid isPermaLink='false'>fireworks:01MB99T1BRSD7WSV3N852JZYXD:resolved:resolved:minor:2027-01-01T19:06:13+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 19:15:25 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Kimi K3.2 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 8 min · Opened: Fri, 01 Jan 2027 18:57:15 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MB99T1BRSD7WSV3N852JZYXD">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Fireworks AI has a limp, not a break]]></title>
 <link>https://status.fireworks.ai/incidents/01MB99T1BRSD7WSV3N852JZYXD</link>
 <guid isPermaLink='false'>fireworks:01MB99T1BRSD7WSV3N852JZYXD:opened:investigating:minor:2027-01-01T18:57:15+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 10 Dec 2026 09:45:26 +0000</pubDate>
 <category>OpenAI</category>
 <description><![CDATA[<p><strong>Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work</strong></p><p>Impact: minor · Status: investigating · Opened: Thu, 10 Dec 2026 09:32:04 +0000</p><p>We are investigating errors loading ChatGPT conversations on the web and Dots, along with setup failures in ChatGPT Work.</p><p><a href="https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN">OpenAI status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Baseten is fixed. You may resume being productive.]]></title>
-<link>https://stspg.io/q9qn0w7zn1sk</link>
-<guid isPermaLink='false'>baseten:6851p1kxsjxq:resolved:resolved:major:2026-12-09T03:16:25.483000+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 03:30:27 +0000</pubDate>
-<category>Baseten</category>
-<description><![CDATA[<p><strong>Outage on US-only GLM 5.4 on Model APIs</strong></p><p>Impact: major · Status: resolved · Affects: Model APIs · Duration: 1h 40m · Opened: Wed, 09 Dec 2026 01:35:40 +0000</p><p>This incident has been resolved.</p><p><a href="https://stspg.io/q9qn0w7zn1sk">Baseten status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
