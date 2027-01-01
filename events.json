@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are currently seeing degraded performance affecting the creation of new deployments, hot-load deployments, and trainers. New creation requests may fail or be temporarily unavailable. Existing deployments and inference traffic are not affected. We are actively investigating and will share an update as soon as we have more information.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Fireworks AI is having a wobble",
+  "id": "fireworks:01MB7BJCVQMVMRERJPAJAMEWYD:opened:investigating:none:2027-01-01T00:57:18+00:00",
+  "impact": "none",
+  "incident_id": "01MB7BJCVQMVMRERJPAJAMEWYD",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2027-01-01T01:00:25.738050+00:00",
+  "started_at": "2027-01-01T00:49:33+00:00",
+  "status": "investigating",
+  "title": "Service Degradation: New Deployments and Trainers",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MB7BJCVQMVMRERJPAJAMEWYD"
+ },
+ {
   "body": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
   "components": [
    "claude.ai"
@@ -7634,28 +7652,5 @@
   "title": "User messages disappearing",
   "transition": "opened",
   "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
- },
- {
-  "body": "The issue affecting Claude services has been resolved. Impact occurred from 09:09 PT / 17:09 UTC to 09:27 PT / 17:27 UTC.",
-  "components": [
-   "claude.ai",
-   "Claude API (api.anthropic.com)",
-   "Claude Code",
-   "Claude Cowork"
-  ],
-  "duration": "31 min",
-  "headline": "🟢 Claude is back. Grass sufficiently touched.",
-  "id": "anthropic:fbvlx4wx4zx5:resolved:resolved:major:2026-11-24T17:50:42.808000+00:00",
-  "impact": "major",
-  "incident_id": "fbvlx4wx4zx5",
-  "kind": "incident",
-  "provider_key": "anthropic",
-  "provider_name": "Claude",
-  "published_at": "2026-11-24T18:00:43.666225+00:00",
-  "started_at": "2026-11-24T17:19:31.942000+00:00",
-  "status": "resolved",
-  "title": "Elevated errors for Claude Haiku 5.5",
-  "transition": "resolved",
-  "url": "https://stspg.io/n7769lzz1dvy"
  }
 ]

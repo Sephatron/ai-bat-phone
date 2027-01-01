@@ -6,7 +6,7 @@
 <link>https://sephatron.github.io/ai-bat-phone</link>
 <description>Major and critical incidents only. The genuinely down-tools ones.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:00:00 +0000</lastBuildDate>
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/major.xml" rel='self' type='application/rss+xml'/>
 <item>
@@ -656,14 +656,6 @@
 <pubDate>Wed, 25 Nov 2026 00:45:24 +0000</pubDate>
 <category>GitHub</category>
 <description><![CDATA[<p><strong>Disruption with some GitHub services</strong></p><p>Impact: critical · Status: investigating · Opened: Wed, 25 Nov 2026 00:08:17 +0000</p><p>We are investigating reports of issues with Code Completions and Next Edit Suggestions. We will continue to keep users updated on progress towards mitigation.</p><p><a href="https://stspg.io/bk5200jsb13k">GitHub status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 Claude is back. Grass sufficiently touched.]]></title>
-<link>https://stspg.io/n7769lzz1dvy</link>
-<guid isPermaLink='false'>anthropic:fbvlx4wx4zx5:resolved:resolved:major:2026-11-24T17:50:42.808000+00:00</guid>
-<pubDate>Tue, 24 Nov 2026 18:00:43 +0000</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><strong>Elevated errors for Claude Haiku 5.5</strong></p><p>Impact: major · Status: resolved · Affects: claude.ai, Claude API (api.anthropic.com), Claude Code, Claude Cowork · Duration: 31 min · Opened: Tue, 24 Nov 2026 17:19:31 +0000</p><p>The issue affecting Claude services has been resolved. Impact occurred from 09:09 PT / 17:09 UTC to 09:27 PT / 17:27 UTC.</p><p><a href="https://stspg.io/n7769lzz1dvy">Claude status page</a></p>]]></description>
 </item>
 </channel>
 </rss>
