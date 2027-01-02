@@ -10,6 +10,14 @@
 <ttl>30</ttl>
 <atom:link href="https://sephatron.github.io/ai-bat-phone/outages.xml" rel='self' type='application/rss+xml'/>
 <item>
+<title><![CDATA[🟢 Fireworks AI has stopped wobbling]]></title>
+<link>https://status.fireworks.ai/incidents/01MBBBE857Z49RZQAY5FNE0X9G</link>
+<guid isPermaLink='false'>fireworks:01MBBBE857Z49RZQAY5FNE0X9G:resolved:resolved:minor:2027-01-02T14:29:07+00:00</guid>
+<pubDate>Sat, 02 Jan 2027 14:30:26 +0000</pubDate>
+<category>Fireworks AI</category>
+<description><![CDATA[<p><strong>Service Degradation for Kimi K3.2 Flash</strong></p><p>Impact: minor · Status: resolved · Duration: 24 min · Opened: Sat, 02 Jan 2027 14:04:15 +0000</p><p>We've resolved the incident and the affected service is now operational.</p><p><a href="https://status.fireworks.ai/incidents/01MBBBE857Z49RZQAY5FNE0X9G">Fireworks AI status page</a></p>]]></description>
+</item>
+<item>
 <title><![CDATA[🟠 Minor grumbles from Fireworks AI]]></title>
 <link>https://status.fireworks.ai/incidents/01MBBBE857Z49RZQAY5FNE0X9G</link>
 <guid isPermaLink='false'>fireworks:01MBBBE857Z49RZQAY5FNE0X9G:opened:investigating:minor:2027-01-02T14:04:15+00:00</guid>
@@ -1600,14 +1608,6 @@
 <pubDate>Thu, 10 Dec 2026 12:30:27 +0000</pubDate>
 <category>Lovable</category>
 <description><![CDATA[<p><strong>Delays in setting up a custom domain</strong></p><p>Impact: minor · Status: identified · Opened: Thu, 10 Dec 2026 12:29:12 +0000</p><p>Some newly connected custom domains are taking longer than usual to get an HTTPS certificate and become live. We have rolled out a fix for new domain connections and are working to get domains that are already affected live. Existing custom domains are not affected.</p><p><a href="https://status.lovable.dev/incidents/01M9FYVNXVGMA47WV720FNBDXA">Lovable status page</a></p>]]></description>
-</item>
-<item>
-<title><![CDATA[🟢 OpenAI sorted itself out after 1h 08m]]></title>
-<link>https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN</link>
-<guid isPermaLink='false'>openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN:resolved:resolved:minor:2026-12-10T10:40:41+00:00</guid>
-<pubDate>Thu, 10 Dec 2026 10:45:28 +0000</pubDate>
-<category>OpenAI</category>
-<description><![CDATA[<p><strong>Elevated errors with ChatGPT web and Codex Web</strong></p><p>Impact: minor · Status: resolved · Duration: 1h 08m · Opened: Thu, 10 Dec 2026 09:32:04 +0000</p><p>The issue affecting ChatGPT and Codex Web is resolved. Error rates have returned to normal across the affected services. We’re sorry for the disruption.</p><p><a href="https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN">OpenAI status page</a></p>]]></description>
 </item>
 </channel>
 </rss>

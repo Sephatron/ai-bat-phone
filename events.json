@@ -1,5 +1,23 @@
 [
  {
+  "body": "We've resolved the incident and the affected service is now operational.",
+  "components": [],
+  "duration": "24 min",
+  "headline": "🟢 Fireworks AI has stopped wobbling",
+  "id": "fireworks:01MBBBE857Z49RZQAY5FNE0X9G:resolved:resolved:minor:2027-01-02T14:29:07+00:00",
+  "impact": "minor",
+  "incident_id": "01MBBBE857Z49RZQAY5FNE0X9G",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2027-01-02T14:30:26.485737+00:00",
+  "started_at": "2027-01-02T14:04:15+00:00",
+  "status": "resolved",
+  "title": "Service Degradation for Kimi K3.2 Flash",
+  "transition": "resolved",
+  "url": "https://status.fireworks.ai/incidents/01MBBBE857Z49RZQAY5FNE0X9G"
+ },
+ {
   "body": "We are seeing impacted performance for Kimi K3.2 Flash. We are actively investigating.",
   "components": [],
   "duration": "",
@@ -7635,24 +7653,6 @@
   "status": "resolved",
   "title": "Service Degradation for Kimi K3 US",
   "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M87WVCR3WD4YY264K4DBQQYH"
- },
- {
-  "body": "We are seeing impacted performance for Kimi K3 US. We are actively investigating.",
-  "components": [],
-  "duration": "",
-  "headline": "🟠 Fireworks AI has a limp, not a break",
-  "id": "fireworks:01M87WVCR3WD4YY264K4DBQQYH:opened:investigating:minor:2026-11-24T23:04:28+00:00",
-  "impact": "minor",
-  "incident_id": "01M87WVCR3WD4YY264K4DBQQYH",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T23:15:22.191811+00:00",
-  "started_at": "2026-11-24T23:04:28+00:00",
-  "status": "investigating",
-  "title": "Service Degradation for Kimi K3 US",
-  "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M87WVCR3WD4YY264K4DBQQYH"
  }
 ]
