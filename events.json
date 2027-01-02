@@ -1,5 +1,23 @@
 [
  {
+  "body": "We are seeing impacted performance for Kimi K3.2 Flash. We are actively investigating.",
+  "components": [],
+  "duration": "",
+  "headline": "🟠 Minor grumbles from Fireworks AI",
+  "id": "fireworks:01MBBBE857Z49RZQAY5FNE0X9G:opened:investigating:minor:2027-01-02T14:04:15+00:00",
+  "impact": "minor",
+  "incident_id": "01MBBBE857Z49RZQAY5FNE0X9G",
+  "kind": "incident",
+  "provider_key": "fireworks",
+  "provider_name": "Fireworks AI",
+  "published_at": "2027-01-02T14:15:25.754649+00:00",
+  "started_at": "2027-01-02T14:04:15+00:00",
+  "status": "investigating",
+  "title": "Service Degradation for Kimi K3.2 Flash",
+  "transition": "opened",
+  "url": "https://status.fireworks.ai/incidents/01MBBBE857Z49RZQAY5FNE0X9G"
+ },
+ {
   "body": "We have begun restoring service. A fix is being rolled out across our fleet, and new deployments, hot-load deployments, and trainers are becoming available on the updated runtime versions. Some workloads may still be unavailable or fail while the rollout continues over the coming days; urgent customer workloads are being prioritized. Existing deployments and inference traffic remain unaffected. We will post a final update once restoration is complete",
   "components": [],
   "duration": "",
@@ -7636,23 +7654,5 @@
   "title": "Service Degradation for Kimi K3 US",
   "transition": "opened",
   "url": "https://status.fireworks.ai/incidents/01M87WVCR3WD4YY264K4DBQQYH"
- },
- {
-  "body": "We've resolved the incident and the affected service is now operational.",
-  "components": [],
-  "duration": "17 min",
-  "headline": "🟢 Fireworks AI has stopped wobbling",
-  "id": "fireworks:01M87SH5SDWSBDEF8XHSPAMA8M:resolved:resolved:minor:2026-11-24T22:24:16+00:00",
-  "impact": "minor",
-  "incident_id": "01M87SH5SDWSBDEF8XHSPAMA8M",
-  "kind": "incident",
-  "provider_key": "fireworks",
-  "provider_name": "Fireworks AI",
-  "published_at": "2026-11-24T22:30:22.115854+00:00",
-  "started_at": "2026-11-24T22:06:28+00:00",
-  "status": "resolved",
-  "title": "Service Degradation for Kimi K3 US",
-  "transition": "resolved",
-  "url": "https://status.fireworks.ai/incidents/01M87SH5SDWSBDEF8XHSPAMA8M"
  }
 ]
